@@ -1,6 +1,448 @@
 {
   "award_id": "dxcc",
   "categories": {
+    "10m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 192,
+          "kr": 1,
+          "tot": 245
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 185,
+          "kr": 1,
+          "tot": 247
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 305,
+          "kr": 2,
+          "tot": 242
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 300,
+          "kr": 2,
+          "tot": 242
+        }
+      }
+    },
+    "12m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 187,
+          "kr": 1,
+          "tot": 251
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 180,
+          "kr": 1,
+          "tot": 253
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 300,
+          "kr": 2,
+          "tot": 248
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 295,
+          "kr": 2,
+          "tot": 248
+        }
+      }
+    },
+    "15m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 182,
+          "kr": 1,
+          "tot": 257
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 175,
+          "kr": 1,
+          "tot": 259
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 295,
+          "kr": 2,
+          "tot": 254
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 290,
+          "kr": 2,
+          "tot": 254
+        }
+      }
+    },
+    "160m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 152,
+          "kr": 1,
+          "tot": 293
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 145,
+          "kr": 1,
+          "tot": 295
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 265,
+          "kr": 2,
+          "tot": 290
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 260,
+          "kr": 2,
+          "tot": 290
+        }
+      }
+    },
+    "17m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 177,
+          "kr": 1,
+          "tot": 263
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 170,
+          "kr": 1,
+          "tot": 265
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 290,
+          "kr": 2,
+          "tot": 260
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 285,
+          "kr": 2,
+          "tot": 260
+        }
+      }
+    },
+    "20m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 172,
+          "kr": 1,
+          "tot": 269
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 165,
+          "kr": 1,
+          "tot": 271
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 285,
+          "kr": 2,
+          "tot": 266
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 280,
+          "kr": 2,
+          "tot": 266
+        }
+      }
+    },
+    "23cm": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 212,
+          "kr": 1,
+          "tot": 221
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 205,
+          "kr": 1,
+          "tot": 223
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 325,
+          "kr": 2,
+          "tot": 218
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 320,
+          "kr": 2,
+          "tot": 218
+        }
+      }
+    },
+    "2m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 202,
+          "kr": 1,
+          "tot": 233
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 195,
+          "kr": 1,
+          "tot": 235
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 315,
+          "kr": 2,
+          "tot": 230
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 310,
+          "kr": 2,
+          "tot": 230
+        }
+      }
+    },
+    "30m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 167,
+          "kr": 1,
+          "tot": 275
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 160,
+          "kr": 1,
+          "tot": 277
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 280,
+          "kr": 2,
+          "tot": 272
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 275,
+          "kr": 2,
+          "tot": 272
+        }
+      }
+    },
+    "40m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 162,
+          "kr": 1,
+          "tot": 281
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 155,
+          "kr": 1,
+          "tot": 283
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 275,
+          "kr": 2,
+          "tot": 278
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 270,
+          "kr": 2,
+          "tot": 278
+        }
+      }
+    },
+    "6m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 197,
+          "kr": 1,
+          "tot": 239
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 190,
+          "kr": 1,
+          "tot": 241
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 310,
+          "kr": 2,
+          "tot": 236
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 305,
+          "kr": 2,
+          "tot": 236
+        }
+      }
+    },
+    "70cm": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 207,
+          "kr": 1,
+          "tot": 227
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 200,
+          "kr": 1,
+          "tot": 229
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 320,
+          "kr": 2,
+          "tot": 224
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 315,
+          "kr": 2,
+          "tot": 224
+        }
+      }
+    },
+    "80m": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 157,
+          "kr": 1,
+          "tot": 287
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 150,
+          "kr": 1,
+          "tot": 289
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 270,
+          "kr": 2,
+          "tot": 284
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 265,
+          "kr": 2,
+          "tot": 284
+        }
+      }
+    },
     "challenge": {
       "HL0AAA": {
         "2024": {
@@ -24,39 +466,248 @@
           "kr": 1,
           "tot": null
         }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": 2580,
+          "g": 260,
+          "kr": 2,
+          "tot": null
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 2620,
+          "g": 240,
+          "kr": 2,
+          "tot": null
+        }
       }
     },
-    "mixed": {
+    "cw": {
       "HL0AAA": {
         "2025": {
           "cur": null,
-          "g": 102,
+          "g": 137,
           "kr": 1,
-          "tot": 352
+          "tot": 311
         },
         "aliases": [
           "DS0AAA"
         ],
         "latest": {
           "cur": null,
-          "g": 95,
+          "g": 130,
           "kr": 1,
-          "tot": 355
+          "tot": 313
         }
       },
       "HL0BBB": {
         "2025": {
           "cur": null,
-          "g": 215,
+          "g": 250,
           "kr": 2,
-          "tot": 348
+          "tot": 308
         },
         "aliases": [],
         "latest": {
           "cur": null,
-          "g": 210,
+          "g": 245,
+          "kr": 2,
+          "tot": 308
+        }
+      }
+    },
+    "cw_hr": {
+      "6K0DDD": {
+        "aliases": [],
+        "latest": {
+          "cur": 336,
+          "g": 182,
+          "kr": 4,
+          "tot": 336
+        }
+      },
+      "DS0CCC": {
+        "2025": {
+          "cur": 338,
+          "g": 122,
+          "kr": 3,
+          "tot": 344
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 338,
+          "g": 122,
+          "kr": 3,
+          "tot": 344
+        }
+      },
+      "HL0AAA": {
+        "2024": {
+          "cur": 336,
+          "g": 60,
+          "kr": 2,
+          "tot": 350
+        },
+        "2025": {
+          "cur": 338,
+          "g": 50,
+          "kr": 2,
+          "tot": 352
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": 340,
+          "g": 44,
+          "kr": 1,
+          "tot": 355
+        }
+      },
+      "HL0BBB": {
+        "2024": {
+          "cur": 338,
+          "g": 44,
+          "kr": 1,
+          "tot": 348
+        },
+        "2025": {
+          "cur": 340,
+          "g": 45,
+          "kr": 1,
+          "tot": 348
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 339,
+          "g": 87,
           "kr": 2,
           "tot": 348
+        }
+      },
+      "HL0OLD": {
+        "2025": {
+          "cur": 332,
+          "g": 310,
+          "kr": 5,
+          "tot": 332
+        },
+        "aliases": [],
+        "latest": null
+      }
+    },
+    "digital_hr": {
+      "6K0DDD": {
+        "aliases": [],
+        "latest": {
+          "cur": 336,
+          "g": 183,
+          "kr": 4,
+          "tot": 336
+        }
+      },
+      "DS0CCC": {
+        "2025": {
+          "cur": 338,
+          "g": 122,
+          "kr": 3,
+          "tot": 344
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 338,
+          "g": 123,
+          "kr": 3,
+          "tot": 344
+        }
+      },
+      "HL0AAA": {
+        "2024": {
+          "cur": 336,
+          "g": 60,
+          "kr": 2,
+          "tot": 350
+        },
+        "2025": {
+          "cur": 338,
+          "g": 50,
+          "kr": 2,
+          "tot": 352
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": 340,
+          "g": 45,
+          "kr": 1,
+          "tot": 355
+        }
+      },
+      "HL0BBB": {
+        "2024": {
+          "cur": 338,
+          "g": 44,
+          "kr": 1,
+          "tot": 348
+        },
+        "2025": {
+          "cur": 340,
+          "g": 45,
+          "kr": 1,
+          "tot": 348
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 339,
+          "g": 88,
+          "kr": 2,
+          "tot": 348
+        }
+      },
+      "HL0OLD": {
+        "2025": {
+          "cur": 332,
+          "g": 310,
+          "kr": 5,
+          "tot": 332
+        },
+        "aliases": [],
+        "latest": null
+      }
+    },
+    "mixed": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 127,
+          "kr": 1,
+          "tot": 323
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 120,
+          "kr": 1,
+          "tot": 325
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 240,
+          "kr": 2,
+          "tot": 320
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 235,
+          "kr": 2,
+          "tot": 320
         }
       }
     },
@@ -139,6 +790,188 @@
         "aliases": [],
         "latest": null
       }
+    },
+    "phone": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 132,
+          "kr": 1,
+          "tot": 317
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 125,
+          "kr": 1,
+          "tot": 319
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 245,
+          "kr": 2,
+          "tot": 314
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 240,
+          "kr": 2,
+          "tot": 314
+        }
+      }
+    },
+    "phone_hr": {
+      "6K0DDD": {
+        "aliases": [],
+        "latest": {
+          "cur": 336,
+          "g": 181,
+          "kr": 4,
+          "tot": 336
+        }
+      },
+      "DS0CCC": {
+        "2025": {
+          "cur": 338,
+          "g": 122,
+          "kr": 3,
+          "tot": 344
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 338,
+          "g": 121,
+          "kr": 3,
+          "tot": 344
+        }
+      },
+      "HL0AAA": {
+        "2024": {
+          "cur": 336,
+          "g": 60,
+          "kr": 2,
+          "tot": 350
+        },
+        "2025": {
+          "cur": 338,
+          "g": 50,
+          "kr": 2,
+          "tot": 352
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": 340,
+          "g": 43,
+          "kr": 1,
+          "tot": 355
+        }
+      },
+      "HL0BBB": {
+        "2024": {
+          "cur": 338,
+          "g": 44,
+          "kr": 1,
+          "tot": 348
+        },
+        "2025": {
+          "cur": 340,
+          "g": 45,
+          "kr": 1,
+          "tot": 348
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 339,
+          "g": 86,
+          "kr": 2,
+          "tot": 348
+        }
+      },
+      "HL0OLD": {
+        "2025": {
+          "cur": 332,
+          "g": 310,
+          "kr": 5,
+          "tot": 332
+        },
+        "aliases": [],
+        "latest": null
+      }
+    },
+    "rtty": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 142,
+          "kr": 1,
+          "tot": 305
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 135,
+          "kr": 1,
+          "tot": 307
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 255,
+          "kr": 2,
+          "tot": 302
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 250,
+          "kr": 2,
+          "tot": 302
+        }
+      }
+    },
+    "satellite": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 147,
+          "kr": 1,
+          "tot": 299
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 140,
+          "kr": 1,
+          "tot": 301
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 260,
+          "kr": 2,
+          "tot": 296
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 255,
+          "kr": 2,
+          "tot": 296
+        }
+      }
     }
   },
   "schema_version": "2.4",
@@ -147,26 +980,86 @@
       "origin": "manual_backfill",
       "source_published_at": "2024-12-20",
       "world": {
-        "challenge": 8500,
-        "mixed": 33900,
-        "mixed_hr": 1180
+        "10m": 12596,
+        "12m": 13736,
+        "15m": 14876,
+        "160m": 21716,
+        "17m": 16016,
+        "20m": 17156,
+        "23cm": 8036,
+        "2m": 10316,
+        "30m": 18296,
+        "40m": 19436,
+        "6m": 11456,
+        "70cm": 9176,
+        "80m": 20576,
+        "challenge": 8511,
+        "cw": 25136,
+        "cw_hr": 1083,
+        "digital_hr": 1035,
+        "mixed": 27416,
+        "mixed_hr": 1178,
+        "phone": 26276,
+        "phone_hr": 1130,
+        "rtty": 23996,
+        "satellite": 22856
       }
     },
     "2025": {
       "origin": "manual_backfill",
       "source_published_at": "2025-12-28",
       "world": {
-        "challenge": 8750,
-        "mixed": 34300,
-        "mixed_hr": 1210
+        "10m": 12993,
+        "12m": 14169,
+        "15m": 15345,
+        "160m": 22401,
+        "17m": 16521,
+        "20m": 17697,
+        "23cm": 8289,
+        "2m": 10641,
+        "30m": 18873,
+        "40m": 20049,
+        "6m": 11817,
+        "70cm": 9465,
+        "80m": 21225,
+        "challenge": 8779,
+        "cw": 25929,
+        "cw_hr": 1117,
+        "digital_hr": 1068,
+        "mixed": 28281,
+        "mixed_hr": 1215,
+        "phone": 27105,
+        "phone_hr": 1166,
+        "rtty": 24753,
+        "satellite": 23577
       }
     },
     "latest": {
       "source_published_at": "2026-11-29",
       "world": {
+        "10m": 13259,
+        "12m": 14459,
+        "15m": 15659,
+        "160m": 22859,
+        "17m": 16859,
+        "20m": 18059,
+        "23cm": 8459,
+        "2m": 10859,
+        "30m": 19259,
+        "40m": 20459,
+        "6m": 12059,
+        "70cm": 9659,
+        "80m": 21659,
         "challenge": 8959,
-        "mixed": 34859,
-        "mixed_hr": 1240
+        "cw": 26459,
+        "cw_hr": 1140,
+        "digital_hr": 1090,
+        "mixed": 28859,
+        "mixed_hr": 1240,
+        "phone": 27659,
+        "phone_hr": 1190,
+        "rtty": 25259,
+        "satellite": 24059
       }
     }
   },

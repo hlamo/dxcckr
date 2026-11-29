@@ -14,16 +14,96 @@
           "label": "Mixed Honor Roll"
         },
         {
-          "key": "mixed",
-          "label": "Mixed"
+          "key": "phone_hr",
+          "label": "Phone Honor Roll"
+        },
+        {
+          "key": "cw_hr",
+          "label": "CW Honor Roll"
+        },
+        {
+          "key": "digital_hr",
+          "label": "Digital Honor Roll"
         },
         {
           "key": "challenge",
           "label": "Challenge"
+        },
+        {
+          "key": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "key": "phone",
+          "label": "Phone"
+        },
+        {
+          "key": "cw",
+          "label": "CW"
+        },
+        {
+          "key": "rtty",
+          "label": "RTTY/Digital"
+        },
+        {
+          "key": "satellite",
+          "label": "Satellite"
+        },
+        {
+          "key": "160m",
+          "label": "160 Meters"
+        },
+        {
+          "key": "80m",
+          "label": "80 Meters"
+        },
+        {
+          "key": "40m",
+          "label": "40 Meters"
+        },
+        {
+          "key": "30m",
+          "label": "30 Meters"
+        },
+        {
+          "key": "20m",
+          "label": "20 Meters"
+        },
+        {
+          "key": "17m",
+          "label": "17 Meters"
+        },
+        {
+          "key": "15m",
+          "label": "15 Meters"
+        },
+        {
+          "key": "12m",
+          "label": "12 Meters"
+        },
+        {
+          "key": "10m",
+          "label": "10 Meters"
+        },
+        {
+          "key": "6m",
+          "label": "6 Meters"
+        },
+        {
+          "key": "2m",
+          "label": "2 Meters"
+        },
+        {
+          "key": "70cm",
+          "label": "70 Centimeters"
+        },
+        {
+          "key": "23cm",
+          "label": "23 Centimeters"
         }
       ],
       "checked_at": "2026-11-29T02:15:00Z",
-      "content_hash": "sha256:c9ebde51a942d5fd209a5e24ddd8eead788b784b40717e153f12990ee57314c4",
+      "content_hash": "sha256:19f6b5de96a467105b63efc98d5d30f6d96002fbb5efe141c6cc5313fce021ec",
       "data_changed_at": "2026-11-29T02:15:00Z",
       "enabled": true,
       "error_message": null,
@@ -32,7 +112,7 @@
       "manual_source_path": null,
       "source_published_at": "2026-11-29",
       "status": "ok",
-      "timeline_hash": "sha256:bfa00aa0471cad1750c43c0d541f9968e1e6a9120acbd05ec1d71886bdbc9597",
+      "timeline_hash": "sha256:b8260817f8564cca3f6895dbb35d6afa4b50ae7baa4b6c949effc605dda93c6f",
       "type": "auto"
     }
   ],

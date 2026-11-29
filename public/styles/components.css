@@ -39,11 +39,17 @@
 
 .cat-tablist {
   display: flex;
-  flex-wrap: nowrap;
-  overflow-x: auto;
+  flex-wrap: wrap;
   gap: 6px;
   padding-bottom: 6px;
   margin-bottom: 8px;
+}
+
+@media (max-width: 767px) {
+  .cat-tablist {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
 }
 
 .cat-tab-btn {
