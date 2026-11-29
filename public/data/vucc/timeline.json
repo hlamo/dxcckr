@@ -1,0 +1,85 @@
+{
+  "award_id": "vucc",
+  "categories": {
+    "vucc_50m": {
+      "DS0AAA": {
+        "2024": {
+          "cur": 840,
+          "g": 185,
+          "kr": 1,
+          "tot": null
+        },
+        "2025": {
+          "cur": 880,
+          "g": 170,
+          "kr": 1,
+          "tot": null
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 915,
+          "g": 154,
+          "kr": 1,
+          "tot": null
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": 660,
+          "g": 340,
+          "kr": 2,
+          "tot": null
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 700,
+          "g": 310,
+          "kr": 2,
+          "tot": null
+        }
+      },
+      "HL0CCC": {
+        "2025": {
+          "cur": 645,
+          "g": 425,
+          "kr": 3,
+          "tot": null
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 645,
+          "g": 420,
+          "kr": 3,
+          "tot": null
+        }
+      }
+    }
+  },
+  "schema_version": "2.4",
+  "year_meta": {
+    "2024": {
+      "origin": "manual_backfill",
+      "source_published_at": "2024-12-20",
+      "world": {
+        "vucc_50m": 2980
+      }
+    },
+    "2025": {
+      "origin": "manual_backfill",
+      "source_published_at": "2025-12-28",
+      "world": {
+        "vucc_50m": 3090
+      }
+    },
+    "latest": {
+      "source_published_at": "2026-11-29",
+      "world": {
+        "vucc_50m": 3163
+      }
+    }
+  },
+  "years": [
+    2024,
+    2025
+  ]
+}

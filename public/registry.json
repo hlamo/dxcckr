@@ -114,9 +114,36 @@
       "status": "ok",
       "timeline_hash": "sha256:b8260817f8564cca3f6895dbb35d6afa4b50ae7baa4b6c949effc605dda93c6f",
       "type": "auto"
+    },
+    {
+      "annual_years": [
+        2024,
+        2025
+      ],
+      "award_id": "vucc",
+      "baseline_pending": false,
+      "baseline_year": 2025,
+      "categories": [
+        {
+          "key": "vucc_50m",
+          "label": "VUCC 50 MHz"
+        }
+      ],
+      "checked_at": "2026-11-29T02:15:00Z",
+      "content_hash": "sha256:7e74dc170fa10d9c224a1081b4d6d2b7f8bff1370339a36ee6b2fdfedc34eddc",
+      "data_changed_at": "2026-11-29T02:15:00Z",
+      "enabled": true,
+      "error_message": null,
+      "label": "ARRL VUCC",
+      "last_success_at": "2026-11-29T02:15:00Z",
+      "manual_source_path": null,
+      "source_published_at": "2026-11-29",
+      "status": "ok",
+      "timeline_hash": "sha256:f22c0fdfb5eb122129070a078e20f9885f139df96713643ef1f47cff361ed22f",
+      "type": "auto"
     }
   ],
-  "generated_at": "2026-11-29T02:15:05Z",
+  "generated_at": "2026-11-29T02:15:00Z",
   "repo_url": "https://github.com/my-org/AwardRankWeb",
   "schema_version": "2.4"
 }

@@ -12,6 +12,7 @@ from scrapers.adapters.base import BaseAdapter
 from scrapers.adapters.dxcc import DXCC_HUB_URL, DxccAdapter, check_cross_file_totals
 from scrapers.adapters.iota import IOTA_PERFORMANCE_URL, IotaAdapter
 from scrapers.adapters.manual_csv import ManualCsvAdapter
+from scrapers.adapters.vucc import VUCC_HUB_URL, VuccAdapter
 from scrapers.core.baseline import (
     list_available_annual_years,
     make_baseline_summary,
@@ -49,6 +50,8 @@ def get_adapter(
 ) -> BaseAdapter:
     if award_cfg.adapter == "dxcc":
         return DxccAdapter(award_cfg)
+    if award_cfg.adapter == "vucc":
+        return VuccAdapter(award_cfg)
     if award_cfg.adapter == "iota":
         return IotaAdapter(award_cfg)
     if award_cfg.adapter == "manual_csv":
@@ -59,6 +62,8 @@ def get_adapter(
 def _hub_url_for_award(award_cfg: AwardConfig) -> str:
     if award_cfg.adapter == "dxcc":
         return DXCC_HUB_URL
+    if award_cfg.adapter == "vucc":
+        return VUCC_HUB_URL
     if award_cfg.adapter == "iota":
         return IOTA_PERFORMANCE_URL
     return ""

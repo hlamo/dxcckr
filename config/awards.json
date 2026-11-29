@@ -293,6 +293,31 @@
       ]
     },
     {
+      "award_id": "vucc",
+      "label": "ARRL VUCC",
+      "type": "auto",
+      "adapter": "vucc",
+      "enabled": true,
+      "rank_basis": "official_single",
+      "baseline_policy": "as_held_dec31",
+      "stale_after_days": 14,
+      "kr_policy": "base_callsign",
+      "categories": [
+        {
+          "key": "vucc_50m",
+          "label": "VUCC 50 MHz",
+          "group": "VHF/UHF",
+          "source_kind": "standings",
+          "rank_metric": "current",
+          "has_current": true,
+          "has_total": false,
+          "current_range": [100, 2500],
+          "total_range": null,
+          "min_world_count": 50
+        }
+      ]
+    },
+    {
       "award_id": "iota",
       "label": "IOTA World",
       "type": "auto",

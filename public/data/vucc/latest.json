@@ -1,0 +1,111 @@
+{
+  "award_id": "vucc",
+  "baseline": {
+    "available": true,
+    "frozen_at": "2025-12-31T15:30:00Z",
+    "origin": "manual_backfill",
+    "source_published_at": "2025-12-28",
+    "year": 2025
+  },
+  "categories": [
+    {
+      "has_current": true,
+      "has_total": false,
+      "key": "vucc_50m",
+      "kr_station_count": 3,
+      "label": "VUCC 50 MHz",
+      "rank_metric": "current",
+      "records": [
+        {
+          "aliases": [],
+          "callsign": "DS0AAA",
+          "computed_global_rank": 154,
+          "current_count": 915,
+          "data_origin": "auto",
+          "kr_rank": 1,
+          "notes": null,
+          "raw_token": "915 DS0AAA",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 35,
+            "global_rank_delta": 16,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 170,
+            "prev_current_count": 880,
+            "prev_kr_rank": 1,
+            "prev_total_count": null,
+            "status": "up",
+            "total_delta": null
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "HL0BBB",
+          "computed_global_rank": 310,
+          "current_count": 700,
+          "data_origin": "auto",
+          "kr_rank": 2,
+          "notes": null,
+          "raw_token": "700 HL0BBB",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 40,
+            "global_rank_delta": 30,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 340,
+            "prev_current_count": 660,
+            "prev_kr_rank": 2,
+            "prev_total_count": null,
+            "status": "up",
+            "total_delta": null
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "HL0CCC",
+          "computed_global_rank": 420,
+          "current_count": 645,
+          "data_origin": "auto",
+          "kr_rank": 3,
+          "notes": null,
+          "raw_token": "645 HL0CCC",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 0,
+            "global_rank_delta": 5,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 425,
+            "prev_current_count": 645,
+            "prev_kr_rank": 3,
+            "prev_total_count": null,
+            "status": "same",
+            "total_delta": null
+          }
+        }
+      ],
+      "source": {
+        "source_hash": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "source_published_at": "2026-11-29",
+        "url": "https://www.arrl.org/vucc-standings"
+      },
+      "source_kind": "standings",
+      "total_world_stations": 3163
+    }
+  ],
+  "content_hash": "sha256:7e74dc170fa10d9c224a1081b4d6d2b7f8bff1370339a36ee6b2fdfedc34eddc",
+  "data_changed_at": "2026-11-29T02:15:00Z",
+  "rank_basis": "official_single",
+  "schema_version": "2.4",
+  "source": {
+    "hub_url": "https://www.arrl.org/vucc-standings",
+    "source_bundle_hash": "sha256:9f083c52383e0ae257d6c0f977e74f6b8b542b65ef82d4823a96e9a7c1b3b6c8",
+    "source_published_at": "2026-11-29"
+  },
+  "tie_rule": "standard_competition_1224"
+}
