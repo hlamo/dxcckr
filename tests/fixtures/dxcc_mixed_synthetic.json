@@ -1,0 +1,30 @@
+{
+  "description": "Synthetic DXCC Mixed Standings test fixture with virtual callsigns",
+  "category_key": "mixed",
+  "source_kind": "standings",
+  "source_published_at": "2026-11-15",
+  "mock_words": [
+    {"text": "ARRL", "x0": 240.0, "top": 53.0, "x1": 271.0, "bottom": 68.0},
+    {"text": "DXCC", "x0": 274.0, "top": 53.0, "x1": 305.0, "bottom": 68.0},
+    {"text": "-", "x0": 308.0, "top": 53.0, "x1": 312.0, "bottom": 68.0},
+    {"text": "Mixed", "x0": 315.0, "top": 53.0, "x1": 350.0, "bottom": 68.0},
+    {"text": "350", "x0": 54.0, "top": 220.0, "x1": 78.0, "bottom": 235.0},
+    {"text": "W0AAA", "x0": 54.0, "top": 236.0, "x1": 100.0, "bottom": 248.0},
+    {"text": "*HL0AAA*", "x0": 54.0, "top": 250.0, "x1": 110.0, "bottom": 262.0},
+    {"text": "349", "x0": 54.0, "top": 270.0, "x1": 78.0, "bottom": 285.0},
+    {"text": "JA0BBB", "x0": 54.0, "top": 286.0, "x1": 100.0, "bottom": 298.0},
+    {"text": "KH0ZZ/4", "x0": 54.0, "top": 300.0, "x1": 105.0, "bottom": 312.0},
+    {"text": "DS0BBB", "x0": 54.0, "top": 314.0, "x1": 100.0, "bottom": 326.0}
+  ],
+  "expected_world_entries": [
+    {"callsign": "W0AAA", "current_count": null, "total_count": 350, "raw_token": "350 W0AAA"},
+    {"callsign": "HL0AAA", "current_count": null, "total_count": 350, "raw_token": "350 *HL0AAA*"},
+    {"callsign": "JA0BBB", "current_count": null, "total_count": 349, "raw_token": "349 JA0BBB"},
+    {"callsign": "KH0ZZ", "current_count": null, "total_count": 349, "raw_token": "349 KH0ZZ/4"},
+    {"callsign": "DS0BBB", "current_count": null, "total_count": 349, "raw_token": "349 DS0BBB"}
+  ],
+  "expected_kr_records": [
+    {"kr_rank": 1, "callsign": "HL0AAA", "current_count": null, "total_count": 350, "computed_global_rank": 1},
+    {"kr_rank": 2, "callsign": "DS0BBB", "current_count": null, "total_count": 349, "computed_global_rank": 3}
+  ]
+}

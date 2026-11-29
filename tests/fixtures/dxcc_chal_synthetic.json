@@ -1,0 +1,28 @@
+{
+  "description": "Synthetic DXCC Challenge test fixture with virtual callsigns",
+  "category_key": "challenge",
+  "source_kind": "challenge",
+  "source_published_at": "2026-11-15",
+  "mock_words": [
+    {"text": "ARRL", "x0": 240.0, "top": 53.0, "x1": 271.0, "bottom": 68.0},
+    {"text": "DXCC", "x0": 274.0, "top": 53.0, "x1": 305.0, "bottom": 68.0},
+    {"text": "-", "x0": 308.0, "top": 53.0, "x1": 312.0, "bottom": 68.0},
+    {"text": "Challenge", "x0": 315.0, "top": 53.0, "x1": 370.0, "bottom": 68.0},
+    {"text": "2850", "x0": 54.0, "top": 220.0, "x1": 78.0, "bottom": 235.0},
+    {"text": "W0AAA", "x0": 54.0, "top": 236.0, "x1": 100.0, "bottom": 248.0},
+    {"text": "HL0AAA", "x0": 54.0, "top": 250.0, "x1": 100.0, "bottom": 262.0},
+    {"text": "2600", "x0": 54.0, "top": 270.0, "x1": 78.0, "bottom": 285.0},
+    {"text": "JA0BBB", "x0": 54.0, "top": 286.0, "x1": 100.0, "bottom": 298.0},
+    {"text": "DS0BBB", "x0": 54.0, "top": 300.0, "x1": 100.0, "bottom": 312.0}
+  ],
+  "expected_world_entries": [
+    {"callsign": "W0AAA", "current_count": 2850, "total_count": null, "raw_token": "2850 W0AAA"},
+    {"callsign": "HL0AAA", "current_count": 2850, "total_count": null, "raw_token": "2850 HL0AAA"},
+    {"callsign": "JA0BBB", "current_count": 2600, "total_count": null, "raw_token": "2600 JA0BBB"},
+    {"callsign": "DS0BBB", "current_count": 2600, "total_count": null, "raw_token": "2600 DS0BBB"}
+  ],
+  "expected_kr_records": [
+    {"kr_rank": 1, "callsign": "HL0AAA", "current_count": 2850, "total_count": null, "computed_global_rank": 1},
+    {"kr_rank": 2, "callsign": "DS0BBB", "current_count": 2600, "total_count": null, "computed_global_rank": 3}
+  ]
+}

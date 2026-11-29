@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic IOTA test fixture with virtual callsigns",
+  "award_id": "iota",
+  "category_key": "iota_hr",
+  "source_published_at": "2026-02-15",
+  "expected_records": [
+    {"kr_rank": 1, "callsign": "HL0AAA", "current_count": 1100, "total_count": null, "computed_global_rank": 10},
+    {"kr_rank": 2, "callsign": "DS0BBB", "current_count": 950, "total_count": null, "computed_global_rank": 45}
+  ]
+}

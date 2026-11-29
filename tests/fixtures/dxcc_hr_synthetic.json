@@ -1,0 +1,35 @@
+{
+  "description": "Synthetic DXCC Honor Roll test fixture with virtual callsigns",
+  "category_key": "mixed_hr",
+  "source_kind": "honor_roll",
+  "source_published_at": "2026-11-15",
+  "mock_words": [
+    {"text": "ARRL", "x0": 240.0, "top": 53.0, "x1": 271.0, "bottom": 68.0},
+    {"text": "DXCC", "x0": 274.0, "top": 53.0, "x1": 305.0, "bottom": 68.0},
+    {"text": "-", "x0": 308.0, "top": 53.0, "x1": 312.0, "bottom": 68.0},
+    {"text": "Honor", "x0": 315.0, "top": 53.0, "x1": 347.0, "bottom": 68.0},
+    {"text": "Roll", "x0": 350.0, "top": 53.0, "x1": 371.0, "bottom": 68.0},
+    {"text": "Mixed", "x0": 54.0, "top": 200.0, "x1": 90.0, "bottom": 212.0},
+    {"text": "340", "x0": 54.0, "top": 220.0, "x1": 78.0, "bottom": 235.0},
+    {"text": "AA0AAA/355", "x0": 54.0, "top": 236.0, "x1": 120.0, "bottom": 248.0},
+    {"text": "JA0BBB/350", "x0": 54.0, "top": 250.0, "x1": 120.0, "bottom": 262.0},
+    {"text": "HL0AAA/345", "x0": 54.0, "top": 264.0, "x1": 120.0, "bottom": 276.0},
+    {"text": "HL0BBB", "x0": 54.0, "top": 278.0, "x1": 100.0, "bottom": 290.0},
+    {"text": "339", "x0": 154.0, "top": 220.0, "x1": 178.0, "bottom": 235.0},
+    {"text": "DL0CCC/342", "x0": 154.0, "top": 236.0, "x1": 220.0, "bottom": 248.0},
+    {"text": "DS0DDD/343", "x0": 154.0, "top": 250.0, "x1": 220.0, "bottom": 262.0}
+  ],
+  "expected_world_entries": [
+    {"callsign": "AA0AAA", "current_count": 340, "total_count": 355, "raw_token": "340 AA0AAA/355"},
+    {"callsign": "JA0BBB", "current_count": 340, "total_count": 350, "raw_token": "340 JA0BBB/350"},
+    {"callsign": "HL0AAA", "current_count": 340, "total_count": 345, "raw_token": "340 HL0AAA/345"},
+    {"callsign": "HL0BBB", "current_count": 340, "total_count": 340, "raw_token": "340 HL0BBB"},
+    {"callsign": "DL0CCC", "current_count": 339, "total_count": 342, "raw_token": "339 DL0CCC/342"},
+    {"callsign": "DS0DDD", "current_count": 339, "total_count": 343, "raw_token": "339 DS0DDD/343"}
+  ],
+  "expected_kr_records": [
+    {"kr_rank": 1, "callsign": "HL0AAA", "current_count": 340, "total_count": 345, "computed_global_rank": 1},
+    {"kr_rank": 1, "callsign": "HL0BBB", "current_count": 340, "total_count": 340, "computed_global_rank": 1},
+    {"kr_rank": 3, "callsign": "DS0DDD", "current_count": 339, "total_count": 343, "computed_global_rank": 5}
+  ]
+}
