@@ -1,0 +1,187 @@
+name: Manual Ingest & PR Validation
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+    paths:
+      - 'manual_inputs/**'
+      - 'config/**'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: awards-data-writer
+  cancel-in-progress: false
+
+jobs:
+  validate-manual-inputs:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check changed files for manual_inputs or config
+        id: changed
+        run: |
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          DIFF_FILES=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          echo "Changed files:"
+          echo "$DIFF_FILES"
+          HAS_TARGET="false"
+          HAS_DIRECT_ANNUAL="false"
+          for f in $DIFF_FILES; do
+            case "$f" in
+              manual_inputs/*|config/*) HAS_TARGET="true" ;;
+              data_store/*/annual/*.json) HAS_DIRECT_ANNUAL="true"; HAS_TARGET="true" ;;
+            esac
+          done
+          echo "has_target=$HAS_TARGET" >> "$GITHUB_OUTPUT"
+          echo "has_direct_annual=$HAS_DIRECT_ANNUAL" >> "$GITHUB_OUTPUT"
+          {
+            echo 'files<<EOF'
+            echo "$DIFF_FILES"
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Skip cleanly when no manual_inputs/config changes
+        if: steps.changed.outputs.has_target != 'true'
+        run: echo "No manual_inputs or config changes. Passing check to avoid deadlock."
+
+      - name: Fail B6 if annual/*.json modified directly in PR
+        if: steps.changed.outputs.has_direct_annual == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MSG="[B6] data_store/*/annual/*.json 파일은 직접 수정할 수 없습니다. manual_inputs/annual_backfill/ 백필 PR을 사용해 주세요."
+          echo "$MSG"
+          gh pr comment "${{ github.event.pull_request.number }}" --body "$MSG"
+          exit 1
+
+      - name: Set up Python 3.12
+        if: steps.changed.outputs.has_target == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        if: steps.changed.outputs.has_target == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Validate changed CSVs and config
+        if: steps.changed.outputs.has_target == 'true'
+        id: validate_step
+        continue-on-error: true
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ contains(github.event.pull_request.labels.*.name, 'force-accept') }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          : > val_output.log
+          python -c "from scrapers.core.config import load_awards_config; load_awards_config()" >> val_output.log 2>&1
+          for f in ${{ steps.changed.outputs.files }}; do
+            case "$f" in
+              manual_inputs/*.csv|manual_inputs/*/*.csv|manual_inputs/*/*/*.csv)
+                if [ -f "$f" ]; then
+                  python -m scrapers.admin_cli validate --path "$f" $FORCE_FLAG >> val_output.log 2>&1
+                fi
+                ;;
+            esac
+          done
+
+      - name: Comment PR with validation results on failure
+        if: steps.validate_step.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          LOG_CONTENT=$(cat val_output.log)
+          gh pr comment "${{ github.event.pull_request.number }}" --body "$(printf '### 관리자 입력 검증 실패\n```\n%s\n```' "$LOG_CONTENT")"
+          exit 1
+
+  ingest-on-merge:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Inspect merged PR labels and changed paths
+        id: inspect_merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          LABELS=$(gh pr list --state merged --search "$GITHUB_SHA" --json labels --jq '.[0].labels[].name' 2>/dev/null || true)
+          FORCE_FLAG=""
+          if echo "$LABELS" | grep -q "^force-accept$"; then
+            FORCE_FLAG="--force"
+          fi
+          echo "force_flag=$FORCE_FLAG" >> "$GITHUB_OUTPUT"
+          CHANGED=$(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA")
+          echo "$CHANGED" > changed_files.txt
+
+      - name: Apply backfills, overrides, and rebuild outputs
+        run: |
+          FORCE_FLAG="${{ steps.inspect_merge.outputs.force_flag }}"
+          TARGET_AWARDS=""
+          while IFS= read -r f; do
+            case "$f" in
+              manual_inputs/annual_backfill/*/*.csv)
+                AWARD=$(echo "$f" | cut -d/ -f3)
+                YEAR=$(basename "$f" .csv)
+                python -m scrapers.admin_cli backfill --award "$AWARD" --year "$YEAR"
+                TARGET_AWARDS="$TARGET_AWARDS $AWARD"
+                ;;
+              manual_inputs/overrides/*.csv)
+                AWARD=$(basename "$f" .csv)
+                TARGET_AWARDS="$TARGET_AWARDS $AWARD"
+                ;;
+              manual_inputs/awards/*/*)
+                AWARD=$(echo "$f" | cut -d/ -f3)
+                TARGET_AWARDS="$TARGET_AWARDS $AWARD"
+                ;;
+              manual_inputs/callsign_aliases.csv|manual_inputs/optout.csv|config/awards.json)
+                TARGET_AWARDS="all"
+                ;;
+            esac
+          done < changed_files.txt
+
+          if echo "$TARGET_AWARDS" | grep -qw "all"; then
+            python -m scrapers.run --award all $FORCE_FLAG
+            python -m scrapers.admin_cli timeline --award all
+          else
+            for a in $(echo "$TARGET_AWARDS" | tr ' ' '\n' | sort -u | grep -v '^$'); do
+              python -m scrapers.run --award "$a" $FORCE_FLAG || true
+              python -m scrapers.admin_cli timeline --award "$a"
+            done
+          fi
+
+      - name: Commit and push rebuilt data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/ data_store/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): ingest manual updates from $GITHUB_SHA"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi
