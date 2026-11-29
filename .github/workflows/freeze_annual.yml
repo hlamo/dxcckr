@@ -75,7 +75,8 @@ jobs:
           YEAR="${{ steps.freeze_step.outputs.target_year }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data_store/ public/
+          [ -d data_store ] && git add data_store/
+          [ -d public ] && git add public/
           if ! git diff --cached --quiet; then
             git commit -m "chore(baseline): freeze ${YEAR} annual baselines"
             git pull --rebase origin main
@@ -96,7 +97,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git add data_store/ public/
+          [ -d data_store ] && git add data_store/
+          [ -d public ] && git add public/
           if ! git diff --cached --quiet; then
             git commit -m "chore(baseline): freeze ${YEAR} (${{ inputs.award }})"
             git push origin "$BRANCH"

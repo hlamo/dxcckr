@@ -97,7 +97,7 @@ class DxccAdapter(BaseAdapter):
     ) -> tuple[list[RawStationEntry], list[str]]:
         if fetched.local_path is None:
             raise ValueError("FetchedSource.local_path is required for PDF parsing")
-        words = extract_sorted_words_from_pdf(fetched.local_path)
+        words = extract_sorted_words_from_pdf(fetched.local_path, page1_body_y_ratio=0.25)
         return self.parse_words(words, category)
 
     def parse_words(
@@ -109,9 +109,9 @@ class DxccAdapter(BaseAdapter):
         if not words:
             return [], []
 
-        # 1. Title vs source_kind verification (B1)
+        # 1. Title vs source_kind verification (B1) - strictly title line (y0 < 75)
         page1_top_text = " ".join(
-            w.text for w in words if w.page_num == 1 and w.y0 < 120.0
+            w.text for w in words if w.page_num == 1 and w.y0 < 75.0
         )
         has_hr_title = "honor roll" in page1_top_text.lower()
         has_chal_title = "challenge" in page1_top_text.lower()
@@ -216,7 +216,7 @@ class DxccAdapter(BaseAdapter):
                 total_count = current_header
 
             norm_call = normalize_callsign(call_part)
-            if not norm_call or norm_call.isdigit():
+            if not norm_call or norm_call.isdigit() or not any(c.isdigit() for c in norm_call):
                 continue
 
             entries.append(

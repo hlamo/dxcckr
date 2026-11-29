@@ -55,10 +55,16 @@ def sort_page_words_by_column(
 
 def extract_sorted_words_from_pdf(
     pdf_path: Path | str,
-    header_ratio: float = 0.055,
+    header_ratio: float = 0.04,
     footer_ratio: float = 0.935,
+    page1_body_y_ratio: float = 0.25,
 ) -> list[WordBox]:
-    """Extract words from all pages of a PDF and sort them by column reading order."""
+    """Extract words from all pages of a PDF and sort them by column reading order.
+
+    On Page 1, words above page1_body_y_ratio (title/preamble paragraph) are kept
+    in raw order and excluded from column clustering so full-width prose does not
+    collapse multi-column x0 gaps.
+    """
     doc = pymupdf.open(str(pdf_path))
     all_sorted: list[WordBox] = []
     try:
@@ -67,7 +73,7 @@ def extract_sorted_words_from_pdf(
             y_min = rect.height * header_ratio
             y_max = rect.height * footer_ratio
             raw_words = page.get_text("words")
-            body_words = [
+            page_words = [
                 WordBox(
                     x0=float(w[0]),
                     y0=float(w[1]),
@@ -79,7 +85,14 @@ def extract_sorted_words_from_pdf(
                 for w in raw_words
                 if y_min <= float(w[1]) and float(w[3]) <= y_max and str(w[4]).strip()
             ]
-            all_sorted.extend(sort_page_words_by_column(body_words, page_width=rect.width))
+            if page_idx == 0:
+                p1_body_y = rect.height * page1_body_y_ratio
+                preamble = [w for w in page_words if w.y0 < p1_body_y]
+                body = [w for w in page_words if w.y0 >= p1_body_y]
+                all_sorted.extend(preamble)
+                all_sorted.extend(sort_page_words_by_column(body, page_width=rect.width))
+            else:
+                all_sorted.extend(sort_page_words_by_column(page_words, page_width=rect.width))
     finally:
         doc.close()
     return all_sorted

@@ -75,7 +75,7 @@ class VuccAdapter(BaseAdapter):
     ) -> tuple[list[RawStationEntry], list[str]]:
         if fetched.local_path is None:
             raise ValueError("FetchedSource.local_path is required for PDF parsing")
-        words = extract_sorted_words_from_pdf(fetched.local_path)
+        words = extract_sorted_words_from_pdf(fetched.local_path, page1_body_y_ratio=0.21)
         return self.parse_words(words, category)
 
     def parse_words(
@@ -115,7 +115,7 @@ class VuccAdapter(BaseAdapter):
 
             raw_token = f"{current_header}. {token}"
             norm_call = normalize_callsign(token)
-            if not norm_call or norm_call.isdigit():
+            if not norm_call or norm_call.isdigit() or not any(c.isdigit() for c in norm_call):
                 continue
 
             entries.append(
