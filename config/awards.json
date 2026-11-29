@@ -1,7 +1,7 @@
 {
   "schema_version": "2.4",
   "timezone": "Asia/Seoul",
-  "repo_url": "https://github.com/my-org/AwardRankWeb",
+  "repo_url": "https://github.com/hlamo/dxcckr",
   "awards": [
     {
       "award_id": "dxcc",
