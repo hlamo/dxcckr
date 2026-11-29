@@ -92,3 +92,57 @@ def test_yoy_all_five_statuses_and_kr_rank_delta_sign():
     # no_baseline
     apply_yoy(records, "mixed_hr", "current", None)
     assert all(r.yoy.status == "no_baseline" for r in records)
+
+
+def test_timeline_optout_preserves_original_kr_rank_gap_and_departed_station(tmp_path):
+    import json
+    from scrapers.core.callsign import AliasEntry, AliasResolver
+    from scrapers.core.config import load_awards_config, validate_against_schema
+    from scrapers.core.override import OptOutEntry
+    from scrapers.core.timeline import build_timeline
+
+    cfg = load_awards_config()
+    dxcc_cfg = next(a for a in cfg.awards if a.award_id == "dxcc")
+
+    annual_dir = tmp_path / "annual"
+    annual_dir.mkdir()
+    # 2025 baseline has HL0UP (rank 2), HL0DOWN (rank 1 - will be opted out!), HL0SAME (rank 3)
+    (annual_dir / "2025.json").write_text(_make_annual(2025).to_json(), encoding="utf-8")
+
+    # latest.json only has HL0UP (HL0SAME departed!)
+    latest_p = tmp_path / "latest.json"
+    latest_p.write_text(
+        json.dumps(
+            {
+                "source": {"source_published_at": "2026-11-29"},
+                "categories": [
+                    {
+                        "key": "mixed_hr",
+                        "total_world_stations": 520,
+                        "records": [
+                            {"callsign": "HL0UP", "aliases": [], "current_count": 338, "total_count": 352, "kr_rank": 1, "computed_global_rank": 80}
+                        ],
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    tl = build_timeline(
+        dxcc_cfg,
+        annual_dir,
+        latest_p,
+        AliasResolver([AliasEntry("DS0UP", "HL0UP", public_alias=True)]),
+        optouts=[OptOutEntry(callsign="HL0DOWN", scope="all")],
+    )
+    validate_against_schema(tl.to_dict(), "timeline")
+
+    hr_tl = tl.categories["mixed_hr"]
+    assert "HL0DOWN" not in hr_tl
+    # Original kr_rank=2 of HL0UP in 2025 is preserved (rank 1 is a gap due to opt-out)
+    assert hr_tl["HL0UP"]["2025"]["kr"] == 2
+    assert hr_tl["HL0UP"]["aliases"] == ["DS0UP"]
+    # HL0SAME departed in latest -> None
+    assert hr_tl["HL0SAME"]["latest"] is None
+
