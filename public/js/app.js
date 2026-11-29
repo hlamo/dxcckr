@@ -257,7 +257,16 @@
 
   function renderCategoryTabs(categories) {
     els.categoryTablist.innerHTML = "";
-    categories.forEach((cat) => {
+    let bandBreakInserted = false;
+    categories.forEach((cat, idx) => {
+      const isBand = /^\d+(m|cm)$/i.test(cat.key);
+      if (isBand && !bandBreakInserted && idx > 0) {
+        const br = document.createElement("span");
+        br.className = "cat-row-break";
+        br.setAttribute("aria-hidden", "true");
+        els.categoryTablist.appendChild(br);
+        bandBreakInserted = true;
+      }
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "cat-tab-btn";

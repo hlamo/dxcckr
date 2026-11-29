@@ -45,10 +45,18 @@
   margin-bottom: 8px;
 }
 
+.cat-row-break {
+  flex-basis: 100%;
+  height: 0;
+}
+
 @media (max-width: 767px) {
   .cat-tablist {
     flex-wrap: nowrap;
     overflow-x: auto;
+  }
+  .cat-row-break {
+    display: none;
   }
 }
 
