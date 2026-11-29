@@ -22,8 +22,14 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": true,
-          "current_range": [331, 340],
-          "total_range": [331, 420],
+          "current_range": [
+            331,
+            340
+          ],
+          "total_range": [
+            331,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -34,8 +40,14 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": true,
-          "current_range": [331, 340],
-          "total_range": [331, 420],
+          "current_range": [
+            331,
+            340
+          ],
+          "total_range": [
+            331,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -46,8 +58,14 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": true,
-          "current_range": [331, 340],
-          "total_range": [331, 420],
+          "current_range": [
+            331,
+            340
+          ],
+          "total_range": [
+            331,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -58,8 +76,14 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": true,
-          "current_range": [331, 340],
-          "total_range": [331, 420],
+          "current_range": [
+            331,
+            340
+          ],
+          "total_range": [
+            331,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -70,7 +94,10 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": false,
-          "current_range": [1000, 3500],
+          "current_range": [
+            1000,
+            3500
+          ],
           "total_range": null,
           "min_world_count": 20
         },
@@ -83,7 +110,10 @@
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -95,7 +125,10 @@
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -107,7 +140,10 @@
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -119,7 +155,10 @@
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 50
         },
         {
@@ -131,163 +170,205 @@
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "160m",
-          "label": "160 Meters",
+          "label": "160 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "80m",
-          "label": "80 Meters",
+          "label": "80 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "40m",
-          "label": "40 Meters",
+          "label": "40 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "30m",
-          "label": "30 Meters",
+          "label": "30 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "20m",
-          "label": "20 Meters",
+          "label": "20 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "17m",
-          "label": "17 Meters",
+          "label": "17 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "15m",
-          "label": "15 Meters",
+          "label": "15 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "12m",
-          "label": "12 Meters",
+          "label": "12 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "10m",
-          "label": "10 Meters",
+          "label": "10 M",
           "group": "Band",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 20
         },
         {
           "key": "6m",
-          "label": "6 Meters",
+          "label": "6 M",
           "group": "VHF/UHF",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 10
         },
         {
           "key": "2m",
-          "label": "2 Meters",
+          "label": "2 M",
           "group": "VHF/UHF",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [100, 420],
+          "total_range": [
+            100,
+            420
+          ],
           "min_world_count": 5
         },
         {
           "key": "70cm",
-          "label": "70 Centimeters",
+          "label": "70 CM",
           "group": "VHF/UHF",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [50, 420],
+          "total_range": [
+            50,
+            420
+          ],
           "min_world_count": 5
         },
         {
           "key": "23cm",
-          "label": "23 Centimeters",
+          "label": "23 CM",
           "group": "VHF/UHF",
           "source_kind": "standings",
           "rank_metric": "total",
           "has_current": false,
           "has_total": true,
           "current_range": null,
-          "total_range": [25, 420],
+          "total_range": [
+            25,
+            420
+          ],
           "min_world_count": 5
         }
       ]
@@ -311,7 +392,10 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": false,
-          "current_range": [100, 2500],
+          "current_range": [
+            100,
+            2500
+          ],
           "total_range": null,
           "min_world_count": 50
         }
@@ -336,7 +420,10 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": false,
-          "current_range": [100, 1200],
+          "current_range": [
+            100,
+            1200
+          ],
           "total_range": null,
           "min_world_count": 50
         },
@@ -348,7 +435,10 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": false,
-          "current_range": [100, 1200],
+          "current_range": [
+            100,
+            1200
+          ],
           "total_range": null,
           "min_world_count": 50
         }
@@ -373,7 +463,10 @@
           "rank_metric": "current",
           "has_current": true,
           "has_total": false,
-          "current_range": [1, 300],
+          "current_range": [
+            1,
+            300
+          ],
           "total_range": null,
           "min_world_count": 0
         }
