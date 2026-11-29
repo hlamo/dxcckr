@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AwardsConfig",
+  "type": "object",
+  "required": ["schema_version", "timezone", "repo_url", "awards"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.4" },
+    "timezone": { "type": "string", "minLength": 1 },
+    "repo_url": { "type": "string", "format": "uri" },
+    "awards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "award_id",
+          "label",
+          "type",
+          "adapter",
+          "enabled",
+          "rank_basis",
+          "baseline_policy",
+          "stale_after_days",
+          "kr_policy",
+          "categories"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "award_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "type": { "type": "string", "enum": ["auto", "manual"] },
+          "adapter": { "type": "string", "minLength": 1 },
+          "enabled": { "type": "boolean" },
+          "rank_basis": {
+            "type": "string",
+            "enum": ["official_single", "platform_combined", "manual_curated"]
+          },
+          "baseline_policy": {
+            "type": "string",
+            "enum": ["as_held_dec31", "source_edition_year"]
+          },
+          "stale_after_days": { "type": ["integer", "null"], "minimum": 1 },
+          "kr_policy": { "type": "string", "enum": ["base_callsign"] },
+          "categories": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "key",
+                "label",
+                "source_kind",
+                "rank_metric",
+                "has_current",
+                "has_total",
+                "current_range",
+                "total_range",
+                "min_world_count"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "key": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+                "label": { "type": "string", "minLength": 1 },
+                "group": { "type": ["string", "null"] },
+                "source_kind": {
+                  "type": "string",
+                  "enum": ["honor_roll", "standings", "challenge", "manual", "iota_hr", "iota_annual"]
+                },
+                "rank_metric": { "type": "string", "enum": ["current", "total"] },
+                "has_current": { "type": "boolean" },
+                "has_total": { "type": "boolean" },
+                "current_range": {
+                  "type": ["array", "null"],
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": { "type": "integer", "minimum": 0 }
+                },
+                "total_range": {
+                  "type": ["array", "null"],
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": { "type": "integer", "minimum": 0 }
+                },
+                "min_world_count": { "type": "integer", "minimum": 0 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

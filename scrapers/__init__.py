@@ -1,0 +1,1 @@
+"""AwardRankWeb scrapers package."""

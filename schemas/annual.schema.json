@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnnualBaseline",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "award_id",
+    "year",
+    "baseline_policy",
+    "cutoff",
+    "origin",
+    "frozen_at",
+    "frozen_by",
+    "source_published_at",
+    "source_snapshot",
+    "content_hash",
+    "categories",
+    "amendments"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.4" },
+    "award_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "year": { "type": "integer", "minimum": 1950, "maximum": 2100 },
+    "baseline_policy": { "type": "string", "enum": ["as_held_dec31", "source_edition_year"] },
+    "cutoff": { "type": "string", "minLength": 1 },
+    "origin": { "type": "string", "enum": ["auto_freeze", "manual_backfill"] },
+    "frozen_at": { "type": "string", "minLength": 1 },
+    "frozen_by": { "type": "string", "minLength": 1 },
+    "source_published_at": { "type": ["string", "null"] },
+    "source_snapshot": { "type": ["string", "null"] },
+    "content_hash": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "source_published_at", "total_world_stations", "records"],
+        "additionalProperties": false,
+        "properties": {
+          "key": { "type": "string" },
+          "source_published_at": { "type": ["string", "null"] },
+          "total_world_stations": { "type": "integer", "minimum": 0 },
+          "records": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "callsign",
+                "current_count",
+                "total_count",
+                "kr_rank",
+                "computed_global_rank",
+                "data_origin"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "callsign": { "type": "string", "minLength": 1 },
+                "current_count": { "type": ["integer", "null"], "minimum": 0 },
+                "total_count": { "type": ["integer", "null"], "minimum": 0 },
+                "kr_rank": { "type": "integer", "minimum": 1 },
+                "computed_global_rank": { "type": ["integer", "null"], "minimum": 1 },
+                "data_origin": {
+                  "type": "string",
+                  "enum": ["auto", "manual_override", "manual_award", "manual_backfill"]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "amendments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "by", "reason", "pr", "changed_records"],
+        "additionalProperties": false,
+        "properties": {
+          "at": { "type": "string" },
+          "by": { "type": "string" },
+          "reason": { "type": "string" },
+          "pr": { "type": ["string", "integer", "null"] },
+          "changed_records": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

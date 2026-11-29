@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TimelineData",
+  "type": "object",
+  "required": ["schema_version", "award_id", "years", "year_meta", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.4" },
+    "award_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "years": {
+      "type": "array",
+      "items": { "type": "integer", "minimum": 1950, "maximum": 2100 }
+    },
+    "year_meta": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["source_published_at", "world"],
+        "additionalProperties": false,
+        "properties": {
+          "origin": { "type": ["string", "null"], "enum": ["auto_freeze", "manual_backfill", null] },
+          "source_published_at": { "type": ["string", "null"] },
+          "world": {
+            "type": "object",
+            "additionalProperties": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "required": ["aliases"],
+          "properties": {
+            "aliases": { "type": "array", "items": { "type": "string" } }
+          },
+          "additionalProperties": {
+            "oneOf": [
+              { "type": "null" },
+              {
+                "type": "object",
+                "required": ["cur", "tot", "kr", "g"],
+                "additionalProperties": false,
+                "properties": {
+                  "cur": { "type": ["integer", "null"] },
+                  "tot": { "type": ["integer", "null"] },
+                  "kr": { "type": "integer", "minimum": 1 },
+                  "g": { "type": ["integer", "null"], "minimum": 1 }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

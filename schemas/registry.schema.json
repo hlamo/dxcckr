@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RegistryData",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "repo_url", "awards"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.4" },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "repo_url": { "type": "string" },
+    "awards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "award_id",
+          "label",
+          "type",
+          "enabled",
+          "status",
+          "error_message",
+          "checked_at",
+          "last_success_at",
+          "data_changed_at",
+          "source_published_at",
+          "content_hash",
+          "timeline_hash",
+          "baseline_year",
+          "annual_years",
+          "baseline_pending",
+          "manual_source_path",
+          "categories"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "award_id": { "type": "string" },
+          "label": { "type": "string" },
+          "type": { "type": "string", "enum": ["auto", "manual"] },
+          "enabled": { "type": "boolean" },
+          "status": { "type": "string", "enum": ["ok", "stale", "error", "pending"] },
+          "error_message": { "type": ["string", "null"] },
+          "checked_at": { "type": ["string", "null"] },
+          "last_success_at": { "type": ["string", "null"] },
+          "data_changed_at": { "type": ["string", "null"] },
+          "source_published_at": { "type": ["string", "null"] },
+          "content_hash": { "type": ["string", "null"] },
+          "timeline_hash": { "type": ["string", "null"] },
+          "baseline_year": { "type": ["integer", "null"] },
+          "annual_years": { "type": "array", "items": { "type": "integer" } },
+          "baseline_pending": { "type": "boolean" },
+          "manual_source_path": { "type": ["string", "null"] },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["key", "label"],
+              "additionalProperties": false,
+              "properties": {
+                "key": { "type": "string" },
+                "label": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
