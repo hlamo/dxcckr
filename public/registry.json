@@ -1,0 +1,42 @@
+{
+  "awards": [
+    {
+      "annual_years": [
+        2024,
+        2025
+      ],
+      "award_id": "dxcc",
+      "baseline_pending": false,
+      "baseline_year": 2025,
+      "categories": [
+        {
+          "key": "mixed_hr",
+          "label": "Mixed Honor Roll"
+        },
+        {
+          "key": "mixed",
+          "label": "Mixed"
+        },
+        {
+          "key": "challenge",
+          "label": "Challenge"
+        }
+      ],
+      "checked_at": "2026-11-29T02:15:00Z",
+      "content_hash": "sha256:c9ebde51a942d5fd209a5e24ddd8eead788b784b40717e153f12990ee57314c4",
+      "data_changed_at": "2026-11-29T02:15:00Z",
+      "enabled": true,
+      "error_message": null,
+      "label": "ARRL DXCC",
+      "last_success_at": "2026-11-29T02:15:00Z",
+      "manual_source_path": null,
+      "source_published_at": "2026-11-29",
+      "status": "ok",
+      "timeline_hash": "sha256:bfa00aa0471cad1750c43c0d541f9968e1e6a9120acbd05ec1d71886bdbc9597",
+      "type": "auto"
+    }
+  ],
+  "generated_at": "2026-11-29T02:15:05Z",
+  "repo_url": "https://github.com/my-org/AwardRankWeb",
+  "schema_version": "2.4"
+}

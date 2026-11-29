@@ -1,0 +1,177 @@
+{
+  "award_id": "dxcc",
+  "categories": {
+    "challenge": {
+      "HL0AAA": {
+        "2024": {
+          "cur": 2650,
+          "g": 155,
+          "kr": 1,
+          "tot": null
+        },
+        "2025": {
+          "cur": 2790,
+          "g": 130,
+          "kr": 1,
+          "tot": null
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": 2859,
+          "g": 112,
+          "kr": 1,
+          "tot": null
+        }
+      }
+    },
+    "mixed": {
+      "HL0AAA": {
+        "2025": {
+          "cur": null,
+          "g": 102,
+          "kr": 1,
+          "tot": 352
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": null,
+          "g": 95,
+          "kr": 1,
+          "tot": 355
+        }
+      },
+      "HL0BBB": {
+        "2025": {
+          "cur": null,
+          "g": 215,
+          "kr": 2,
+          "tot": 348
+        },
+        "aliases": [],
+        "latest": {
+          "cur": null,
+          "g": 210,
+          "kr": 2,
+          "tot": 348
+        }
+      }
+    },
+    "mixed_hr": {
+      "6K0DDD": {
+        "aliases": [],
+        "latest": {
+          "cur": 336,
+          "g": 180,
+          "kr": 4,
+          "tot": 336
+        }
+      },
+      "DS0CCC": {
+        "2025": {
+          "cur": 338,
+          "g": 122,
+          "kr": 3,
+          "tot": 344
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 338,
+          "g": 120,
+          "kr": 3,
+          "tot": 344
+        }
+      },
+      "HL0AAA": {
+        "2024": {
+          "cur": 336,
+          "g": 60,
+          "kr": 2,
+          "tot": 350
+        },
+        "2025": {
+          "cur": 338,
+          "g": 50,
+          "kr": 2,
+          "tot": 352
+        },
+        "aliases": [
+          "DS0AAA"
+        ],
+        "latest": {
+          "cur": 340,
+          "g": 42,
+          "kr": 1,
+          "tot": 355
+        }
+      },
+      "HL0BBB": {
+        "2024": {
+          "cur": 338,
+          "g": 44,
+          "kr": 1,
+          "tot": 348
+        },
+        "2025": {
+          "cur": 340,
+          "g": 45,
+          "kr": 1,
+          "tot": 348
+        },
+        "aliases": [],
+        "latest": {
+          "cur": 339,
+          "g": 85,
+          "kr": 2,
+          "tot": 348
+        }
+      },
+      "HL0OLD": {
+        "2025": {
+          "cur": 332,
+          "g": 310,
+          "kr": 5,
+          "tot": 332
+        },
+        "aliases": [],
+        "latest": null
+      }
+    }
+  },
+  "schema_version": "2.4",
+  "year_meta": {
+    "2024": {
+      "origin": "manual_backfill",
+      "source_published_at": "2024-12-20",
+      "world": {
+        "challenge": 8500,
+        "mixed": 33900,
+        "mixed_hr": 1180
+      }
+    },
+    "2025": {
+      "origin": "manual_backfill",
+      "source_published_at": "2025-12-28",
+      "world": {
+        "challenge": 8750,
+        "mixed": 34300,
+        "mixed_hr": 1210
+      }
+    },
+    "latest": {
+      "source_published_at": "2026-11-29",
+      "world": {
+        "challenge": 8959,
+        "mixed": 34859,
+        "mixed_hr": 1240
+      }
+    }
+  },
+  "years": [
+    2024,
+    2025
+  ]
+}

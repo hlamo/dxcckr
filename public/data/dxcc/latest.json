@@ -1,0 +1,247 @@
+{
+  "award_id": "dxcc",
+  "baseline": {
+    "available": true,
+    "frozen_at": "2025-12-31T15:30:00Z",
+    "origin": "manual_backfill",
+    "source_published_at": "2025-12-28",
+    "year": 2025
+  },
+  "categories": [
+    {
+      "has_current": true,
+      "has_total": true,
+      "key": "mixed_hr",
+      "kr_station_count": 4,
+      "label": "Mixed Honor Roll",
+      "rank_metric": "current",
+      "records": [
+        {
+          "aliases": [
+            "DS0AAA"
+          ],
+          "callsign": "HL0AAA",
+          "computed_global_rank": 42,
+          "current_count": 340,
+          "data_origin": "auto",
+          "kr_rank": 1,
+          "notes": "Honor Roll",
+          "raw_token": "340 HL0AAA/355",
+          "source_global_rank": null,
+          "total_count": 355,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 2,
+            "global_rank_delta": 8,
+            "kr_rank_delta": 1,
+            "prev_computed_global_rank": 50,
+            "prev_current_count": 338,
+            "prev_kr_rank": 2,
+            "prev_total_count": 352,
+            "status": "up",
+            "total_delta": 3
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "HL0BBB",
+          "computed_global_rank": 85,
+          "current_count": 339,
+          "data_origin": "auto",
+          "kr_rank": 2,
+          "notes": "Honor Roll",
+          "raw_token": "339 HL0BBB/348",
+          "source_global_rank": null,
+          "total_count": 348,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": -1,
+            "global_rank_delta": -40,
+            "kr_rank_delta": -1,
+            "prev_computed_global_rank": 45,
+            "prev_current_count": 340,
+            "prev_kr_rank": 1,
+            "prev_total_count": 348,
+            "status": "down",
+            "total_delta": 0
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "DS0CCC",
+          "computed_global_rank": 120,
+          "current_count": 338,
+          "data_origin": "manual_override",
+          "kr_rank": 3,
+          "notes": "보정",
+          "raw_token": "338 DS0CCC/344",
+          "source_global_rank": null,
+          "total_count": 344,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 0,
+            "global_rank_delta": 2,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 122,
+            "prev_current_count": 338,
+            "prev_kr_rank": 3,
+            "prev_total_count": 344,
+            "status": "same",
+            "total_delta": 0
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "6K0DDD",
+          "computed_global_rank": 180,
+          "current_count": 336,
+          "data_origin": "auto",
+          "kr_rank": 4,
+          "notes": "Honor Roll",
+          "raw_token": "336 6K0DDD",
+          "source_global_rank": null,
+          "total_count": 336,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": null,
+            "global_rank_delta": null,
+            "kr_rank_delta": null,
+            "prev_computed_global_rank": null,
+            "prev_current_count": null,
+            "prev_kr_rank": null,
+            "prev_total_count": null,
+            "status": "new",
+            "total_delta": null
+          }
+        }
+      ],
+      "source": {
+        "source_hash": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "source_published_at": "2026-11-29",
+        "url": "https://www.arrl.org/dxcc-standings"
+      },
+      "source_kind": "honor_roll",
+      "total_world_stations": 1240
+    },
+    {
+      "has_current": false,
+      "has_total": true,
+      "key": "mixed",
+      "kr_station_count": 2,
+      "label": "Mixed",
+      "rank_metric": "total",
+      "records": [
+        {
+          "aliases": [
+            "DS0AAA"
+          ],
+          "callsign": "HL0AAA",
+          "computed_global_rank": 95,
+          "current_count": null,
+          "data_origin": "auto",
+          "kr_rank": 1,
+          "notes": null,
+          "raw_token": "355 HL0AAA",
+          "source_global_rank": null,
+          "total_count": 355,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": null,
+            "global_rank_delta": 7,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 102,
+            "prev_current_count": null,
+            "prev_kr_rank": 1,
+            "prev_total_count": 352,
+            "status": "up",
+            "total_delta": 3
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "HL0BBB",
+          "computed_global_rank": 210,
+          "current_count": null,
+          "data_origin": "auto",
+          "kr_rank": 2,
+          "notes": null,
+          "raw_token": "348 HL0BBB",
+          "source_global_rank": null,
+          "total_count": 348,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": null,
+            "global_rank_delta": 5,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 215,
+            "prev_current_count": null,
+            "prev_kr_rank": 2,
+            "prev_total_count": 348,
+            "status": "same",
+            "total_delta": 0
+          }
+        }
+      ],
+      "source": {
+        "source_hash": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "source_published_at": "2026-11-29",
+        "url": "https://www.arrl.org/dxcc-standings"
+      },
+      "source_kind": "standings",
+      "total_world_stations": 34859
+    },
+    {
+      "has_current": true,
+      "has_total": false,
+      "key": "challenge",
+      "kr_station_count": 1,
+      "label": "Challenge",
+      "rank_metric": "current",
+      "records": [
+        {
+          "aliases": [
+            "DS0AAA"
+          ],
+          "callsign": "HL0AAA",
+          "computed_global_rank": 112,
+          "current_count": 2859,
+          "data_origin": "auto",
+          "kr_rank": 1,
+          "notes": null,
+          "raw_token": "2859 HL0AAA",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 69,
+            "global_rank_delta": 18,
+            "kr_rank_delta": 0,
+            "prev_computed_global_rank": 130,
+            "prev_current_count": 2790,
+            "prev_kr_rank": 1,
+            "prev_total_count": null,
+            "status": "up",
+            "total_delta": null
+          }
+        }
+      ],
+      "source": {
+        "source_hash": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "source_published_at": "2026-11-29",
+        "url": "https://www.arrl.org/dxcc-standings"
+      },
+      "source_kind": "challenge",
+      "total_world_stations": 8959
+    }
+  ],
+  "content_hash": "sha256:c9ebde51a942d5fd209a5e24ddd8eead788b784b40717e153f12990ee57314c4",
+  "data_changed_at": "2026-11-29T02:15:00Z",
+  "rank_basis": "official_single",
+  "schema_version": "2.4",
+  "source": {
+    "hub_url": "https://www.arrl.org/dxcc-standings",
+    "source_bundle_hash": "sha256:f99c1ba88e8583545350d62ad03f44a41f8d0f4351823b8a2bf150ebc2c5fb42",
+    "source_published_at": "2026-11-29"
+  },
+  "tie_rule": "standard_competition_1224"
+}

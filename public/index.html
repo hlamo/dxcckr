@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>대한민국 아마추어무선 통합 어워드 랭킹</title>
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/layout.css">
+  <link rel="stylesheet" href="/styles/components.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="site-title">대한민국 아마추어무선 통합 어워드 랭킹</h1>
+        <p class="site-subtitle">ARRL DXCC · IOTA · 국내 어워드 한국국 순위 및 연도별 추이</p>
+      </div>
+      <div id="header-actions" class="controls-group"></div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Award Switcher Tabs -->
+    <div id="award-tablist" class="tablist" role="tablist" aria-label="어워드 선택"></div>
+
+    <!-- Status Banners -->
+    <div id="status-banner" class="banner" role="status" hidden></div>
+
+    <!-- Category Tabs -->
+    <div id="category-tablist" class="cat-tablist" role="tablist" aria-label="부문 선택"></div>
+
+    <!-- Controls Bar -->
+    <section class="controls-bar" aria-label="조회 및 비교 옵션">
+      <div class="controls-group">
+        <label class="control-label" for="view-mode-select">순위표 보기</label>
+        <select id="view-mode-select" class="select-input">
+          <option value="latest">조회 시점 (최신)</option>
+        </select>
+
+        <label class="control-label" for="baseline-select">비교 기준</label>
+        <select id="baseline-select" class="select-input">
+          <option value="">기준선 없음</option>
+        </select>
+      </div>
+
+      <div class="controls-group">
+        <label class="control-label" for="search-input">호출부호 검색</label>
+        <input id="search-input" class="search-input" type="search" placeholder="예: HL1AAA, DS5...">
+        <button id="export-csv-btn" class="btn btn-primary" type="button">조회용 CSV 내려받기</button>
+        <a id="admin-source-link" class="btn" href="#" target="_blank" rel="noopener noreferrer" hidden>관리자 원본 CSV</a>
+      </div>
+    </section>
+
+    <!-- Meta Bar -->
+    <section id="meta-bar" class="meta-bar" aria-label="데이터 출처 및 기준 정보"></section>
+
+    <!-- Main Tabpanel -->
+    <div id="ranking-panel" role="tabpanel" tabindex="0">
+      <div id="empty-banner" class="banner banner-empty" hidden>표시할 데이터가 없습니다.</div>
+
+      <!-- Desktop Table (>= 768px) -->
+      <div id="table-wrapper" class="table-wrapper">
+        <div id="comparison-caption" class="comparison-caption"></div>
+        <table class="ranking-table" aria-describedby="comparison-caption">
+          <thead id="ranking-thead"></thead>
+          <tbody id="ranking-tbody"></tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Cards (< 768px) -->
+      <div id="mobile-cards" class="mobile-cards" aria-label="모바일 랭킹 카드 목록"></div>
+    </div>
+  </main>
+
+  <!-- Callsign Detail Drawer -->
+  <div id="detail-backdrop" class="detail-backdrop" hidden>
+    <aside id="detail-panel" class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="detail-header">
+        <h2 id="detail-title" class="detail-title"></h2>
+        <button id="detail-close-btn" class="btn" type="button" aria-label="상세 패널 닫기">닫기 (Esc)</button>
+      </div>
+      <div id="detail-aliases"></div>
+      <div class="trend-box">
+        <div id="trend-chart"></div>
+      </div>
+      <div class="table-wrapper" style="display:block;">
+        <table class="ranking-table">
+          <thead>
+            <tr>
+              <th>연도</th>
+              <th class="num">한국 순위</th>
+              <th class="num">Current</th>
+              <th class="num">Total</th>
+              <th class="num">글로벌 순위</th>
+            </tr>
+          </thead>
+          <tbody id="detail-history-tbody"></tbody>
+        </table>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-notices">
+        <li>글로벌 순위는 실제 전 세계 전체 순위가 아니라 해당 어워드 기관의 <strong>공표 목록 등재자 중 순위</strong>입니다.</li>
+        <li>등재 제외(Opt-out) 요청 시 과거 연말 기준선의 정본 순위는 유지되므로 <strong>과거 기준선 순위에 결번(예: 1위, 3위)</strong>이 생길 수 있습니다.</li>
+        <li>호출부호 변경 연결(Alias) 및 등재 제외(Opt-out) 요청은 저장소의 <code>manual_inputs/</code> Pull Request 또는 관리자에게 문의해 주세요.</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="/js/trend.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
