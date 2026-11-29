@@ -2,19 +2,52 @@
   "award_id": "vucc",
   "categories": {
     "vucc_50m": {
-      "DS0AAA": {
-        "2024": {
-          "cur": 840,
-          "g": 185,
-          "kr": 1,
+      "6K5XZE": {
+        "aliases": [],
+        "latest": {
+          "cur": 164,
+          "g": 1787,
+          "kr": 17,
           "tot": null
-        },
-        "2025": {
-          "cur": 880,
-          "g": 170,
-          "kr": 1,
+        }
+      },
+      "DS2JJV": {
+        "aliases": [],
+        "latest": {
+          "cur": 700,
+          "g": 347,
+          "kr": 2,
           "tot": null
-        },
+        }
+      },
+      "DS3EXT": {
+        "aliases": [],
+        "latest": {
+          "cur": 189,
+          "g": 1676,
+          "kr": 16,
+          "tot": null
+        }
+      },
+      "DS4AOW": {
+        "aliases": [],
+        "latest": {
+          "cur": 506,
+          "g": 615,
+          "kr": 7,
+          "tot": null
+        }
+      },
+      "DS4EJA": {
+        "aliases": [],
+        "latest": {
+          "cur": 200,
+          "g": 1605,
+          "kr": 14,
+          "tot": null
+        }
+      },
+      "DS4EOI": {
         "aliases": [],
         "latest": {
           "cur": 915,
@@ -23,33 +56,138 @@
           "tot": null
         }
       },
-      "HL0BBB": {
-        "2025": {
-          "cur": 660,
-          "g": 340,
-          "kr": 2,
-          "tot": null
-        },
+      "DS4OMS": {
         "aliases": [],
         "latest": {
-          "cur": 700,
-          "g": 310,
-          "kr": 2,
+          "cur": 100,
+          "g": 2893,
+          "kr": 20,
           "tot": null
         }
       },
-      "HL0CCC": {
-        "2025": {
-          "cur": 645,
-          "g": 425,
-          "kr": 3,
+      "DS5ACV": {
+        "aliases": [],
+        "latest": {
+          "cur": 357,
+          "g": 927,
+          "kr": 10,
           "tot": null
-        },
+        }
+      },
+      "DS5DNO": {
+        "aliases": [],
+        "latest": {
+          "cur": 250,
+          "g": 1326,
+          "kr": 11,
+          "tot": null
+        }
+      },
+      "DS5SQS": {
+        "aliases": [],
+        "latest": {
+          "cur": 100,
+          "g": 2893,
+          "kr": 20,
+          "tot": null
+        }
+      },
+      "DS5TOS": {
+        "aliases": [],
+        "latest": {
+          "cur": 200,
+          "g": 1605,
+          "kr": 14,
+          "tot": null
+        }
+      },
+      "HL2EIZ": {
+        "aliases": [],
+        "latest": {
+          "cur": 531,
+          "g": 570,
+          "kr": 6,
+          "tot": null
+        }
+      },
+      "HL2IFR": {
+        "aliases": [],
+        "latest": {
+          "cur": 550,
+          "g": 540,
+          "kr": 5,
+          "tot": null
+        }
+      },
+      "HL2KV": {
+        "aliases": [],
+        "latest": {
+          "cur": 221,
+          "g": 1460,
+          "kr": 13,
+          "tot": null
+        }
+      },
+      "HL2MHU": {
+        "aliases": [],
+        "latest": {
+          "cur": 126,
+          "g": 2123,
+          "kr": 19,
+          "tot": null
+        }
+      },
+      "HL2WA": {
+        "aliases": [],
+        "latest": {
+          "cur": 405,
+          "g": 806,
+          "kr": 8,
+          "tot": null
+        }
+      },
+      "HL2ZN": {
+        "aliases": [],
+        "latest": {
+          "cur": 364,
+          "g": 911,
+          "kr": 9,
+          "tot": null
+        }
+      },
+      "HL3AMO": {
+        "aliases": [],
+        "latest": {
+          "cur": 155,
+          "g": 1841,
+          "kr": 18,
+          "tot": null
+        }
+      },
+      "HL4CJG": {
+        "aliases": [],
+        "latest": {
+          "cur": 642,
+          "g": 411,
+          "kr": 4,
+          "tot": null
+        }
+      },
+      "HL4GAV": {
         "aliases": [],
         "latest": {
           "cur": 645,
-          "g": 420,
+          "g": 406,
           "kr": 3,
+          "tot": null
+        }
+      },
+      "HL5JYS": {
+        "aliases": [],
+        "latest": {
+          "cur": 250,
+          "g": 1326,
+          "kr": 11,
           "tot": null
         }
       }
@@ -57,29 +195,12 @@
   },
   "schema_version": "2.4",
   "year_meta": {
-    "2024": {
-      "origin": "manual_backfill",
-      "source_published_at": "2024-12-20",
-      "world": {
-        "vucc_50m": 2980
-      }
-    },
-    "2025": {
-      "origin": "manual_backfill",
-      "source_published_at": "2025-12-28",
-      "world": {
-        "vucc_50m": 3090
-      }
-    },
     "latest": {
       "source_published_at": "2026-11-29",
       "world": {
-        "vucc_50m": 3163
+        "vucc_50m": 3183
       }
     }
   },
-  "years": [
-    2024,
-    2025
-  ]
+  "years": []
 }
