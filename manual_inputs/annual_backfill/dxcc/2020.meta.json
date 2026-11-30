@@ -1,0 +1,22 @@
+{
+  "world": {
+    "mixed": 236,
+    "mixed_hr": 14,
+    "phone": 179,
+    "phone_hr": 10,
+    "cw": 105,
+    "cw_hr": 3,
+    "rtty": 56,
+    "80m": 30,
+    "40m": 63,
+    "30m": 33,
+    "20m": 61,
+    "17m": 42,
+    "15m": 85,
+    "12m": 32,
+    "10m": 59,
+    "160m": 5,
+    "challenge": 46
+  },
+  "reason": "2020년 연말 기준선 초기 백필 (2020_DXCC_Standing(Korea)_Rev_A.xlsx)"
+}

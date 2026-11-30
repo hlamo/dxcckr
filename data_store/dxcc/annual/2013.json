@@ -1,0 +1,6687 @@
+{
+  "amendments": [],
+  "award_id": "dxcc",
+  "baseline_policy": "as_held_dec31",
+  "categories": [
+    {
+      "key": "mixed",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 348
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 347
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 346
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 343
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 343
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 341
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 340
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 335
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 331
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 330
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 329
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 328
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 328
+        },
+        {
+          "callsign": "HL2KV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 325
+        },
+        {
+          "callsign": "HL1CG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 324
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 324
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 321
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 320
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 318
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 316
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 316
+        },
+        {
+          "callsign": "DS4BHW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 313
+        },
+        {
+          "callsign": "DS4AKP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 308
+        },
+        {
+          "callsign": "HL2IFR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 308
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 306
+        },
+        {
+          "callsign": "DS5FNE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 305
+        },
+        {
+          "callsign": "HL2FDW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 304
+        },
+        {
+          "callsign": "DS2QEI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": 303
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 302
+        },
+        {
+          "callsign": "DS5XEH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 301
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 300
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 300
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 33,
+          "total_count": 291
+        },
+        {
+          "callsign": "DS1BHE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 290
+        },
+        {
+          "callsign": "HL1AQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 290
+        },
+        {
+          "callsign": "HL5QY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 290
+        },
+        {
+          "callsign": "HL5BJU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 288
+        },
+        {
+          "callsign": "HL5FXP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 287
+        },
+        {
+          "callsign": "DS5GSP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 285
+        },
+        {
+          "callsign": "HL3AHQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 284
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 281
+        },
+        {
+          "callsign": "HL0RBU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 42,
+          "total_count": 279
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 43,
+          "total_count": 278
+        },
+        {
+          "callsign": "DS2AGH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 277
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 275
+        },
+        {
+          "callsign": "HL1AEY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 275
+        },
+        {
+          "callsign": "HL1IWD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 275
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 48,
+          "total_count": 271
+        },
+        {
+          "callsign": "HL1SSG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 267
+        },
+        {
+          "callsign": "HL2DJW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 50,
+          "total_count": 265
+        },
+        {
+          "callsign": "DS4NPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 263
+        },
+        {
+          "callsign": "HL3EFM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 263
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 53,
+          "total_count": 258
+        },
+        {
+          "callsign": "DS4NMJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 257
+        },
+        {
+          "callsign": "HL0CAC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 257
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 56,
+          "total_count": 254
+        },
+        {
+          "callsign": "HL3ENE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 57,
+          "total_count": 253
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 58,
+          "total_count": 249
+        },
+        {
+          "callsign": "DS3BGI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 245
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 245
+        },
+        {
+          "callsign": "HL4CUY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 245
+        },
+        {
+          "callsign": "DS4DRT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 62,
+          "total_count": 244
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 63,
+          "total_count": 242
+        },
+        {
+          "callsign": "HL1FKN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 241
+        },
+        {
+          "callsign": "6K5REL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 65,
+          "total_count": 239
+        },
+        {
+          "callsign": "DS5IPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 66,
+          "total_count": 232
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 67,
+          "total_count": 230
+        },
+        {
+          "callsign": "HL1AQB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 67,
+          "total_count": 230
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 69,
+          "total_count": 229
+        },
+        {
+          "callsign": "HL1LKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 224
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 224
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 72,
+          "total_count": 216
+        },
+        {
+          "callsign": "HL4HLD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 73,
+          "total_count": 215
+        },
+        {
+          "callsign": "HL5AP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 73,
+          "total_count": 215
+        },
+        {
+          "callsign": "HL4RBR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 75,
+          "total_count": 214
+        },
+        {
+          "callsign": "DS2GWM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 76,
+          "total_count": 213
+        },
+        {
+          "callsign": "HL1AHS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 76,
+          "total_count": 213
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 78,
+          "total_count": 212
+        },
+        {
+          "callsign": "DS4PAH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 78,
+          "total_count": 212
+        },
+        {
+          "callsign": "DS5UCP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 80,
+          "total_count": 210
+        },
+        {
+          "callsign": "6K2BTX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 207
+        },
+        {
+          "callsign": "DS4BXZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 207
+        },
+        {
+          "callsign": "DS5ANY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 83,
+          "total_count": 206
+        },
+        {
+          "callsign": "DS3CHH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 84,
+          "total_count": 204
+        },
+        {
+          "callsign": "DS4NSE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 84,
+          "total_count": 204
+        },
+        {
+          "callsign": "DS5RYB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 84,
+          "total_count": 204
+        },
+        {
+          "callsign": "DS4BGR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 87,
+          "total_count": 203
+        },
+        {
+          "callsign": "HL5NLQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 87,
+          "total_count": 203
+        },
+        {
+          "callsign": "6M0YC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 89,
+          "total_count": 202
+        },
+        {
+          "callsign": "DS1CCU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 89,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL2KCS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 89,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL0Z",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 92,
+          "total_count": 201
+        },
+        {
+          "callsign": "HL5BUV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 92,
+          "total_count": 201
+        },
+        {
+          "callsign": "HL0EXN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 94,
+          "total_count": 199
+        },
+        {
+          "callsign": "DS5ISO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 95,
+          "total_count": 196
+        },
+        {
+          "callsign": "HL2KAT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 96,
+          "total_count": 192
+        },
+        {
+          "callsign": "DS5SWL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 97,
+          "total_count": 189
+        },
+        {
+          "callsign": "HL1ORP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 97,
+          "total_count": 189
+        },
+        {
+          "callsign": "DS2AXU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 99,
+          "total_count": 187
+        },
+        {
+          "callsign": "HL1EJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 100,
+          "total_count": 186
+        },
+        {
+          "callsign": "HL2KZW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 101,
+          "total_count": 184
+        },
+        {
+          "callsign": "HL1TXQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 102,
+          "total_count": 181
+        },
+        {
+          "callsign": "HL4GIK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 102,
+          "total_count": 181
+        },
+        {
+          "callsign": "HL5NJE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 102,
+          "total_count": 181
+        },
+        {
+          "callsign": "HL2XTS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 105,
+          "total_count": 180
+        },
+        {
+          "callsign": "DS2CXN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 106,
+          "total_count": 176
+        },
+        {
+          "callsign": "HL5BMX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 107,
+          "total_count": 175
+        },
+        {
+          "callsign": "HL4CIS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 108,
+          "total_count": 172
+        },
+        {
+          "callsign": "HL0Y",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 109,
+          "total_count": 169
+        },
+        {
+          "callsign": "6K5RFO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 110,
+          "total_count": 168
+        },
+        {
+          "callsign": "DS4AEN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 111,
+          "total_count": 161
+        },
+        {
+          "callsign": "DS4AOW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 111,
+          "total_count": 161
+        },
+        {
+          "callsign": "DS2BSK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 113,
+          "total_count": 160
+        },
+        {
+          "callsign": "DS3DGA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 114,
+          "total_count": 159
+        },
+        {
+          "callsign": "HL2DNN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 115,
+          "total_count": 158
+        },
+        {
+          "callsign": "HL0O",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 116,
+          "total_count": 157
+        },
+        {
+          "callsign": "DS4FKX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 117,
+          "total_count": 156
+        },
+        {
+          "callsign": "HL5FRF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 118,
+          "total_count": 155
+        },
+        {
+          "callsign": "DS1GQS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 119,
+          "total_count": 154
+        },
+        {
+          "callsign": "DS4GKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 120,
+          "total_count": 152
+        },
+        {
+          "callsign": "HL0U",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 120,
+          "total_count": 152
+        },
+        {
+          "callsign": "HL2XIQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 120,
+          "total_count": 152
+        },
+        {
+          "callsign": "6M0HZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 123,
+          "total_count": 148
+        },
+        {
+          "callsign": "DS2QJS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 124,
+          "total_count": 146
+        },
+        {
+          "callsign": "HL0ZX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 125,
+          "total_count": 145
+        },
+        {
+          "callsign": "6K5THV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 126,
+          "total_count": 144
+        },
+        {
+          "callsign": "HL3EGR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 126,
+          "total_count": 144
+        },
+        {
+          "callsign": "HL1AZH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 128,
+          "total_count": 142
+        },
+        {
+          "callsign": "HL3EHK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 129,
+          "total_count": 137
+        },
+        {
+          "callsign": "HL5BHH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 130,
+          "total_count": 134
+        },
+        {
+          "callsign": "DS5RLI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 131,
+          "total_count": 133
+        },
+        {
+          "callsign": "DS3CPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 132,
+          "total_count": 132
+        },
+        {
+          "callsign": "HL4CEL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 133,
+          "total_count": 131
+        },
+        {
+          "callsign": "HL0CBD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 134,
+          "total_count": 130
+        },
+        {
+          "callsign": "HL4CBI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 135,
+          "total_count": 129
+        },
+        {
+          "callsign": "DS5WSA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 136,
+          "total_count": 128
+        },
+        {
+          "callsign": "HL4CYG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 136,
+          "total_count": 128
+        },
+        {
+          "callsign": "HL2SQQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 138,
+          "total_count": 123
+        },
+        {
+          "callsign": "HL5YI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 138,
+          "total_count": 123
+        },
+        {
+          "callsign": "6K2GCW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS4FET",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS4NYE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 122
+        },
+        {
+          "callsign": "HL5AEX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 122
+        },
+        {
+          "callsign": "HL5NFU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS0NO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 121
+        },
+        {
+          "callsign": "HL5NAE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 121
+        },
+        {
+          "callsign": "DS4GEX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 147,
+          "total_count": 117
+        },
+        {
+          "callsign": "DS0IC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 148,
+          "total_count": 116
+        },
+        {
+          "callsign": "DS1REE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 148,
+          "total_count": 116
+        },
+        {
+          "callsign": "DS3HWS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 150,
+          "total_count": 115
+        },
+        {
+          "callsign": "HL3QVZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 151,
+          "total_count": 113
+        },
+        {
+          "callsign": "HL5NDQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 151,
+          "total_count": 113
+        },
+        {
+          "callsign": "HL0B",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 153,
+          "total_count": 112
+        },
+        {
+          "callsign": "HL1JV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 153,
+          "total_count": 112
+        },
+        {
+          "callsign": "HL5URV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 155,
+          "total_count": 111
+        },
+        {
+          "callsign": "6L0V",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS1AFU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS3GPT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS4EOI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL2MDS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL5BGJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL9RY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 110
+        },
+        {
+          "callsign": "6K0VM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5OYE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 109
+        },
+        {
+          "callsign": "HL3EQG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 109
+        },
+        {
+          "callsign": "6K2ABX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 166,
+          "total_count": 108
+        },
+        {
+          "callsign": "DS4GGM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 166,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL3QZH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 166,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL5ADQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 166,
+          "total_count": 108
+        },
+        {
+          "callsign": "DS0ZR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 170,
+          "total_count": 107
+        },
+        {
+          "callsign": "DS4DTG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 170,
+          "total_count": 107
+        },
+        {
+          "callsign": "HL1KIS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 170,
+          "total_count": 107
+        },
+        {
+          "callsign": "HL5JCB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 170,
+          "total_count": 107
+        },
+        {
+          "callsign": "HL4GKR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 174,
+          "total_count": 105
+        },
+        {
+          "callsign": "HL9AX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 174,
+          "total_count": 105
+        },
+        {
+          "callsign": "6K5BHZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 176,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS2EKY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 176,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS4DBG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 176,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL0APQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 176,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL2KXT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 176,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS2CFV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS2EIT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS2KGJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS4FFD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL1TMU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL2ADO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL5BVQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 181,
+          "total_count": 103
+        },
+        {
+          "callsign": "6K2CFI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "6K5AYC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "DS0TO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "DS1OFE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "DS4GKG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "HL1AVS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "HL5PVN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 188,
+          "total_count": 102
+        },
+        {
+          "callsign": "6K2BSW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "6K2CLF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "6K5RPZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "DS2UAL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "DS4FOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL0BHQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL3QP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 195,
+          "total_count": 101
+        },
+        {
+          "callsign": "6K2BYF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 202,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL105KRC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 202,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL9KB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 202,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL9MM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 202,
+          "total_count": 100
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 205
+    },
+    {
+      "key": "mixed_hr",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": 340,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 348
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": 339,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 343
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": 338,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 346
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": 337,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 340
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": 337,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 341
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": 336,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 347
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": 334,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 343
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 7
+    },
+    {
+      "key": "phone",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 347
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 341
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 341
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 340
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 339
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 339
+        },
+        {
+          "callsign": "HL5BDD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 335
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 332
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 330
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 329
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 327
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 327
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 327
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 324
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 317
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 315
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 313
+        },
+        {
+          "callsign": "HL2KV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 312
+        },
+        {
+          "callsign": "DS4BHW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 310
+        },
+        {
+          "callsign": "HL1CG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 309
+        },
+        {
+          "callsign": "DS4AKP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 307
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 307
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 301
+        },
+        {
+          "callsign": "DS5XEH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 301
+        },
+        {
+          "callsign": "HL2IFR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 298
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 289
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 288
+        },
+        {
+          "callsign": "HL5BJU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 288
+        },
+        {
+          "callsign": "HL5FXP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 287
+        },
+        {
+          "callsign": "DS5GSP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 283
+        },
+        {
+          "callsign": "DS2PQP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 278
+        },
+        {
+          "callsign": "DS2LGK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 274
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 33,
+          "total_count": 273
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 271
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 271
+        },
+        {
+          "callsign": "DS5FNE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 36,
+          "total_count": 267
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 266
+        },
+        {
+          "callsign": "HL0RBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 265
+        },
+        {
+          "callsign": "HL0RBU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 265
+        },
+        {
+          "callsign": "DS3EXX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 264
+        },
+        {
+          "callsign": "DS4NPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 261
+        },
+        {
+          "callsign": "HL3AHQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 261
+        },
+        {
+          "callsign": "HL2FDW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 43,
+          "total_count": 259
+        },
+        {
+          "callsign": "HL3EFM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 254
+        },
+        {
+          "callsign": "DS1BHE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 253
+        },
+        {
+          "callsign": "HL3ENE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 46,
+          "total_count": 248
+        },
+        {
+          "callsign": "DS2AGH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 47,
+          "total_count": 245
+        },
+        {
+          "callsign": "DS3BGI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 47,
+          "total_count": 245
+        },
+        {
+          "callsign": "DS5SME",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 242
+        },
+        {
+          "callsign": "HL5BLF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 242
+        },
+        {
+          "callsign": "6K5REL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 239
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 239
+        },
+        {
+          "callsign": "DS1CPT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 53,
+          "total_count": 233
+        },
+        {
+          "callsign": "HL2DJW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 232
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 55,
+          "total_count": 231
+        },
+        {
+          "callsign": "HL1AQB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 56,
+          "total_count": 229
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 57,
+          "total_count": 225
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 58,
+          "total_count": 224
+        },
+        {
+          "callsign": "HL1OYF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 221
+        },
+        {
+          "callsign": "DS2QIQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 60,
+          "total_count": 217
+        },
+        {
+          "callsign": "HL1LKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 60,
+          "total_count": 217
+        },
+        {
+          "callsign": "HL1AHS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 62,
+          "total_count": 213
+        },
+        {
+          "callsign": "HL5YAW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 62,
+          "total_count": 213
+        },
+        {
+          "callsign": "DS5TGK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 210
+        },
+        {
+          "callsign": "DS5UCP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 210
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 66,
+          "total_count": 208
+        },
+        {
+          "callsign": "DS4PAH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 66,
+          "total_count": 208
+        },
+        {
+          "callsign": "HL0CAC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 68,
+          "total_count": 207
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 69,
+          "total_count": 206
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 205
+        },
+        {
+          "callsign": "6K5SSR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 71,
+          "total_count": 204
+        },
+        {
+          "callsign": "DS4NSE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 71,
+          "total_count": 204
+        },
+        {
+          "callsign": "DS5RYB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 73,
+          "total_count": 203
+        },
+        {
+          "callsign": "HL5NLQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 73,
+          "total_count": 203
+        },
+        {
+          "callsign": "6M0YC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 75,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL2KCS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 75,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL0EXN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 77,
+          "total_count": 199
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 78,
+          "total_count": 193
+        },
+        {
+          "callsign": "HL2KAT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 79,
+          "total_count": 192
+        },
+        {
+          "callsign": "HL4CVO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 80,
+          "total_count": 189
+        },
+        {
+          "callsign": "HL1AEY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 188
+        },
+        {
+          "callsign": "HL1ORP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 188
+        },
+        {
+          "callsign": "HL2KZW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 83,
+          "total_count": 184
+        },
+        {
+          "callsign": "HL5BUV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 83,
+          "total_count": 184
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 85,
+          "total_count": 183
+        },
+        {
+          "callsign": "HL4GIK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 86,
+          "total_count": 181
+        },
+        {
+          "callsign": "DS5SWL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 87,
+          "total_count": 179
+        },
+        {
+          "callsign": "DS4NMJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 88,
+          "total_count": 174
+        },
+        {
+          "callsign": "HL5BMX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 88,
+          "total_count": 174
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 90,
+          "total_count": 173
+        },
+        {
+          "callsign": "DS2CXN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 91,
+          "total_count": 172
+        },
+        {
+          "callsign": "DS4BXZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 92,
+          "total_count": 170
+        },
+        {
+          "callsign": "DS2KLF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 93,
+          "total_count": 169
+        },
+        {
+          "callsign": "6K5RFO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 94,
+          "total_count": 168
+        },
+        {
+          "callsign": "DS5MHE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 95,
+          "total_count": 165
+        },
+        {
+          "callsign": "HL5NJE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 95,
+          "total_count": 165
+        },
+        {
+          "callsign": "HL5JFM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 97,
+          "total_count": 164
+        },
+        {
+          "callsign": "DS1NEI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 98,
+          "total_count": 163
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 99,
+          "total_count": 162
+        },
+        {
+          "callsign": "HL2DNN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 100,
+          "total_count": 158
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 101,
+          "total_count": 156
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 102,
+          "total_count": 154
+        },
+        {
+          "callsign": "6K2BTX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 103,
+          "total_count": 151
+        },
+        {
+          "callsign": "DS1GQS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 103,
+          "total_count": 151
+        },
+        {
+          "callsign": "HL0U",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 105,
+          "total_count": 150
+        },
+        {
+          "callsign": "DS2CYI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 106,
+          "total_count": 147
+        },
+        {
+          "callsign": "6M0HZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 107,
+          "total_count": 145
+        },
+        {
+          "callsign": "6K5THV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 108,
+          "total_count": 144
+        },
+        {
+          "callsign": "HL3EGR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 108,
+          "total_count": 144
+        },
+        {
+          "callsign": "DS5ANY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 110,
+          "total_count": 141
+        },
+        {
+          "callsign": "HL1FKN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 110,
+          "total_count": 141
+        },
+        {
+          "callsign": "DS2CFQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 112,
+          "total_count": 133
+        },
+        {
+          "callsign": "DS4AEN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 113,
+          "total_count": 132
+        },
+        {
+          "callsign": "HL4GAV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 114,
+          "total_count": 131
+        },
+        {
+          "callsign": "HL9TB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 114,
+          "total_count": 131
+        },
+        {
+          "callsign": "HL4CYG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 116,
+          "total_count": 128
+        },
+        {
+          "callsign": "DS5DYM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 117,
+          "total_count": 126
+        },
+        {
+          "callsign": "HL3ADI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 118,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL5BHH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 118,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL5FRG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 118,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL1SRJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 121,
+          "total_count": 124
+        },
+        {
+          "callsign": "DS3CPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 122,
+          "total_count": 123
+        },
+        {
+          "callsign": "HL4CBI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 122,
+          "total_count": 123
+        },
+        {
+          "callsign": "DS4NYE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 124,
+          "total_count": 122
+        },
+        {
+          "callsign": "HL1IHU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 124,
+          "total_count": 122
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 124,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS4FET",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 127,
+          "total_count": 121
+        },
+        {
+          "callsign": "DS5HVJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 127,
+          "total_count": 121
+        },
+        {
+          "callsign": "HL5NAE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 129,
+          "total_count": 120
+        },
+        {
+          "callsign": "DS3GLW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 130,
+          "total_count": 119
+        },
+        {
+          "callsign": "DS2BSK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 131,
+          "total_count": 117
+        },
+        {
+          "callsign": "DS3ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 131,
+          "total_count": 117
+        },
+        {
+          "callsign": "DS4GKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 133,
+          "total_count": 116
+        },
+        {
+          "callsign": "HL2VA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 133,
+          "total_count": 116
+        },
+        {
+          "callsign": "HL9HP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 133,
+          "total_count": 116
+        },
+        {
+          "callsign": "DS3HWS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 136,
+          "total_count": 115
+        },
+        {
+          "callsign": "HL3EPH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 136,
+          "total_count": 115
+        },
+        {
+          "callsign": "DS2GBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 138,
+          "total_count": 114
+        },
+        {
+          "callsign": "HL0T",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 138,
+          "total_count": 114
+        },
+        {
+          "callsign": "HL5NDQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 140,
+          "total_count": 113
+        },
+        {
+          "callsign": "HL1SYB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 141,
+          "total_count": 111
+        },
+        {
+          "callsign": "DS3FGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 142,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL0BLA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 142,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL1JV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 142,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS3GPT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5ARL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5YOV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 109
+        },
+        {
+          "callsign": "HL0AGD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 145,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS1AFU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 149,
+          "total_count": 108
+        },
+        {
+          "callsign": "DS0ZR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 150,
+          "total_count": 107
+        },
+        {
+          "callsign": "DS1DAL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 150,
+          "total_count": 107
+        },
+        {
+          "callsign": "DS4DTG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 150,
+          "total_count": 107
+        },
+        {
+          "callsign": "DS2DMA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 153,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL4YD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 153,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL4GKR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 155,
+          "total_count": 105
+        },
+        {
+          "callsign": "HL0APQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL1KIS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL2KXT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL5BPF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 156,
+          "total_count": 104
+        },
+        {
+          "callsign": "6K0VM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 160,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS2CFV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 160,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL5BFM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 162,
+          "total_count": 102
+        },
+        {
+          "callsign": "DS1OFE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL3EYL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL5AP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL5FDY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 163,
+          "total_count": 101
+        },
+        {
+          "callsign": "6K2CLF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 167,
+          "total_count": 100
+        },
+        {
+          "callsign": "DS2QJS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 167,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL2KDA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 167,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL3QP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 167,
+          "total_count": 100
+        },
+        {
+          "callsign": "HL9TN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 167,
+          "total_count": 100
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 171
+    },
+    {
+      "key": "phone_hr",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": 339,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 347
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": 337,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 341
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": 335,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 339
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": 333,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 341
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": 332,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 340
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": 331,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 339
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 6
+    },
+    {
+      "key": "cw",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 340
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 338
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 335
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 335
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 315
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 304
+        },
+        {
+          "callsign": "HL1CG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 301
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 301
+        },
+        {
+          "callsign": "HL1AV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 297
+        },
+        {
+          "callsign": "HL2KV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 294
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 290
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 288
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 287
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 286
+        },
+        {
+          "callsign": "HL2FDW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 278
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 273
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 268
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 255
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 254
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 251
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 250
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 247
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 246
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 243
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 237
+        },
+        {
+          "callsign": "HL5CL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 231
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 223
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": 217
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": 217
+        },
+        {
+          "callsign": "DS5IPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 214
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 207
+        },
+        {
+          "callsign": "HL1AEY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 203
+        },
+        {
+          "callsign": "DS1CCU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 33,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL5QY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 201
+        },
+        {
+          "callsign": "DS1BHE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 36,
+          "total_count": 193
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 192
+        },
+        {
+          "callsign": "DS2GWM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 188
+        },
+        {
+          "callsign": "HL0Z",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 187
+        },
+        {
+          "callsign": "DS4NMJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 186
+        },
+        {
+          "callsign": "HL1IWD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 186
+        },
+        {
+          "callsign": "DS4BGR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 42,
+          "total_count": 185
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 42,
+          "total_count": 185
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 180
+        },
+        {
+          "callsign": "HL0CAC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 178
+        },
+        {
+          "callsign": "HL4HLD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 46,
+          "total_count": 177
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 47,
+          "total_count": 175
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 48,
+          "total_count": 172
+        },
+        {
+          "callsign": "DS4DRT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 167
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 50,
+          "total_count": 165
+        },
+        {
+          "callsign": "HL3AHQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 162
+        },
+        {
+          "callsign": "DS4BXZ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 52,
+          "total_count": 161
+        },
+        {
+          "callsign": "HL2DJW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 52,
+          "total_count": 161
+        },
+        {
+          "callsign": "HL5AP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 160
+        },
+        {
+          "callsign": "6K2BTX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 55,
+          "total_count": 153
+        },
+        {
+          "callsign": "DS3DGA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 56,
+          "total_count": 150
+        },
+        {
+          "callsign": "DS4AOW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 57,
+          "total_count": 146
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 58,
+          "total_count": 143
+        },
+        {
+          "callsign": "HL4CIS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 139
+        },
+        {
+          "callsign": "DS4BHW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 60,
+          "total_count": 133
+        },
+        {
+          "callsign": "DS5ANY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 60,
+          "total_count": 133
+        },
+        {
+          "callsign": "HL3EHK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 62,
+          "total_count": 131
+        },
+        {
+          "callsign": "HL4CUY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 63,
+          "total_count": 128
+        },
+        {
+          "callsign": "DS4FKX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 124
+        },
+        {
+          "callsign": "HL5BUV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 124
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 66,
+          "total_count": 123
+        },
+        {
+          "callsign": "DS2AGH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 67,
+          "total_count": 118
+        },
+        {
+          "callsign": "DS5WKW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 67,
+          "total_count": 118
+        },
+        {
+          "callsign": "6K2GCW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 69,
+          "total_count": 116
+        },
+        {
+          "callsign": "HL1AZH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 114
+        },
+        {
+          "callsign": "HL1TXQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 114
+        },
+        {
+          "callsign": "HL2SQQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 70,
+          "total_count": 114
+        },
+        {
+          "callsign": "DS2BSK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 73,
+          "total_count": 112
+        },
+        {
+          "callsign": "HL5URV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 74,
+          "total_count": 111
+        },
+        {
+          "callsign": "HL5NJE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 75,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS1REE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 76,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5OYE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 76,
+          "total_count": 109
+        },
+        {
+          "callsign": "HL5BGJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 76,
+          "total_count": 109
+        },
+        {
+          "callsign": "HL5NFU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 79,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL5YI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 79,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL1FKN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL4RBR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 81,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL2MVS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 83,
+          "total_count": 105
+        },
+        {
+          "callsign": "HL5PB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 83,
+          "total_count": 105
+        },
+        {
+          "callsign": "6L0UR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 85,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL1KXS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 85,
+          "total_count": 103
+        },
+        {
+          "callsign": "6K5BXQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 87,
+          "total_count": 101
+        },
+        {
+          "callsign": "DS2EKY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 87,
+          "total_count": 101
+        },
+        {
+          "callsign": "DS1AFL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 89,
+          "total_count": 100
+        },
+        {
+          "callsign": "DS5VTG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 89,
+          "total_count": 100
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 90
+    },
+    {
+      "key": "cw_hr",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": 333,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 340
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": 332,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 335
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": 331,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 338
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 3
+    },
+    {
+      "key": "rtty",
+      "records": [
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 285
+        },
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 278
+        },
+        {
+          "callsign": "HL2FDW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 213
+        },
+        {
+          "callsign": "HL2KV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 208
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 201
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 193
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 193
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 186
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 174
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 172
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 170
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 158
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 157
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 154
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 149
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 148
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 145
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 132
+        },
+        {
+          "callsign": "DS4GKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 131
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 128
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 126
+        },
+        {
+          "callsign": "HL3AHQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 124
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 114
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 114
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL1LKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 104
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 29
+    },
+    {
+      "key": "80m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 314
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 224
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 133
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 117
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 116
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 113
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 112
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 112
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 107
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 105
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 102
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 101
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 101
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 100
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 22
+    },
+    {
+      "key": "40m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 341
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 288
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 234
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 232
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 214
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 209
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 205
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 193
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 182
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 179
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 175
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 174
+        },
+        {
+          "callsign": "DS4BHW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 173
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 168
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 167
+        },
+        {
+          "callsign": "DS1CPT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 157
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 149
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 144
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 139
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 130
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 130
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 126
+        },
+        {
+          "callsign": "HL1SSG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 126
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 124
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 123
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 123
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 121
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 119
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 119
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 113
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 113
+        },
+        {
+          "callsign": "HL4HLD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 112
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 111
+        },
+        {
+          "callsign": "DS5ANY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 36,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 109
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 108
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 107
+        },
+        {
+          "callsign": "HL5BDD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 42,
+          "total_count": 105
+        },
+        {
+          "callsign": "DS4FKX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 43,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS1CCU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 102
+        },
+        {
+          "callsign": "HL1IWD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 102
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 45
+    },
+    {
+      "key": "30m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 312
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 222
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 206
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 168
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 161
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 155
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 151
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 151
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 149
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 139
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 138
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 119
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 108
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 105
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 14
+    },
+    {
+      "key": "20m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 343
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 333
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 317
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 303
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 298
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 280
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 279
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 273
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 268
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 262
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 259
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 259
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 230
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 222
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 217
+        },
+        {
+          "callsign": "DS5XEH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 210
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 202
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 201
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 190
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 186
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 180
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 178
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 171
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 167
+        },
+        {
+          "callsign": "HL5BJU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 165
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 162
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": 161
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 152
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 150
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 148
+        },
+        {
+          "callsign": "DS5ANY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 147
+        },
+        {
+          "callsign": "DS4AKP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 33,
+          "total_count": 141
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 130
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 126
+        },
+        {
+          "callsign": "DS5FNE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 126
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL5FXP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 123
+        },
+        {
+          "callsign": "HL5BUV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 116
+        },
+        {
+          "callsign": "HL0CAC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 112
+        },
+        {
+          "callsign": "HL0O",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 101
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 41
+    },
+    {
+      "key": "17m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 329
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 230
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 228
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 228
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 219
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 202
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 188
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 178
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 168
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 167
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 167
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 165
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 154
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 154
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 154
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 152
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 147
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 127
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 117
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 115
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 111
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 111
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 104
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 104
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 24
+    },
+    {
+      "key": "15m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 330
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 322
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 297
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 291
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 290
+        },
+        {
+          "callsign": "DS4AKP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 289
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 289
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 283
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 278
+        },
+        {
+          "callsign": "DS5XEH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 262
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 245
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 244
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 242
+        },
+        {
+          "callsign": "DS2LGK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 237
+        },
+        {
+          "callsign": "DS4NPL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 233
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 229
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 225
+        },
+        {
+          "callsign": "DS1CPT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 222
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 222
+        },
+        {
+          "callsign": "HL5BJU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 220
+        },
+        {
+          "callsign": "DS3BGI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 219
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 219
+        },
+        {
+          "callsign": "DS3EXX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 218
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 212
+        },
+        {
+          "callsign": "HL3EFM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 211
+        },
+        {
+          "callsign": "HL5FXP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 206
+        },
+        {
+          "callsign": "HL0CAC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 205
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": 198
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 195
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL0EXN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 194
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 194
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 185
+        },
+        {
+          "callsign": "HL4HLD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 181
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 36,
+          "total_count": 180
+        },
+        {
+          "callsign": "HL4GIK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 178
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 38,
+          "total_count": 177
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 174
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 40,
+          "total_count": 172
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 171
+        },
+        {
+          "callsign": "HL4RBR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 171
+        },
+        {
+          "callsign": "DS4BHW",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 43,
+          "total_count": 170
+        },
+        {
+          "callsign": "6K5REL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 168
+        },
+        {
+          "callsign": "HL1ORP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 168
+        },
+        {
+          "callsign": "HL5BUV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 46,
+          "total_count": 166
+        },
+        {
+          "callsign": "DS5UCP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 47,
+          "total_count": 165
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 48,
+          "total_count": 163
+        },
+        {
+          "callsign": "DS2KLF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 162
+        },
+        {
+          "callsign": "DS5KJR",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 49,
+          "total_count": 162
+        },
+        {
+          "callsign": "DS2AXU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 51,
+          "total_count": 159
+        },
+        {
+          "callsign": "DS5BRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 52,
+          "total_count": 158
+        },
+        {
+          "callsign": "DS5SWL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 53,
+          "total_count": 145
+        },
+        {
+          "callsign": "DS4AEN",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 144
+        },
+        {
+          "callsign": "DS4DRT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 54,
+          "total_count": 144
+        },
+        {
+          "callsign": "DS2GWM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 56,
+          "total_count": 143
+        },
+        {
+          "callsign": "DS4GKF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 57,
+          "total_count": 139
+        },
+        {
+          "callsign": "HL4CCM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 58,
+          "total_count": 131
+        },
+        {
+          "callsign": "DS4PAH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 59,
+          "total_count": 129
+        },
+        {
+          "callsign": "DS1NEI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 60,
+          "total_count": 128
+        },
+        {
+          "callsign": "HL0O",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 61,
+          "total_count": 119
+        },
+        {
+          "callsign": "DS5HVJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 62,
+          "total_count": 117
+        },
+        {
+          "callsign": "DS3HWS",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 63,
+          "total_count": 113
+        },
+        {
+          "callsign": "DS3DGA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 64,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS2GBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 65,
+          "total_count": 107
+        },
+        {
+          "callsign": "DS2BSK",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 66,
+          "total_count": 106
+        },
+        {
+          "callsign": "DS0IC",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 67,
+          "total_count": 103
+        },
+        {
+          "callsign": "DS3FGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 68,
+          "total_count": 102
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 68
+    },
+    {
+      "key": "12m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 283
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 200
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 195
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 168
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 166
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 154
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 153
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 149
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 143
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 123
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 118
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 114
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 113
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 110
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 109
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 106
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 104
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 103
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 102
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 19
+    },
+    {
+      "key": "10m",
+      "records": [
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 301
+        },
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": 290
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": 287
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": 256
+        },
+        {
+          "callsign": "DS4AKP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": 242
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": 241
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": 233
+        },
+        {
+          "callsign": "DS5XEH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": 218
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": 213
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": 206
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": 200
+        },
+        {
+          "callsign": "HL1IE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": 197
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": 190
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": 187
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": 183
+        },
+        {
+          "callsign": "HL0C",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": 182
+        },
+        {
+          "callsign": "DS3BGI",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": 179
+        },
+        {
+          "callsign": "DS4BBL",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": 178
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": 174
+        },
+        {
+          "callsign": "HL2DBP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": 161
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": 160
+        },
+        {
+          "callsign": "HL9HH",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": 159
+        },
+        {
+          "callsign": "HL1VAU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": 154
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": 152
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": 145
+        },
+        {
+          "callsign": "HL4HLD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": 140
+        },
+        {
+          "callsign": "HL5BJU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 137
+        },
+        {
+          "callsign": "HL5FXP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": 137
+        },
+        {
+          "callsign": "HL1SX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 29,
+          "total_count": 133
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 30,
+          "total_count": 127
+        },
+        {
+          "callsign": "DS5AAQ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 31,
+          "total_count": 125
+        },
+        {
+          "callsign": "HL5NBM",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 32,
+          "total_count": 124
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 33,
+          "total_count": 122
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 34,
+          "total_count": 120
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 119
+        },
+        {
+          "callsign": "HL1IWD",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 35,
+          "total_count": 119
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 118
+        },
+        {
+          "callsign": "HL5UOG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 37,
+          "total_count": 118
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 116
+        },
+        {
+          "callsign": "HL9NVT",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 39,
+          "total_count": 116
+        },
+        {
+          "callsign": "DS1CCU",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 41,
+          "total_count": 114
+        },
+        {
+          "callsign": "HL1ORP",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 42,
+          "total_count": 113
+        },
+        {
+          "callsign": "DS2GOO",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 43,
+          "total_count": 111
+        },
+        {
+          "callsign": "DS5QLJ",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 44,
+          "total_count": 110
+        },
+        {
+          "callsign": "DS3EXX",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 45,
+          "total_count": 108
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 46,
+          "total_count": 101
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 46
+    },
+    {
+      "key": "160m",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": null,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": 211
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 1
+    },
+    {
+      "key": "challenge",
+      "records": [
+        {
+          "callsign": "HL3IUA",
+          "computed_global_rank": null,
+          "current_count": 2782,
+          "data_origin": "manual_backfill",
+          "kr_rank": 1,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5USH",
+          "computed_global_rank": null,
+          "current_count": 1968,
+          "data_origin": "manual_backfill",
+          "kr_rank": 2,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5RNM",
+          "computed_global_rank": null,
+          "current_count": 1771,
+          "data_origin": "manual_backfill",
+          "kr_rank": 3,
+          "total_count": null
+        },
+        {
+          "callsign": "HL2KV",
+          "computed_global_rank": null,
+          "current_count": 1754,
+          "data_origin": "manual_backfill",
+          "kr_rank": 4,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5ACV",
+          "computed_global_rank": null,
+          "current_count": 1727,
+          "data_origin": "manual_backfill",
+          "kr_rank": 5,
+          "total_count": null
+        },
+        {
+          "callsign": "HL3DE",
+          "computed_global_rank": null,
+          "current_count": 1671,
+          "data_origin": "manual_backfill",
+          "kr_rank": 6,
+          "total_count": null
+        },
+        {
+          "callsign": "HL2CFY",
+          "computed_global_rank": null,
+          "current_count": 1654,
+          "data_origin": "manual_backfill",
+          "kr_rank": 7,
+          "total_count": null
+        },
+        {
+          "callsign": "HL3GOB",
+          "computed_global_rank": null,
+          "current_count": 1598,
+          "data_origin": "manual_backfill",
+          "kr_rank": 8,
+          "total_count": null
+        },
+        {
+          "callsign": "HL1AV",
+          "computed_global_rank": null,
+          "current_count": 1594,
+          "data_origin": "manual_backfill",
+          "kr_rank": 9,
+          "total_count": null
+        },
+        {
+          "callsign": "HL5FBT",
+          "computed_global_rank": null,
+          "current_count": 1576,
+          "data_origin": "manual_backfill",
+          "kr_rank": 10,
+          "total_count": null
+        },
+        {
+          "callsign": "HL4XM",
+          "computed_global_rank": null,
+          "current_count": 1539,
+          "data_origin": "manual_backfill",
+          "kr_rank": 11,
+          "total_count": null
+        },
+        {
+          "callsign": "HL4CJG",
+          "computed_global_rank": null,
+          "current_count": 1538,
+          "data_origin": "manual_backfill",
+          "kr_rank": 12,
+          "total_count": null
+        },
+        {
+          "callsign": "DS2BGV",
+          "computed_global_rank": null,
+          "current_count": 1531,
+          "data_origin": "manual_backfill",
+          "kr_rank": 13,
+          "total_count": null
+        },
+        {
+          "callsign": "HL3ERJ",
+          "computed_global_rank": null,
+          "current_count": 1495,
+          "data_origin": "manual_backfill",
+          "kr_rank": 14,
+          "total_count": null
+        },
+        {
+          "callsign": "HL4CBX",
+          "computed_global_rank": null,
+          "current_count": 1385,
+          "data_origin": "manual_backfill",
+          "kr_rank": 15,
+          "total_count": null
+        },
+        {
+          "callsign": "HL2WA",
+          "computed_global_rank": null,
+          "current_count": 1302,
+          "data_origin": "manual_backfill",
+          "kr_rank": 16,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5DNO",
+          "computed_global_rank": null,
+          "current_count": 1230,
+          "data_origin": "manual_backfill",
+          "kr_rank": 17,
+          "total_count": null
+        },
+        {
+          "callsign": "DS4DBF",
+          "computed_global_rank": null,
+          "current_count": 1197,
+          "data_origin": "manual_backfill",
+          "kr_rank": 18,
+          "total_count": null
+        },
+        {
+          "callsign": "HL2FDW",
+          "computed_global_rank": null,
+          "current_count": 1190,
+          "data_origin": "manual_backfill",
+          "kr_rank": 19,
+          "total_count": null
+        },
+        {
+          "callsign": "HL3AMO",
+          "computed_global_rank": null,
+          "current_count": 1189,
+          "data_origin": "manual_backfill",
+          "kr_rank": 20,
+          "total_count": null
+        },
+        {
+          "callsign": "6K5AQY",
+          "computed_global_rank": null,
+          "current_count": 1171,
+          "data_origin": "manual_backfill",
+          "kr_rank": 21,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5JMG",
+          "computed_global_rank": null,
+          "current_count": 1128,
+          "data_origin": "manual_backfill",
+          "kr_rank": 22,
+          "total_count": null
+        },
+        {
+          "callsign": "DS1JFY",
+          "computed_global_rank": null,
+          "current_count": 1110,
+          "data_origin": "manual_backfill",
+          "kr_rank": 23,
+          "total_count": null
+        },
+        {
+          "callsign": "DS4CNB",
+          "computed_global_rank": null,
+          "current_count": 1109,
+          "data_origin": "manual_backfill",
+          "kr_rank": 24,
+          "total_count": null
+        },
+        {
+          "callsign": "DS5WQT",
+          "computed_global_rank": null,
+          "current_count": 1069,
+          "data_origin": "manual_backfill",
+          "kr_rank": 25,
+          "total_count": null
+        },
+        {
+          "callsign": "HL1XP",
+          "computed_global_rank": null,
+          "current_count": 1045,
+          "data_origin": "manual_backfill",
+          "kr_rank": 26,
+          "total_count": null
+        },
+        {
+          "callsign": "DS4DRE",
+          "computed_global_rank": null,
+          "current_count": 1014,
+          "data_origin": "manual_backfill",
+          "kr_rank": 27,
+          "total_count": null
+        },
+        {
+          "callsign": "HL4GHT",
+          "computed_global_rank": null,
+          "current_count": 1012,
+          "data_origin": "manual_backfill",
+          "kr_rank": 28,
+          "total_count": null
+        }
+      ],
+      "source_published_at": "2014-01-25",
+      "total_world_stations": 28
+    }
+  ],
+  "content_hash": "sha256:d378818d3cbfd0dcd57dfe558631ce7424886262d7ed68140e1c748c8bbe5de8",
+  "cutoff": "2013-12-31T23:59:59+09:00",
+  "frozen_at": "2026-11-30T13:09:12Z",
+  "frozen_by": "github:admin",
+  "origin": "manual_backfill",
+  "schema_version": "2.4",
+  "source_published_at": "2014-01-25",
+  "source_snapshot": null,
+  "year": 2013
+}

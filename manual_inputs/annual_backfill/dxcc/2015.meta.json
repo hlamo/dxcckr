@@ -1,0 +1,22 @@
+{
+  "world": {
+    "mixed": 216,
+    "mixed_hr": 8,
+    "phone": 175,
+    "phone_hr": 7,
+    "cw": 93,
+    "cw_hr": 3,
+    "rtty": 37,
+    "80m": 25,
+    "40m": 51,
+    "30m": 20,
+    "20m": 48,
+    "17m": 31,
+    "15m": 76,
+    "12m": 26,
+    "10m": 53,
+    "160m": 2,
+    "challenge": 33
+  },
+  "reason": "2015년 연말 기준선 초기 백필 (2015_DXCC_Standing(Korea)_ver1.02.xlsx)"
+}

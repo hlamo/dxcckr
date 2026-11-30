@@ -1,0 +1,22 @@
+{
+  "world": {
+    "mixed": 230,
+    "mixed_hr": 13,
+    "phone": 179,
+    "phone_hr": 10,
+    "cw": 104,
+    "cw_hr": 3,
+    "rtty": 49,
+    "80m": 29,
+    "40m": 60,
+    "30m": 27,
+    "20m": 58,
+    "17m": 37,
+    "15m": 83,
+    "12m": 31,
+    "10m": 57,
+    "160m": 3,
+    "challenge": 42
+  },
+  "reason": "2019년 연말 기준선 초기 백필 (2019_DXCC_Standing(Korea)_Rev_B.xlsx)"
+}

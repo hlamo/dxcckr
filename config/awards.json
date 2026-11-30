@@ -23,11 +23,11 @@
           "has_current": true,
           "has_total": true,
           "current_range": [
-            331,
-            340
+            330,
+            350
           ],
           "total_range": [
-            331,
+            330,
             420
           ],
           "min_world_count": 50
@@ -41,11 +41,11 @@
           "has_current": true,
           "has_total": true,
           "current_range": [
-            331,
-            340
+            330,
+            350
           ],
           "total_range": [
-            331,
+            330,
             420
           ],
           "min_world_count": 50
@@ -59,11 +59,11 @@
           "has_current": true,
           "has_total": true,
           "current_range": [
-            331,
-            340
+            330,
+            350
           ],
           "total_range": [
-            331,
+            330,
             420
           ],
           "min_world_count": 50
@@ -77,11 +77,11 @@
           "has_current": true,
           "has_total": true,
           "current_range": [
-            331,
-            340
+            330,
+            350
           ],
           "total_range": [
-            331,
+            330,
             420
           ],
           "min_world_count": 50

@@ -1,0 +1,23 @@
+{
+  "world": {
+    "mixed": 249,
+    "mixed_hr": 16,
+    "phone": 181,
+    "phone_hr": 10,
+    "cw": 107,
+    "cw_hr": 4,
+    "rtty": 69,
+    "80m": 31,
+    "40m": 67,
+    "30m": 33,
+    "20m": 63,
+    "17m": 42,
+    "15m": 89,
+    "12m": 39,
+    "10m": 65,
+    "160m": 5,
+    "6m": 4,
+    "challenge": 49
+  },
+  "reason": "2022년 연말 기준선 초기 백필 (2022_DXCC_Standing(Korea)_Rev_B.xlsx)"
+}

@@ -1,0 +1,22 @@
+{
+  "world": {
+    "mixed": 202,
+    "mixed_hr": 7,
+    "phone": 169,
+    "phone_hr": 6,
+    "cw": 85,
+    "cw_hr": 1,
+    "rtty": 27,
+    "80m": 20,
+    "40m": 44,
+    "30m": 13,
+    "20m": 39,
+    "17m": 23,
+    "15m": 67,
+    "12m": 16,
+    "10m": 44,
+    "160m": 1,
+    "challenge": 26
+  },
+  "reason": "2012년 연말 기준선 초기 백필 (2012_DXCC_Standing(Korea)-Rev_D.xlsx)"
+}

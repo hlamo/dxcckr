@@ -78,16 +78,17 @@
       svg.appendChild(lbl);
     });
 
-    // X axis labels
+    // X axis labels (use short 'YY notation when > 8 points to avoid crowding)
+    const useShortYear = points.length > 8;
     points.forEach((p, idx) => {
       const x = xFor(idx);
       const lbl = document.createElementNS(svgNS, "text");
       lbl.setAttribute("x", x);
       lbl.setAttribute("y", height - 8);
       lbl.setAttribute("text-anchor", "middle");
-      lbl.setAttribute("font-size", "11");
+      lbl.setAttribute("font-size", useShortYear ? "9.5" : "11");
       lbl.setAttribute("fill", "#4b5563");
-      lbl.textContent = p.label;
+      lbl.textContent = useShortYear && /^\d{4}$/.test(p.label) ? `'${p.label.slice(2)}` : p.label;
       svg.appendChild(lbl);
     });
 

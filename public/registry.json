@@ -1,7 +1,23 @@
 {
   "awards": [
     {
-      "annual_years": [],
+      "annual_years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2025
+      ],
       "award_id": "dxcc",
       "baseline_pending": false,
       "baseline_year": 2025,
@@ -109,11 +125,13 @@
       "manual_source_path": null,
       "source_published_at": "2026-11-29",
       "status": "ok",
-      "timeline_hash": "sha256:925f6fb8b1f43b37bb4ce46232aa47b4cff8cc919de0d82484b79f38178607a7",
+      "timeline_hash": "sha256:a2153a77344c5411eb0653958783c7e9675f879b8887095b6853c08291145454",
       "type": "auto"
     },
     {
-      "annual_years": [],
+      "annual_years": [
+        2025
+      ],
       "award_id": "vucc",
       "baseline_pending": false,
       "baseline_year": 2025,
@@ -133,7 +151,7 @@
       "manual_source_path": null,
       "source_published_at": "2026-11-29",
       "status": "ok",
-      "timeline_hash": "sha256:d77f213a33c7f195c5a5942b3bec2a92c851f360584b78bbc8e81d35718d0b4c",
+      "timeline_hash": "sha256:fb1a11e98090e287101910d70545f710aa5bce2e336e0ec10dc49b775f070212",
       "type": "auto"
     }
   ],

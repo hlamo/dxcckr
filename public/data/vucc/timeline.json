@@ -3,6 +3,12 @@
   "categories": {
     "vucc_50m": {
       "6K5XZE": {
+        "2025": {
+          "cur": 164,
+          "g": null,
+          "kr": 14,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 164,
@@ -21,6 +27,12 @@
         }
       },
       "DS3EXT": {
+        "2025": {
+          "cur": 189,
+          "g": null,
+          "kr": 13,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 189,
@@ -30,6 +42,12 @@
         }
       },
       "DS4AOW": {
+        "2025": {
+          "cur": 427,
+          "g": null,
+          "kr": 6,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 506,
@@ -39,6 +57,12 @@
         }
       },
       "DS4EJA": {
+        "2025": {
+          "cur": 200,
+          "g": null,
+          "kr": 11,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 200,
@@ -48,6 +72,12 @@
         }
       },
       "DS4EOI": {
+        "2025": {
+          "cur": 806,
+          "g": null,
+          "kr": 1,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 915,
@@ -57,6 +87,12 @@
         }
       },
       "DS4OMS": {
+        "2025": {
+          "cur": 101,
+          "g": null,
+          "kr": 19,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 100,
@@ -66,6 +102,12 @@
         }
       },
       "DS5ACV": {
+        "2025": {
+          "cur": 157,
+          "g": null,
+          "kr": 15,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 357,
@@ -75,6 +117,12 @@
         }
       },
       "DS5DNO": {
+        "2025": {
+          "cur": 250,
+          "g": null,
+          "kr": 9,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 250,
@@ -84,6 +132,12 @@
         }
       },
       "DS5SQS": {
+        "2025": {
+          "cur": 101,
+          "g": null,
+          "kr": 19,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 100,
@@ -93,6 +147,12 @@
         }
       },
       "DS5TOS": {
+        "2025": {
+          "cur": 200,
+          "g": null,
+          "kr": 11,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 200,
@@ -102,6 +162,12 @@
         }
       },
       "HL2EIZ": {
+        "2025": {
+          "cur": 530,
+          "g": null,
+          "kr": 4,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 531,
@@ -111,6 +177,12 @@
         }
       },
       "HL2IFR": {
+        "2025": {
+          "cur": 550,
+          "g": null,
+          "kr": 3,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 550,
@@ -120,6 +192,12 @@
         }
       },
       "HL2KV": {
+        "2025": {
+          "cur": 221,
+          "g": null,
+          "kr": 10,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 221,
@@ -129,6 +207,12 @@
         }
       },
       "HL2MHU": {
+        "2025": {
+          "cur": 126,
+          "g": null,
+          "kr": 18,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 126,
@@ -138,6 +222,12 @@
         }
       },
       "HL2WA": {
+        "2025": {
+          "cur": 405,
+          "g": null,
+          "kr": 7,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 405,
@@ -147,6 +237,12 @@
         }
       },
       "HL2ZN": {
+        "2025": {
+          "cur": 364,
+          "g": null,
+          "kr": 8,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 364,
@@ -156,6 +252,12 @@
         }
       },
       "HL3AMO": {
+        "2025": {
+          "cur": 155,
+          "g": null,
+          "kr": 16,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 155,
@@ -165,6 +267,12 @@
         }
       },
       "HL4CJG": {
+        "2025": {
+          "cur": 642,
+          "g": null,
+          "kr": 2,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 642,
@@ -174,6 +282,12 @@
         }
       },
       "HL4GAV": {
+        "2025": {
+          "cur": 505,
+          "g": null,
+          "kr": 5,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 645,
@@ -183,6 +297,12 @@
         }
       },
       "HL5JYS": {
+        "2025": {
+          "cur": 155,
+          "g": null,
+          "kr": 16,
+          "tot": null
+        },
         "aliases": [],
         "latest": {
           "cur": 250,
@@ -195,6 +315,13 @@
   },
   "schema_version": "2.4",
   "year_meta": {
+    "2025": {
+      "origin": "manual_backfill",
+      "source_published_at": "2026-01-29",
+      "world": {
+        "vucc_50m": 20
+      }
+    },
     "latest": {
       "source_published_at": "2026-11-29",
       "world": {
@@ -202,5 +329,7 @@
       }
     }
   },
-  "years": []
+  "years": [
+    2025
+  ]
 }
