@@ -115,17 +115,17 @@
           "label": "23 CM"
         }
       ],
-      "checked_at": "2026-11-30T03:18:42Z",
+      "checked_at": "2026-11-30T13:11:44Z",
       "content_hash": "sha256:e666f7b6994fff262c0baea778f2164ed376d3e9a92a8ad99a1166f5e6d9dc5d",
       "data_changed_at": "2026-11-29T13:48:46Z",
       "enabled": true,
       "error_message": null,
       "label": "ARRL DXCC",
-      "last_success_at": "2026-11-30T03:18:42Z",
+      "last_success_at": "2026-11-30T13:11:44Z",
       "manual_source_path": null,
-      "source_published_at": "2026-11-29",
+      "source_published_at": "2026-11-30",
       "status": "ok",
-      "timeline_hash": "sha256:a2153a77344c5411eb0653958783c7e9675f879b8887095b6853c08291145454",
+      "timeline_hash": "sha256:770bfcb01e6397510d41f42175a48d8cdbee2a81500fc21cfd94ebe0b8b4b447",
       "type": "auto"
     },
     {
@@ -141,21 +141,21 @@
           "label": "VUCC 50 MHz"
         }
       ],
-      "checked_at": "2026-11-30T03:23:04Z",
+      "checked_at": "2026-11-30T13:13:33Z",
       "content_hash": "sha256:d5467ccf035018adfa24c5990b83ef09ea4090fa9091c71a4e0dd4ad65d2eb23",
       "data_changed_at": "2026-11-29T13:51:03Z",
       "enabled": true,
       "error_message": null,
       "label": "ARRL VUCC",
-      "last_success_at": "2026-11-30T03:23:04Z",
+      "last_success_at": "2026-11-30T13:13:33Z",
       "manual_source_path": null,
-      "source_published_at": "2026-11-29",
+      "source_published_at": "2026-11-30",
       "status": "ok",
-      "timeline_hash": "sha256:fb1a11e98090e287101910d70545f710aa5bce2e336e0ec10dc49b775f070212",
+      "timeline_hash": "sha256:035a319384ba6ced7402edcdc633a06d09a9f5d93fb3d23048f0974fc1f097ba",
       "type": "auto"
     }
   ],
-  "generated_at": "2026-11-30T03:23:04Z",
+  "generated_at": "2026-11-30T13:13:33Z",
   "repo_url": "https://github.com/hlamo/dxcckr",
   "schema_version": "2.4"
 }

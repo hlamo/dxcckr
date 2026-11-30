@@ -2,7 +2,7 @@
   "award_id": "vucc",
   "baseline": {
     "available": true,
-    "frozen_at": "2026-11-30T13:09:12Z",
+    "frozen_at": "2026-11-30T13:11:43Z",
     "origin": "manual_backfill",
     "source_published_at": "2026-01-29",
     "year": 2025
@@ -522,9 +522,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:cec38e5d18fe4ef39c47ce7dabc70a9492f01d67ec8b47915a701bfb3f8f1986",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261129-USLetter.pdf"
+        "source_hash": "sha256:26d9a06d0915f4647bf94e372cb2883d286ee9115f7c3d8982c8d293699992f9",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 3183
@@ -536,8 +536,8 @@
   "schema_version": "2.4",
   "source": {
     "hub_url": "https://www.arrl.org/vucc-standings",
-    "source_bundle_hash": "sha256:d43efbd070bcb95b0fde7a84bd7edb2aa95210bb273799b91e5b679da2e9a12c",
-    "source_published_at": "2026-11-29"
+    "source_bundle_hash": "sha256:4de08755e48545bb148fa9e8598bda353e864f9080dc04669ddf503fdd188eb5",
+    "source_published_at": "2026-11-30"
   },
   "tie_rule": "standard_competition_1224"
 }

@@ -1,5 +1,13 @@
 {
-  "amendments": [],
+  "amendments": [
+    {
+      "at": "2026-11-30T13:11:43Z",
+      "by": "github:admin",
+      "changed_records": 1228,
+      "pr": null,
+      "reason": "2025년 연말 기준선 초기 백필 (2025_DXCC.xlsx)"
+    }
+  ],
   "award_id": "dxcc",
   "baseline_policy": "as_held_dec31",
   "categories": [
@@ -9956,7 +9964,7 @@
   ],
   "content_hash": "sha256:1718577a8cbc6a7d4f60ac96e2e8614898a98374fffdf11c5c362efb4aad09d3",
   "cutoff": "2025-12-31T23:59:59+09:00",
-  "frozen_at": "2026-11-30T13:09:12Z",
+  "frozen_at": "2026-11-30T13:11:43Z",
   "frozen_by": "github:admin",
   "origin": "manual_backfill",
   "schema_version": "2.4",

@@ -2,7 +2,7 @@
   "award_id": "dxcc",
   "baseline": {
     "available": true,
-    "frozen_at": "2026-11-30T13:09:12Z",
+    "frozen_at": "2026-11-30T13:11:43Z",
     "origin": "manual_backfill",
     "source_published_at": "2026-01-29",
     "year": 2025
@@ -522,9 +522,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:7a0794278cea86358c5b6afb191ae04c218cb6aa2d7b15121aed83da1e64432b",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261129-USLetter.pdf"
+        "source_hash": "sha256:889d254ed65bb75721e6aab72fe9770c2797fe5c7c78b2fd984c976f8204de6f",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261130-USLetter.pdf"
       },
       "source_kind": "honor_roll",
       "total_world_stations": 6541
@@ -779,9 +779,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:7a0794278cea86358c5b6afb191ae04c218cb6aa2d7b15121aed83da1e64432b",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261129-USLetter.pdf"
+        "source_hash": "sha256:889d254ed65bb75721e6aab72fe9770c2797fe5c7c78b2fd984c976f8204de6f",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261130-USLetter.pdf"
       },
       "source_kind": "honor_roll",
       "total_world_stations": 2980
@@ -892,9 +892,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:7a0794278cea86358c5b6afb191ae04c218cb6aa2d7b15121aed83da1e64432b",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261129-USLetter.pdf"
+        "source_hash": "sha256:889d254ed65bb75721e6aab72fe9770c2797fe5c7c78b2fd984c976f8204de6f",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261130-USLetter.pdf"
       },
       "source_kind": "honor_roll",
       "total_world_stations": 2309
@@ -908,9 +908,9 @@
       "rank_metric": "current",
       "records": [],
       "source": {
-        "source_hash": "sha256:7a0794278cea86358c5b6afb191ae04c218cb6aa2d7b15121aed83da1e64432b",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261129-USLetter.pdf"
+        "source_hash": "sha256:889d254ed65bb75721e6aab72fe9770c2797fe5c7c78b2fd984c976f8204de6f",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-HR-20261130-USLetter.pdf"
       },
       "source_kind": "honor_roll",
       "total_world_stations": 365
@@ -2317,9 +2317,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:422c27da58cf78b11ca2ed5383ad995a43ec5d398af54c137923cdaa2f198a20",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-CHAL-20261129-USLetter.pdf"
+        "source_hash": "sha256:86d8c5d7dd9a60cacaa0e4a4d06d45e4b2e4922b6c7fcb5926985787882769ea",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-CHAL-20261130-USLetter.pdf"
       },
       "source_kind": "challenge",
       "total_world_stations": 9094
@@ -8742,9 +8742,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:69267bc24fe88cf0677e4642711b2962c331f7e15d42b0991bdbfa0d68815a44",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-MIXED-20261129-USLetter.pdf"
+        "source_hash": "sha256:3d3dc65556d500c5fcadb9a9de68798414b8a0732352d26db6be20e857f9ad92",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-MIXED-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 35337
@@ -13079,9 +13079,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:e8609f7403a7ef892588c0b8bd818ab1420fd5e8a39c6e90647363bc8e4b2a46",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-PHONE-20261129-USLetter.pdf"
+        "source_hash": "sha256:58c46d41251b51dea353047495532c5248ab01e6a0dc495072adc0b109bcf1aa",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-PHONE-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 20833
@@ -15808,9 +15808,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:db3bc6ae171de98dd9c34d57a853bf5fa2ad40ee1d7af703c150787a0b429bf1",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-CW-20261129-USLetter.pdf"
+        "source_hash": "sha256:281ae3640ae3702fc11243aa6ae311435d596d86f2ab694566e612fe7eb2bad2",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-CW-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 14249
@@ -17865,9 +17865,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:d1f21baa743d8c7a2717d708778fde02a08eb27d5a694cd32ba1fabe1efb9480",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-RTTY-20261129-USLetter.pdf"
+        "source_hash": "sha256:a4b5c87eb189f2063a74636ba03f0cfa4d6e52543788705bfcb255dba7c5f314",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-RTTY-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 11222
@@ -17881,9 +17881,9 @@
       "rank_metric": "total",
       "records": [],
       "source": {
-        "source_hash": "sha256:e259041cf999a4dcafd25bcebe0b0f2306bb9ecc522c2e891e53dda3822992fd",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-SATELLITE-20261129-USLetter.pdf"
+        "source_hash": "sha256:7cc47cf71b188fabaa7e30da205f01abffbd37ab146bf45510a2543acd723282",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-SATELLITE-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 480
@@ -18042,9 +18042,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:b1cabf5a60cf8cd3daaee13f16ac63beb1986f9d560eb79f4e0d39db81ebb368",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-160M-20261129-USLetter.pdf"
+        "source_hash": "sha256:3094aa07f6bb07a117a1704d85217336a6dfa3aab797a913f696c2b40566355f",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-160M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 3466
@@ -18827,9 +18827,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:1d81063ad05385f026ea9ebcfba9f304cd1231f9f5b99fedbdd1190e3482a9f4",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-80M-20261129-USLetter.pdf"
+        "source_hash": "sha256:0b7769bf8594290a073e934e7c42a8601c2afc826823e07f816aafef5ee49814",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-80M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 5263
@@ -20716,9 +20716,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:e76119a4151446ed7b8be1c18c1bbe1ff6ce05b30fd214a4901550f8968f3329",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-40M-20261129-USLetter.pdf"
+        "source_hash": "sha256:ecf298880a272f20714d73edeb01c2587715ddb3e52d31ac6c5d737823c1f395",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-40M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 7235
@@ -21645,9 +21645,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:192c36515f825badd4c44d910e915e4b6a904f29d7a3a8808a7bcafe33e99abb",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-30M-20261129-USLetter.pdf"
+        "source_hash": "sha256:de1df733d05bba100791166066007807343b73e72141303fbe7bc8c2c288a518",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-30M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 4889
@@ -23318,9 +23318,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:c6b1051823758858ef37bb0d780e59e9cdac772b77aa9bfd4e0d361a29176c6d",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-20M-20261129-USLetter.pdf"
+        "source_hash": "sha256:a78ebfdc0ad9c912f24e7f647e124920ae9f27cb3593683c83bd8c92cc2b7e48",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-20M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 8930
@@ -24535,9 +24535,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:8e0a831bc39011e8400bf906991c85e10b32e85f1fe96f7d75cc8f15f129929e",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-17M-20261129-USLetter.pdf"
+        "source_hash": "sha256:52c04023ea3fad77ef285d9d1c23df184f33ea72e9332d95f5904257b8897c0d",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-17M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 5835
@@ -26904,9 +26904,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:f6bbfce9faeb542c4be01a894869e83abc4976fae1e00a10ad22dbd75fbe9858",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-15M-20261129-USLetter.pdf"
+        "source_hash": "sha256:8bb2d9787857834b16105571956f62b2e5fd48db900a9553618ddabb52550d35",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-15M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 7803
@@ -28121,9 +28121,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:a239dd3a41178235a095bfc05ed17480dfbc058a9da4ac5bef831305f06921b3",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-12M-20261129-USLetter.pdf"
+        "source_hash": "sha256:cf0b894855cf592ce7a866b6c53e4e4fcf478a989a6b8b0b50a6d53b7d0cee93",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-12M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 5057
@@ -29986,9 +29986,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:62716be888a2b326409ee0bb1c45d8a09e4f494c01d41fe2593d504da587afc0",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-10M-20261129-USLetter.pdf"
+        "source_hash": "sha256:2ea1857d418ac76d12d0a719276fba5983713c098c6b9b390f78a309a2234b6b",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-10M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 9302
@@ -30315,9 +30315,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:c11b35106b2ac88808a851169465ca3a22b14cddfa6e5b09c8c73c185617af19",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-6M-20261129-USLetter.pdf"
+        "source_hash": "sha256:0604517a8df7ee8b329ff5e680a038c368d8bbae9e4c1388fe326d07e2398c29",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-6M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 2414
@@ -30331,9 +30331,9 @@
       "rank_metric": "total",
       "records": [],
       "source": {
-        "source_hash": "sha256:f5eecef7792c93eca5e51257bbb874652d75c1bf9da4d5ae0d2c12352d7aedd8",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-2M-20261129-USLetter.pdf"
+        "source_hash": "sha256:21124cfbe823ccfe28c6e59c2f212f9e110ec664bc4d79d0f18d463164b023b9",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-2M-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 188
@@ -30347,9 +30347,9 @@
       "rank_metric": "total",
       "records": [],
       "source": {
-        "source_hash": "sha256:baaabe0e6396f8477659d86e4d6a5735bcb75227243e9824b4c16b07ecec1e70",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-70CM-20261129-USLetter.pdf"
+        "source_hash": "sha256:6655ab2a170b7fef1ac22f7dbbd5f3e986408b9b0bacfe5670fabcff80aa953c",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-70CM-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 15
@@ -30363,9 +30363,9 @@
       "rank_metric": "total",
       "records": [],
       "source": {
-        "source_hash": "sha256:721aad51937260071342487af3ade513abdf68256a348bc37f0c180df3f80026",
-        "source_published_at": "2026-11-29",
-        "url": "https://www.arrl.org/system/dxcc/view/DXCC-23CM-20261129-USLetter.pdf"
+        "source_hash": "sha256:53d6d2a6f46fec3200e4e24f5c7895e46fdde6f9f089cc7e9a7326dbb60fbd80",
+        "source_published_at": "2026-11-30",
+        "url": "https://www.arrl.org/system/dxcc/view/DXCC-23CM-20261130-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 24
@@ -30377,8 +30377,8 @@
   "schema_version": "2.4",
   "source": {
     "hub_url": "https://www.arrl.org/dxcc-standings",
-    "source_bundle_hash": "sha256:53d7482507fcee3664a859fe4d52fc3ca97492c8ffe337b72853ebe6bf71cf6f",
-    "source_published_at": "2026-11-29"
+    "source_bundle_hash": "sha256:b7181d77df5a0554ca866bd301ce2b1665f081f4f3c91a661510ce39fb4061d7",
+    "source_published_at": "2026-11-30"
   },
   "tie_rule": "standard_competition_1224"
 }

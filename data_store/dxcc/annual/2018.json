@@ -1,5 +1,13 @@
 {
-  "amendments": [],
+  "amendments": [
+    {
+      "at": "2026-11-30T13:11:42Z",
+      "by": "github:admin",
+      "changed_records": 991,
+      "pr": null,
+      "reason": "2018년 연말 기준선 초기 백필 (2018_DXCC_Standing(Korea)_Rev_B.xlsx)"
+    }
+  ],
   "award_id": "dxcc",
   "baseline_policy": "as_held_dec31",
   "categories": [
@@ -8053,7 +8061,7 @@
   ],
   "content_hash": "sha256:164beec2bde4358c603fab64e25695471159c2440eba5481e05800d569fbbfd9",
   "cutoff": "2018-12-31T23:59:59+09:00",
-  "frozen_at": "2026-11-30T13:09:12Z",
+  "frozen_at": "2026-11-30T13:11:42Z",
   "frozen_by": "github:admin",
   "origin": "manual_backfill",
   "schema_version": "2.4",
