@@ -1,5 +1,13 @@
 {
-  "amendments": [],
+  "amendments": [
+    {
+      "at": "2026-12-02T04:26:16Z",
+      "by": "github:admin",
+      "changed_records": 1194,
+      "pr": null,
+      "reason": "2024년 연말 기준선 초기 백필 (2025-03-15 기준)"
+    }
+  ],
   "award_id": "dxcc",
   "baseline_policy": "as_held_dec31",
   "categories": [
@@ -9684,7 +9692,7 @@
   ],
   "content_hash": "sha256:fe9bed8b3e276926f36cf44d42e3aa2a7575fada3c7ecc769a3623ea23bff292",
   "cutoff": "2024-12-31T23:59:59+09:00",
-  "frozen_at": "2026-12-02T02:58:04Z",
+  "frozen_at": "2026-12-02T04:26:16Z",
   "frozen_by": "github:admin",
   "origin": "manual_backfill",
   "schema_version": "2.4",

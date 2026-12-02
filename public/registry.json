@@ -116,17 +116,17 @@
           "label": "23 CM"
         }
       ],
-      "checked_at": "2026-11-30T13:11:44Z",
-      "content_hash": "sha256:e666f7b6994fff262c0baea778f2164ed376d3e9a92a8ad99a1166f5e6d9dc5d",
-      "data_changed_at": "2026-11-29T13:48:46Z",
+      "checked_at": "2026-12-02T04:26:16Z",
+      "content_hash": "sha256:4c79db7b7719f9f10731d3a17b6e1e7ca61e11d2db331c488f533325a85b8bcc",
+      "data_changed_at": "2026-12-02T04:26:16Z",
       "enabled": true,
       "error_message": null,
       "label": "ARRL DXCC",
-      "last_success_at": "2026-11-30T13:11:44Z",
+      "last_success_at": "2026-12-02T04:26:16Z",
       "manual_source_path": null,
-      "source_published_at": "2026-11-30",
+      "source_published_at": "2026-12-01",
       "status": "ok",
-      "timeline_hash": "sha256:8871eb4b64dcc4561ef83f1fee3e9afec6c7da78581a8241ed0a6c49957e5978",
+      "timeline_hash": "sha256:1e197fba029f9b3b4057b7ee471a23f4f71b16cfe0601a815018e08d1b6c379a",
       "type": "auto"
     },
     {
@@ -156,7 +156,7 @@
       "type": "auto"
     }
   ],
-  "generated_at": "2026-11-30T13:11:44Z",
+  "generated_at": "2026-12-02T04:26:16Z",
   "repo_url": "https://github.com/hlamo/dxcckr",
   "schema_version": "2.4"
 }
