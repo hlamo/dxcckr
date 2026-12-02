@@ -16,6 +16,7 @@
         2021,
         2022,
         2023,
+        2024,
         2025
       ],
       "award_id": "dxcc",
@@ -125,7 +126,7 @@
       "manual_source_path": null,
       "source_published_at": "2026-11-30",
       "status": "ok",
-      "timeline_hash": "sha256:770bfcb01e6397510d41f42175a48d8cdbee2a81500fc21cfd94ebe0b8b4b447",
+      "timeline_hash": "sha256:8871eb4b64dcc4561ef83f1fee3e9afec6c7da78581a8241ed0a6c49957e5978",
       "type": "auto"
     },
     {
@@ -155,7 +156,7 @@
       "type": "auto"
     }
   ],
-  "generated_at": "2026-11-30T13:13:33Z",
+  "generated_at": "2026-11-30T13:11:44Z",
   "repo_url": "https://github.com/hlamo/dxcckr",
   "schema_version": "2.4"
 }

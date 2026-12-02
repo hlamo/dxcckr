@@ -1,7 +1,7 @@
 # 대한민국 아마추어무선 통합 어워드 랭킹 플랫폼 (`dxcc-kr`) 구현 보고서 (웹 v0.5)
 
 **릴리스 버전:** **웹 v0.5**  
-**작성 일자:** 2026-11-30  
+**작성 일자:** 2026-11-30 (2024년 데이터 보완: 2026-12-02)  
 **서비스 URL:** `https://dx.dxcc.kr/`  
 **GitHub 저장소:** `https://github.com/hlamo/dxcckr`  
 **기준 설계서:** [docs/HL-AwardRankWeb_v2_4.md](file:///c:/REA/AwardRankWeb/docs/HL-AwardRankWeb_v2_4.md)
@@ -10,7 +10,7 @@
 
 ## 1. 프로젝트 개요 및 아키텍처 요약
 
-본 프로젝트는 ARRL DXCC(23개 부문), ARRL VUCC(50 MHz), IOTA(보류/질의), KDN(수동 CSV) 등 국내외 아마추어무선 어워드 공식 공표 기록에서 대한민국 호출부호(`HL`, `DS`, `DT`, `6K~6N`, `D7~D9`)를 추출·집계하고, **Global-First 순위**와 **연말 기준선(2010~2025년) 대비 전년 증감(YoY) 및 15개년 추이 그래프**를 제공하는 무인 자동화 정적 웹 플랫폼이다.
+본 프로젝트는 ARRL DXCC(23개 부문), ARRL VUCC(50 MHz), IOTA(보류/질의), KDN(수동 CSV) 등 국내외 아마추어무선 어워드 공식 공표 기록에서 대한민국 호출부호(`HL`, `DS`, `DT`, `6K~6N`, `D7~D9`)를 추출·집계하고, **Global-First 순위**와 **연말 기준선(2010~2025년) 대비 전년 증감(YoY) 및 16개년 추이 그래프**를 제공하는 무인 자동화 정적 웹 플랫폼이다.
 
 * **인프라 비용 0원 구조:** GitHub Actions(수집·검증·기준선 확정) + Git-as-a-DB(`manual_inputs/`, `data_store/`) + Cloudflare Pages(정적 호스팅, Zero-Build)
 * **프라이버시·저작권 준수:** 원문 PDF는 `tmp/`에서만 처리 후 즉시 폐기하며 Git에 커밋하지 않고, `optout.csv` 및 `callsign_aliases.csv`(`public_alias`)를 통해 등재 제외 및 호출부호 변경을 지원한다.
@@ -29,7 +29,7 @@
 | **UI 개선 및 VUCC 50 MHz 확장** | `08a94aa`, `06f83a6`, `55035d6`, `edd7c3f` | • DXCC 전체 23개 부문 표시 및 2줄 탭 배치(1줄 Honor Roll~Satellite / 2줄 밴드별)<br>• 밴드 라벨 축약(`160 Meters` → `160 M`, `70 Centimeters` → `70 CM`)<br>• **ARRL VUCC (`VUCC 50 MHz`)** 신설: [scrapers/adapters/vucc.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/vucc.py), `config/awards.json`, `manual_inputs/overrides/vucc.csv`, [tests/test_vucc_parser.py](file:///c:/REA/AwardRankWeb/tests/test_vucc_parser.py) |
 | **Phase 6: Actions · Cloudflare · 매뉴얼** | `8bc7adc`, `5fbd0c4` | • `.github/workflows/`: [sync_awards.yml](file:///c:/REA/AwardRankWeb/.github/workflows/sync_awards.yml), [manual_ingest.yml](file:///c:/REA/AwardRankWeb/.github/workflows/manual_ingest.yml), [freeze_annual.yml](file:///c:/REA/AwardRankWeb/.github/workflows/freeze_annual.yml)<br>• [public/_headers](file:///c:/REA/AwardRankWeb/public/_headers) 캐시 제어 헤더 및 [docs/admin_manual.md](file:///c:/REA/AwardRankWeb/docs/admin_manual.md)<br>• `repo_url`을 `https://github.com/hlamo/dxcckr`로 설정 및 기본 브랜치 `main` 전환 |
 | **실문서 파싱 · 워크플로우 버그 수정** | `3d3021c` | • 1페이지 안내문(Preamble)으로 인한 다단 컬럼 클러스터링 붕괴 및 Challenge 제목 오탐 수정<br>• `data_store/` 미존재 시 `git add` 128 오류 방어 |
-| **자동 수집 가동 및 2010~2025년 과거 기준선 백필** | `84af416`, `2c3a1a3`, `2afcb32`, `f3ad4a9` | • [scripts/convert_old_records.py](file:///c:/REA/AwardRankWeb/scripts/convert_old_records.py): `old-records/` 내 15개년 Excel(2010~2023, 2025) → 백필 CSV 16쌍 변환 및 전수 검증(16/16 통과)<br>• `config/awards.json` Honor Roll `current_range` 상한 `[330, 350]` 조정 (2011년 341 엔티티 대응)<br>• `data_store/dxcc/annual/*.json` (15개년) 및 `data_store/vucc/annual/2025.json` 확정<br>• `latest.json` YoY(2025년 기준선 대비) · `timeline.json` 15년 시계열 빌드 및 [trend.js](file:///c:/REA/AwardRankWeb/public/js/trend.js) X축 `'YY` 축약 표시 |
+| **자동 수집 가동 및 2010~2025년 과거 기준선 백필** | `84af416`, `2c3a1a3`, `2afcb32`, `f3ad4a9` | • [scripts/convert_old_records.py](file:///c:/REA/AwardRankWeb/scripts/convert_old_records.py): `old-records/` 내 15개년 Excel(2010~2023, 2025) → 백필 CSV 16쌍 변환 및 전수 검증(16/16 통과)<br>• `2024_DXCC-HL.xlsx` (`2025-03-15` 기준) 추가 백필 → `dxcc/2024.csv` (18개 부문 1,194건) 생성 및 검증 통과<br>• `config/awards.json` Honor Roll `current_range` 상한 `[330, 350]` 조정 (2011년 341 엔티티 대응)<br>• `data_store/dxcc/annual/*.json` (16개년 연속, `2010~2025`) 및 `data_store/vucc/annual/2025.json` 확정<br>• `latest.json` YoY(2025년 기준선 대비) · `timeline.json` 16년 시계열 빌드 및 [trend.js](file:///c:/REA/AwardRankWeb/public/js/trend.js) X축 `'YY` 축약 표시 |
 
 ---
 
@@ -71,6 +71,7 @@
 * **Format B (2023년, 2025년, 2개 파일):** `HR&CHALL`, `MODE`, `BAND` 시트 구조.
   * `2023_DXCC_Standing.xlsx`의 `MODE` 시트에서 `MIXID`/`PHONE` 제목이 중앙 정렬되어 첫 열(`No=1`)이 제목 왼쪽에 위치하는 현상을 `No == 1` 행 기반 서브블록 그룹핑으로 해결(누락 80행 복구 → 2023년 총 1,151건).
   * `2025_DXCC.xlsx`의 `BAND` 시트 우측 `2025 VUCC`를 `vucc/2025.csv` (`vucc_50m`, 20건)로 분리 추출.
+* **2024년 12월 기준 추가 백필 (`2024_DXCC-HL.xlsx`):** `2025-03-15` 기준 `HR_CH`, `MODE`, `BAND` 시트에서 18개 부문 1,194건 추출([2024.csv](file:///c:/REA/AwardRankWeb/manual_inputs/annual_backfill/dxcc/2024.csv)), `HL1/N8HI` 제외 후 [2024.json](file:///c:/REA/AwardRankWeb/data_store/dxcc/annual/2024.json) 확정 (`sha256:fe9bed8b...`).
 * **데이터 정제:** `*` 기호 제거, 동일 시트 중복 호출부호(`HL3EHK`, `DS3HWS`, `HL2CFY`, `HL9KB`) 최고값 병합, 국내 운용 외국국 `HL1/N8HI` 전 연도 제외(`base_callsign` 정책).
 
 ### 4.2 실서버 가동 트러블슈팅 (`3d3021c`)
@@ -84,8 +85,8 @@
 ## 5. 웹 v0.5 최종 검증 결과
 
 * **자동화 단위 테스트 (`python -m pytest -v`):** **80개 전체 테스트 케이스 100% 통과** (`test_callsign`, `test_schema`, `test_override`, `test_ranking`, `test_yoy_timeline`, `test_dxcc_parser`, `test_iota_parser`, `test_vucc_parser`, `test_manual_csv`, `test_validator`, `test_baseline`, `test_roundtrip`).
-* **백필 CSV 검증 (`validate_path`):** 16개 파일(DXCC 2010~2023·2025, VUCC 2025) **16/16 통과**.
+* **백필 CSV 검증 (`validate_path`):** 17개 파일(DXCC 2010~2025, VUCC 2025) **17/17 통과**.
 * **라이브 서비스 검증 (`https://dx.dxcc.kr/`):**
-  * `ARRL DXCC` 23개 부문 + **15개년 기준선(`[2010..2023, 2025]`, 기본 비교 2025년)** 정상 가동 확인.
+  * `ARRL DXCC` 23개 부문 + **16개년 연속 기준선(`[2010..2025]`, 기본 비교 2025년)** 반영 완료.
   * `ARRL VUCC` (`VUCC 50 MHz`) 2025년 기준선 + 한국국 21명 정상 렌더링 확인.
   * 데스크톱(`1280px`) 테이블 및 모바일(`321px`/`360px`) 카드 레이아웃 전환 정상, 콘솔 에러 **0건**, 외부 도메인 요청 **0건**.
