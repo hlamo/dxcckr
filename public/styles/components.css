@@ -127,6 +127,18 @@
   background: var(--accent-primary-hover);
 }
 
+#export-csv-btn {
+  background: var(--bg-surface);
+  border-color: transparent;
+  color: var(--bg-page);
+}
+
+#export-csv-btn:hover {
+  background: var(--bg-surface);
+  border-color: var(--border-light);
+  color: var(--text-muted);
+}
+
 /* Callsign button */
 .callsign-btn {
   appearance: none;

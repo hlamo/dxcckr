@@ -414,6 +414,10 @@
     };
 
     const catSrc = cat.source || {};
+    const officialUrl =
+      state.awardId === "dxcc"
+        ? "http://www.arrl.org/dxcc-standings"
+        : catSrc.url;
     const worldCount =
       state.viewMode === "latest"
         ? cat.total_world_stations
@@ -427,7 +431,7 @@
         <span><strong>세계 등재:</strong> ${escapeHtml(worldCount)}국</span>
       </div>
       <div>
-        ${catSrc.url && catSrc.url.startsWith("http") ? `<a class="btn" href="${escapeHtml(catSrc.url)}" target="_blank" rel="noopener noreferrer">공식 출처 보기</a>` : ""}
+        ${officialUrl && officialUrl.startsWith("http") ? `<a class="btn" href="${escapeHtml(officialUrl)}" target="_blank" rel="noopener noreferrer">공식 출처 보기</a>` : ""}
       </div>
     `;
 
