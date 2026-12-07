@@ -522,9 +522,9 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:26fc79c057b6804c442723cd60db0ecde4bc00be165506d649c83d2c48e1a997",
-        "source_published_at": "2026-12-05",
-        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261205-USLetter.pdf"
+        "source_hash": "sha256:33a8fbceeb974f8872aaad14f62865ff9f60bac6cc3a94ade837dccd1f019b8e",
+        "source_published_at": "2026-12-06",
+        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261206-USLetter.pdf"
       },
       "source_kind": "standings",
       "total_world_stations": 3183
@@ -536,8 +536,8 @@
   "schema_version": "2.4",
   "source": {
     "hub_url": "https://www.arrl.org/vucc-standings",
-    "source_bundle_hash": "sha256:8e469e10856ee799ccffaf5d6c1254a431ab80731dcc2bf3c5638bf9898dcbdc",
-    "source_published_at": "2026-12-05"
+    "source_bundle_hash": "sha256:f83ddb9ba75cf410fc4b0a47c60e365835490289cff853eb1f33dd180455a96f",
+    "source_published_at": "2026-12-06"
   },
   "tie_rule": "standard_competition_1224"
 }
