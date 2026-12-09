@@ -126,3 +126,13 @@ def test_b4_drop_and_b5_date_regression_and_force_bypass():
 
     res_forced = validate_award_latest(curr, dxcc_cfg, prev_data=prev, force=True)
     assert res_forced.passed
+
+
+def test_b1_blocks_view_and_profile_csv_uploads(tmp_path, ):
+    kdn_cfg = _kdn_cfg()
+    for suffix in ("_view.csv", "_profile.csv"):
+        p = tmp_path / f"HL3IUA_20261209{suffix}"
+        p.write_text("\ufeffcategory_key,callsign,current_count,total_count,source_global_rank,notes\n", encoding="utf-8")
+        res = validate_manual_records_csv(p, kdn_cfg)
+        assert not res.passed
+        assert any("[B1]" in e for e in res.blocking_errors)

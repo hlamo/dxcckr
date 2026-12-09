@@ -126,7 +126,14 @@
       }
     });
 
-    await selectAward(enabledAwards[0].award_id);
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramAward = urlParams.get("award");
+    const paramCat = urlParams.get("category");
+    const initialAward = enabledAwards.some((a) => a.award_id === paramAward)
+      ? paramAward
+      : enabledAwards[0].award_id;
+
+    await selectAward(initialAward, paramCat);
   }
 
   function renderAwardTabs(awards) {
@@ -157,7 +164,7 @@
     els.statusBanner.textContent = message;
   }
 
-  async function selectAward(awardId) {
+  async function selectAward(awardId, preferredCategory) {
     state.awardId = awardId;
     state.viewMode = "latest";
     state.searchQuery = "";
@@ -220,7 +227,8 @@
     const cats = state.latestData.categories || [];
     renderCategoryTabs(cats);
     if (cats.length > 0) {
-      selectCategory(cats[0].key);
+      const targetCat = cats.some((c) => c.key === preferredCategory) ? preferredCategory : cats[0].key;
+      selectCategory(targetCat);
     } else {
       els.tableWrapper.hidden = true;
       els.emptyBanner.hidden = false;
@@ -489,12 +497,14 @@
           ? '<span class="origin-badge">현행 이탈</span>'
           : "";
 
+      const callHref = `/callsign.html?q=${encodeURIComponent(r.callsign)}`;
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td class="num"><strong>${escapeHtml(r.kr_rank)}</strong></td>
         <td>
-          <button type="button" class="callsign-btn" data-call="${escapeHtml(r.callsign)}">${escapeHtml(r.callsign)}</button>
+          <a class="callsign-link" href="${callHref}">${escapeHtml(r.callsign)}</a>
           ${aliasBadge}${originBadge}
+          <button type="button" class="btn btn-xs trend-btn" data-call="${escapeHtml(r.callsign)}" aria-label="${escapeHtml(r.callsign)} 연도별 추이 보기">추이</button>
         </td>
         ${cat.has_current ? `<td class="num">${r.current_count != null ? r.current_count : "-"}</td>` : ""}
         ${cat.has_total ? `<td class="num">${r.total_count != null ? r.total_count : "-"}</td>` : ""}
@@ -504,7 +514,7 @@
         ${hasBaseline ? `<td class="num">${renderDeltaHtml(r.yoy.kr_rank_delta, r.yoy.status, true)}</td>` : ""}
         <td class="num">${r.computed_global_rank != null ? r.computed_global_rank : "-"}</td>
       `;
-      tr.querySelector(".callsign-btn").addEventListener("click", (e) => openDetailPanel(r.callsign, e.currentTarget));
+      tr.querySelector(".trend-btn").addEventListener("click", (e) => openDetailPanel(r.callsign, e.currentTarget));
       els.tbody.appendChild(tr);
 
       // Mobile card
@@ -514,8 +524,9 @@
         <div class="card-top">
           <div>
             <span class="card-rank">#${escapeHtml(r.kr_rank)}</span>
-            <button type="button" class="callsign-btn" data-call="${escapeHtml(r.callsign)}">${escapeHtml(r.callsign)}</button>
+            <a class="callsign-link" href="${callHref}">${escapeHtml(r.callsign)}</a>
             ${aliasBadge}${originBadge}
+            <button type="button" class="btn btn-xs trend-btn" data-call="${escapeHtml(r.callsign)}" aria-label="${escapeHtml(r.callsign)} 연도별 추이 보기">추이</button>
           </div>
           <div>${hasBaseline ? renderDeltaHtml(r.yoy.kr_rank_delta, r.yoy.status, true) : `<span class="metric-badge">${metricLabel}</span>`}</div>
         </div>
@@ -525,7 +536,7 @@
           <div><div class="card-metric-label">글로벌 순위(등재자)</div><div>${r.computed_global_rank != null ? r.computed_global_rank : "-"}</div></div>
         </div>
       `;
-      card.querySelector(".callsign-btn").addEventListener("click", (e) => openDetailPanel(r.callsign, e.currentTarget));
+      card.querySelector(".trend-btn").addEventListener("click", (e) => openDetailPanel(r.callsign, e.currentTarget));
       els.mobileCards.appendChild(card);
     });
   }

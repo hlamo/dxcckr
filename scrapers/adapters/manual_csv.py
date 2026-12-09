@@ -78,9 +78,14 @@ class ManualCsvAdapter(BaseAdapter):
         if fetched.local_path is None:
             raise ValueError("FetchedSource.local_path is required")
         csv_path = fetched.local_path
-        if "_view.csv" in csv_path.name.lower():
+        lower_name = csv_path.name.lower()
+        if "_view.csv" in lower_name:
             raise ManualCsvError(
                 f"[B1] {csv_path.as_posix()}: 조회용 CSV(_view.csv)는 업로드할 수 없습니다."
+            )
+        if "_profile.csv" in lower_name:
+            raise ManualCsvError(
+                f"[B1] {csv_path.as_posix()}: 프로필 CSV(_profile.csv)는 업로드할 수 없습니다."
             )
 
         rows = read_utf8_bom_csv(csv_path)

@@ -202,8 +202,12 @@ def validate_manual_records_csv(
     p = Path(csv_path)
     errors: list[str] = []
 
-    if "_view.csv" in p.name.lower():
+    lower_name = p.name.lower()
+    if "_view.csv" in lower_name:
         errors.append(f"[B1] {p.as_posix()} Line 1: 조회용 CSV(_view.csv)는 업로드할 수 없습니다.")
+        return ValidationResult(blocking_errors=errors)
+    if "_profile.csv" in lower_name:
+        errors.append(f"[B1] {p.as_posix()} Line 1: 프로필 CSV(_profile.csv)는 업로드할 수 없습니다.")
         return ValidationResult(blocking_errors=errors)
 
     try:
