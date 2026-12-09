@@ -599,8 +599,8 @@
                 <th class="num">Current</th>
                 <th class="num">Total</th>
                 <th>전년 12월 대비</th>
-                <th class="num">국내 랭킹</th>
-                <th class="num">글로벌 랭킹 (등재자 중)</th>
+                <th class="num">국내 스탠딩</th>
+                <th class="num">글로벌 스탠딩 (등재자 중)</th>
                 <th>비고 · 추이</th>
               </tr>
             </thead>
@@ -691,8 +691,8 @@
           <div class="card-metrics">
             <div><div class="card-metric-label">Current</div><div>${curText}</div></div>
             <div><div class="card-metric-label">Total</div><div>${totText}</div></div>
-            <div><div class="card-metric-label">국내 랭킹</div><div>${krRankText}</div></div>
-            <div><div class="card-metric-label">글로벌 랭킹</div><div>${globalRankText}</div></div>
+            <div><div class="card-metric-label">국내 스탠딩</div><div>${krRankText}</div></div>
+            <div><div class="card-metric-label">글로벌 스탠딩</div><div>${globalRankText}</div></div>
           </div>
           <div class="card-delta-row">${renderCategoryDeltas(item)}</div>
           <div class="trend-accordion-body mobile-trend-body" hidden></div>
