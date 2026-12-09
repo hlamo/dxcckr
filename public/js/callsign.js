@@ -19,6 +19,7 @@
   };
 
   const els = {
+    topTablist: document.getElementById("callsign-award-tablist"),
     form: document.getElementById("callsign-search-form"),
     input: document.getElementById("callsign-input"),
     datalist: document.getElementById("callsign-datalist"),
@@ -115,6 +116,7 @@
     }
 
     state.enabledAwards = (state.registry.awards || []).filter((a) => a.enabled);
+    renderTopTablist(state.enabledAwards);
     if (state.enabledAwards.length === 0) {
       showStatus("empty", "활성화된 어워드가 없습니다.");
       return;
@@ -180,6 +182,26 @@
     } else {
       showGuideState();
     }
+  }
+
+  function renderTopTablist(awards) {
+    if (!els.topTablist) return;
+    els.topTablist.innerHTML = "";
+
+    const selfLink = document.createElement("a");
+    selfLink.className = "tab-btn";
+    selfLink.href = "/callsign.html";
+    selfLink.setAttribute("aria-current", "page");
+    selfLink.textContent = "호출부호별 조회";
+    els.topTablist.appendChild(selfLink);
+
+    awards.forEach((a) => {
+      const link = document.createElement("a");
+      link.className = "tab-btn";
+      link.href = `/index.html?award=${encodeURIComponent(a.award_id)}`;
+      link.textContent = a.label;
+      els.topTablist.appendChild(link);
+    });
   }
 
   function indexCallsigns(latestData) {

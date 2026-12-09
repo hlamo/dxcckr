@@ -100,7 +100,7 @@
     }
 
     renderAwardTabs(enabledAwards);
-    setupTablistKeyboard(els.awardTablist, ".tab-btn", (id) => selectAward(id));
+    setupTablistKeyboard(els.awardTablist, ".tab-btn[role='tab']", (id) => selectAward(id));
     setupTablistKeyboard(els.categoryTablist, ".cat-tab-btn", (key) => selectCategory(key));
 
     els.viewModeSelect.addEventListener("change", () => {
@@ -138,6 +138,13 @@
 
   function renderAwardTabs(awards) {
     els.awardTablist.innerHTML = "";
+
+    const callsignLink = document.createElement("a");
+    callsignLink.className = "tab-btn";
+    callsignLink.href = "/callsign.html";
+    callsignLink.textContent = "호출부호별 조회";
+    els.awardTablist.appendChild(callsignLink);
+
     awards.forEach((a) => {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -170,7 +177,7 @@
     state.searchQuery = "";
     els.searchInput.value = "";
 
-    Array.from(els.awardTablist.querySelectorAll(".tab-btn")).forEach((btn) => {
+    Array.from(els.awardTablist.querySelectorAll(".tab-btn[role='tab']")).forEach((btn) => {
       btn.setAttribute("aria-selected", String(btn.dataset.key === awardId));
     });
 

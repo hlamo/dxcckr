@@ -23,6 +23,9 @@
   font-size: 0.88rem;
   font-weight: 500;
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
   transition: background-color 0.15s, border-color 0.15s;
 }
 
@@ -30,7 +33,8 @@
   background: var(--bg-hover);
 }
 
-.tab-btn[aria-selected="true"] {
+.tab-btn[aria-selected="true"],
+.tab-btn[aria-current="page"] {
   background: var(--accent-primary);
   border-color: var(--accent-primary);
   color: #ffffff;
