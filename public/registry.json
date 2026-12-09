@@ -116,17 +116,17 @@
           "label": "23 CM"
         }
       ],
-      "checked_at": "2026-12-02T04:26:16Z",
-      "content_hash": "sha256:4c79db7b7719f9f10731d3a17b6e1e7ca61e11d2db331c488f533325a85b8bcc",
-      "data_changed_at": "2026-12-02T04:26:16Z",
+      "checked_at": "2026-12-07T03:15:49Z",
+      "content_hash": "sha256:8d7a842104c2d8856a9d584d0776fbc90585320d8d65b1e9548a533ea4261e06",
+      "data_changed_at": "2026-12-06T03:19:09Z",
       "enabled": true,
       "error_message": null,
       "label": "ARRL DXCC",
-      "last_success_at": "2026-12-02T04:26:16Z",
+      "last_success_at": "2026-12-07T03:15:49Z",
       "manual_source_path": null,
-      "source_published_at": "2026-12-01",
+      "source_published_at": "2026-12-06",
       "status": "ok",
-      "timeline_hash": "sha256:1e197fba029f9b3b4057b7ee471a23f4f71b16cfe0601a815018e08d1b6c379a",
+      "timeline_hash": "sha256:324679eecdf01cd1a3686528c0517b9fd20c66af4af4ebf3a4d41c9c01c8e72e",
       "type": "auto"
     },
     {
@@ -142,21 +142,21 @@
           "label": "VUCC 50 MHz"
         }
       ],
-      "checked_at": "2026-11-30T13:13:33Z",
-      "content_hash": "sha256:d5467ccf035018adfa24c5990b83ef09ea4090fa9091c71a4e0dd4ad65d2eb23",
-      "data_changed_at": "2026-11-29T13:51:03Z",
+      "checked_at": "2026-12-07T03:17:37Z",
+      "content_hash": "sha256:6149064682244d6cc29512e0034f2bcf818d99588e573357a1e14b0aeb71f781",
+      "data_changed_at": "2026-12-06T03:21:16Z",
       "enabled": true,
       "error_message": null,
       "label": "ARRL VUCC",
-      "last_success_at": "2026-11-30T13:13:33Z",
+      "last_success_at": "2026-12-07T03:17:37Z",
       "manual_source_path": null,
-      "source_published_at": "2026-11-30",
+      "source_published_at": "2026-12-06",
       "status": "ok",
-      "timeline_hash": "sha256:035a319384ba6ced7402edcdc633a06d09a9f5d93fb3d23048f0974fc1f097ba",
+      "timeline_hash": "sha256:7a904b9b82fa32373b16d1d46f6f0d06b3cf766990cc2ece2e61f3955754ba12",
       "type": "auto"
     }
   ],
-  "generated_at": "2026-12-02T04:26:16Z",
+  "generated_at": "2026-12-07T03:17:37Z",
   "repo_url": "https://github.com/hlamo/dxcckr",
   "schema_version": "2.4"
 }

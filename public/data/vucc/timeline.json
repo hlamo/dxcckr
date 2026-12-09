@@ -51,8 +51,8 @@
         "aliases": [],
         "latest": {
           "cur": 506,
-          "g": 615,
-          "kr": 7,
+          "g": 616,
+          "kr": 8,
           "tot": null
         }
       },
@@ -170,9 +170,9 @@
         },
         "aliases": [],
         "latest": {
-          "cur": 531,
-          "g": 570,
-          "kr": 6,
+          "cur": 673,
+          "g": 378,
+          "kr": 3,
           "tot": null
         }
       },
@@ -185,9 +185,9 @@
         },
         "aliases": [],
         "latest": {
-          "cur": 550,
-          "g": 540,
-          "kr": 5,
+          "cur": 581,
+          "g": 498,
+          "kr": 6,
           "tot": null
         }
       },
@@ -230,9 +230,9 @@
         },
         "aliases": [],
         "latest": {
-          "cur": 405,
-          "g": 806,
-          "kr": 8,
+          "cur": 538,
+          "g": 563,
+          "kr": 7,
           "tot": null
         }
       },
@@ -276,8 +276,8 @@
         "aliases": [],
         "latest": {
           "cur": 642,
-          "g": 411,
-          "kr": 4,
+          "g": 412,
+          "kr": 5,
           "tot": null
         }
       },
@@ -291,8 +291,8 @@
         "aliases": [],
         "latest": {
           "cur": 645,
-          "g": 406,
-          "kr": 3,
+          "g": 407,
+          "kr": 4,
           "tot": null
         }
       },
@@ -323,7 +323,7 @@
       }
     },
     "latest": {
-      "source_published_at": "2026-11-30",
+      "source_published_at": "2026-12-06",
       "world": {
         "vucc_50m": 3183
       }
