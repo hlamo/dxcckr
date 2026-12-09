@@ -142,4 +142,91 @@
 ## 7. 향후 운영 안내 (V0.5 이후)
 * **배포 반영:** 로컬 수정 후 커밋 시 `git pull --rebase origin main` 후 `git push origin main`을 실행하면 Cloudflare Pages에 2~5분 내 반영됨.
 * **연말 기준선 첫 자동 확정:** **2026-12-31 23:59:59 KST** 기준 스냅샷을 **2027-01-01 00:30 KST**에 `freeze_annual.yml`이 자동 확정하며, 생성된 보고 Issue를 1월 31일까지 검토하면 됨.
-* **추후 확장:** IOTA(`iota-world.org` 권리 질의 회신 시 `enabled: true` 전환), WAZ(`waz.py`), KDN 등 수동 어워드(`manual_inputs/awards/kdn/records.csv`) 추가 가능.
+
+---
+
+## 8. 후속 세션 인계 가이드: 신규 어워드(WAZ 등) 추가 방법
+
+> 이 절은 다른 AI 세션이나 개발자가 기존 코드를 처음부터 다시 탐색하지 않고도 **CQ WAZ(`n4baa.com`), IOTA, 국내 수동 어워드(KDN 등)**를 즉시 추가·검증·배포할 수 있도록 실제 모듈 구조와 정확한 인터페이스 기준으로 정리한 핸드오프 가이드이다.
+
+### 8.1 현재 코드베이스 핵심 파일 맵 (현재 상태 기준)
+* **설정 및 스키마:**
+  * [config/awards.json](file:///c:/REA/AwardRankWeb/config/awards.json): 마스터 어워드 설정 (`schema_version: "2.5"`). 현재 `dxcc`(enabled), `vucc`(enabled), `iota`(disabled), `kdn`(disabled) 정의됨.
+  * `schemas/awards_config.schema.json`, `latest.schema.json`, `annual.schema.json`, `timeline.schema.json`, `registry.schema.json`
+* **백엔드 파이프라인 (`scrapers/`):**
+  * [scrapers/adapters/base.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/base.py): `BaseAdapter`, `PoliteHttpClient`, `DiscoveredSource`, `FetchedSource`
+  * [scrapers/adapters/dxcc.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/dxcc.py), [vucc.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/vucc.py), [iota.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/iota.py), [manual_csv.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/manual_csv.py)
+  * [scrapers/run.py](file:///c:/REA/AwardRankWeb/scrapers/run.py): `get_adapter()`, `_hub_url_for_award()`, 7단계 파이프라인 실행기 (`python -m scrapers.run --award <id|all> [--dry-run] [--force]`)
+  * [scrapers/admin_cli.py](file:///c:/REA/AwardRankWeb/scrapers/admin_cli.py): `validate`, `backfill`, `freeze`, `timeline`, `export`
+  * [scrapers/core/validator.py](file:///c:/REA/AwardRankWeb/scrapers/core/validator.py): `B1`~`B6`, `W1`~`W4` 검증 게이트 (`_view.csv`·`_profile.csv` 차단 포함)
+* **프론트엔드 (`public/`, Zero-Build):**
+  * [public/index.html](file:///c:/REA/AwardRankWeb/public/index.html) & [public/js/app.js](file:///c:/REA/AwardRankWeb/public/js/app.js): `registry.json`의 `enabled: true` 어워드를 동적으로 읽어 상단 탭·부문 탭·스탠딩 표를 생성.
+  * [public/callsign.html](file:///c:/REA/AwardRankWeb/public/callsign.html) & [public/js/callsign.js](file:///c:/REA/AwardRankWeb/public/js/callsign.js): `enabled: true` 모든 어워드의 `latest.json`을 병렬 로드해 호출부호별 전 어워드·부문 통합 프로필 표시.
+  * [public/js/trend.js](file:///c:/REA/AwardRankWeb/public/js/trend.js): `window.TrendChart.render(...)` 공용 inline SVG 렌더러.
+
+### 8.2 신규 자동 수집 어워드(예: WAZ) 추가 6단계 절차
+
+#### Step 1. 사전 권리 검토 및 실문서 PoC (필수)
+1. 대상 사이트(예: CQ WAZ `https://n4baa.com` 또는 공식 허브)의 `robots.txt` 및 이용약관을 확인하고 [docs/rights_review.md](file:///c:/REA/AwardRankWeb/docs/rights_review.md)에 Go/No-Go 판정을 추가한다.
+2. 원문 파일(HTML 표 / PDF / Excel 등)을 `tmp/`에만 받아 구조를 파악한다. (`tmp/`는 `.gitignore` 대상이며 절대 커밋 금지)
+3. 확인 항목:
+   * 부문(Category) 목록 (예: Mixed, CW, SSB, RTTY, 160M, 80M 등) 및 `source_kind`
+   * 점수 지표 (`has_current` / `has_total` / `rank_metric`, WAZ의 경우 보통 Zone 수 `1~40` 범위)
+   * 원본 기준일(`source_published_at`, `YYYY-MM-DD`) 추출 위치
+   * 공식 글로벌 순위 표기 여부 (`source_global_rank`)
+
+#### Step 2. `scrapers/adapters/waz.py` 구현
+[scrapers/adapters/base.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/base.py)의 `BaseAdapter`를 상속하여 구현한다 (`vucc.py` 또는 `iota.py` 참고):
+```python
+class WazAdapter(BaseAdapter):
+    def discover(self) -> list[DiscoveredSource]:
+        # self.http_client.get_bytes(WAZ_HUB_URL)로 허브 페이지 조회 (robots.txt + 2초 딜레이 자동 준수)
+        # self.award_config.categories 각 항목에 대해 DiscoveredSource(category_key, url, source_published_at, title) 반환
+
+    def parse_global(
+        self,
+        fetched: FetchedSource,
+        category: CategoryConfig,
+    ) -> tuple[list[RawStationEntry], list[str]]:
+        # fetched.local_path 또는 fetched.raw_bytes 파싱
+        # RawStationEntry(callsign, current_count, total_count, source_global_rank, raw_token, notes) 리스트와 warnings 반환
+```
+* **주의:** 한국 호출부호 필터링이나 Alias/Opt-out/순위 계산은 어댑터에서 하지 않는다. 어댑터는 **전체 세계 스테이션(`RawStationEntry`)만 정확히 파싱**하면 `scrapers/run.py`가 공통으로 Global-First 순위·한국 필터·YoY·스토리지 저장을 처리한다.
+
+#### Step 3. `scrapers/run.py` 어댑터 등록
+[scrapers/run.py](file:///c:/REA/AwardRankWeb/scrapers/run.py)의 두 함수에 새 어댑터를 연결한다:
+1. `get_adapter(award_cfg, manual_inputs_dir)`: `if award_cfg.adapter == "waz": return WazAdapter(award_cfg)` 추가
+2. `_hub_url_for_award(award_cfg)`: `if award_cfg.adapter == "waz": return WAZ_HUB_URL` 추가
+
+#### Step 4. `config/awards.json` 및 `manual_inputs/overrides/waz.csv` 추가
+1. [config/awards.json](file:///c:/REA/AwardRankWeb/config/awards.json)의 `"awards"` 배열에 새 항목을 추가한다 (`vucc` 항목 구조 참고):
+   * `"award_id": "waz"`, `"label": "CQ WAZ"`, `"type": "auto"`, `"adapter": "waz"`, `"enabled": true`
+   * `"rank_basis": "official_single"` (단일 공식 목록 기준), `"baseline_policy": "as_held_dec31"`, `"kr_policy": "base_callsign"`
+   * 각 카테고리별 `key`, `label`, `group`(2줄 탭 그룹명), `source_kind`, `rank_metric`, `has_current`, `has_total`, `current_range`, `total_range`, `min_world_count` 지정.
+2. `manual_inputs/overrides/waz.csv` 빈 템플릿(UTF-8 BOM 헤더: `category_key,callsign,action,current_count,total_count,notes,applies_to_source_date,expires_at`)을 생성한다.
+
+#### Step 5. 프론트엔드(`public/`) 확인 (대부분 자동 연동, 예외만 체크)
+* [app.js](file:///c:/REA/AwardRankWeb/public/js/app.js)와 [callsign.js](file:///c:/REA/AwardRankWeb/public/js/callsign.js)는 `registry.json`에서 `enabled: true`인 어워드를 자동으로 읽어 탭과 통합 조회 섹션을 생성하므로 **별도 하드코딩 수정 없이 자동 표시**된다.
+* **선택적 UI 커스터마이징 확인 포인트:**
+  1. `app.js`의 `officialUrl` 분기(417행 부근): 현재 `dxcc`만 `http://www.arrl.org/dxcc-standings`로 고정하고 그 외는 `catSrc.url`을 사용함. WAZ `[공식 출처 보기]` 버튼을 허브 URL로 보내고 싶다면 분기에 추가.
+  2. `app.js`의 카테고리 2줄 탭 분기(`renderCategoryTabs`): 현재 `dxcc`의 밴드 그룹 분리를 어떻게 처리하는지 확인 후, WAZ 카테고리 수에 맞게 필요 시 조정.
+
+#### Step 6. 단위 테스트, Dry-Run 및 라이브 수집
+1. `tests/fixtures/`에 **가상 호출부호 기반** 합성 픽스처를 만들고 `tests/test_waz_parser.py` 작성 (`tests/test_vucc_parser.py` 참고).
+2. 전체 테스트 실행: `python -m pytest -q` (기존 81개 + 신규 테스트 모두 통과 확인).
+3. Dry-Run 실행으로 실제 사이트 파싱 및 검증 게이트 통과 확인:
+   ```powershell
+   python -m scrapers.run --award waz --dry-run
+   ```
+4. 정상 확인 후 실제 생성 및 로컬 웹 확인:
+   ```powershell
+   python -m scrapers.run --award waz
+   python -m http.server 8080 -d public
+   ```
+5. `tmp/`가 비어 있는지 확인 후 커밋·푸시 (`git push origin main`) → GitHub Actions `sync_awards.yml` 자동 수집 대상(`--award all`)에 즉시 포함되고 Cloudflare Pages(`https://dx.dxcc.kr/`)에 반영됨.
+
+### 8.3 참고: IOTA 활성화 및 수동 어워드(KDN 등) 추가 방법
+* **IOTA (`award_id: "iota"`):** 이미 [scrapers/adapters/iota.py](file:///c:/REA/AwardRankWeb/scrapers/adapters/iota.py) 및 `config/awards.json` 항목이 구현되어 있으므로, 권리 질의 승인 후 `enabled: true`로 변경하고 `--dry-run` 검증만 수행하면 된다.
+* **수동 전용 어워드 (예: `kdn` 또는 신규 국내 어워드):** 별도 파이썬 어댑터 작성 없이 `config/awards.json`에 `"type": "manual"`, `"adapter": "manual_csv"`, `"enabled": true`로 설정하고, `manual_inputs/awards/{award_id}/meta.json` 및 `records.csv` (UTF-8 BOM)를 작성한 뒤 `python -m scrapers.admin_cli validate --path manual_inputs/awards/{award_id}/records.csv` 및 `python -m scrapers.run --award {award_id}`를 실행하면 된다.
+* **과거 연말 기준선 백필이 있는 경우:** `manual_inputs/annual_backfill/{award_id}/{YYYY}.csv` (+ 선택 `{YYYY}.meta.json`) 작성 후 `python -m scrapers.admin_cli backfill --award {award_id} --year {YYYY}` → `python -m scrapers.admin_cli timeline --award {award_id}` 순서로 반영한다.
+
