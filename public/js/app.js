@@ -475,6 +475,19 @@
     els.tableWrapper.hidden = false;
 
     const metricLabel = cat.rank_metric === "current" ? "Current 기준" : "Total 기준";
+    let recentUpdatedMonth = "-";
+    if (state.viewMode === "latest") {
+      const rawDate =
+        (cat.source && cat.source.source_published_at) ||
+        (state.latestData.source && state.latestData.source.source_published_at) ||
+        "";
+      if (/^\d{4}-\d{2}/.test(rawDate)) recentUpdatedMonth = rawDate.slice(0, 7);
+    } else {
+      const ym = state.timelineData && state.timelineData.year_meta[state.viewMode];
+      const rawDate = (ym && ym.source_published_at) || "";
+      if (/^\d{4}-\d{2}/.test(rawDate)) recentUpdatedMonth = rawDate.slice(0, 7);
+      else if (/^\d{4}$/.test(state.viewMode)) recentUpdatedMonth = `${state.viewMode}-12`;
+    }
 
     // Build Table Head
     els.thead.innerHTML = `
@@ -485,6 +498,7 @@
         ${cat.has_total ? '<th class="num">Total</th>' : ""}
         ${hasBaseline && cat.has_current ? '<th class="num">Cur 증감</th>' : ""}
         ${hasBaseline && cat.has_total ? '<th class="num">Tot 증감</th>' : ""}
+        <th>최근갱신일</th>
         <th>순위 기준</th>
         ${hasBaseline ? '<th class="num">순위 증감</th>' : ""}
         <th class="num">글로벌 순위 (등재자 중)</th>
@@ -504,6 +518,7 @@
           ? '<span class="origin-badge">현행 이탈</span>'
           : "";
 
+      const rowUpdatedMonth = r.departed ? "-" : recentUpdatedMonth;
       const callHref = `/callsign.html?q=${encodeURIComponent(r.callsign)}`;
       const tr = document.createElement("tr");
       tr.innerHTML = `
@@ -517,6 +532,7 @@
         ${cat.has_total ? `<td class="num">${r.total_count != null ? r.total_count : "-"}</td>` : ""}
         ${hasBaseline && cat.has_current ? `<td class="num">${renderDeltaHtml(r.yoy.current_delta, r.yoy.status)}</td>` : ""}
         ${hasBaseline && cat.has_total ? `<td class="num">${renderDeltaHtml(r.yoy.total_delta, r.yoy.status)}</td>` : ""}
+        <td>${escapeHtml(rowUpdatedMonth)}</td>
         <td><span class="metric-badge">${metricLabel}</span></td>
         ${hasBaseline ? `<td class="num">${renderDeltaHtml(r.yoy.kr_rank_delta, r.yoy.status, true)}</td>` : ""}
         <td class="num">${r.computed_global_rank != null ? r.computed_global_rank : "-"}</td>
@@ -540,6 +556,7 @@
         <div class="card-metrics">
           ${cat.has_current ? `<div><div class="card-metric-label">Current</div><div>${r.current_count != null ? r.current_count : "-"} ${hasBaseline ? renderDeltaHtml(r.yoy.current_delta, r.yoy.status) : ""}</div></div>` : ""}
           ${cat.has_total ? `<div><div class="card-metric-label">Total</div><div>${r.total_count != null ? r.total_count : "-"} ${hasBaseline ? renderDeltaHtml(r.yoy.total_delta, r.yoy.status) : ""}</div></div>` : ""}
+          <div><div class="card-metric-label">최근갱신일</div><div>${escapeHtml(rowUpdatedMonth)}</div></div>
           <div><div class="card-metric-label">글로벌 순위(등재자)</div><div>${r.computed_global_rank != null ? r.computed_global_rank : "-"}</div></div>
         </div>
       `;
