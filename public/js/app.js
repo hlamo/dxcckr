@@ -528,6 +528,54 @@
     return '<span class="delta delta-same">— 0</span>';
   }
 
+  function computeLastChangedMonth(r, cat, latestMonth) {
+    const tlCat = (state.timelineData && state.timelineData.categories && state.timelineData.categories[cat.key]) || null;
+    if (!tlCat) {
+      return state.viewMode === "latest" ? (r.departed ? "-" : latestMonth) : `${state.viewMode}-12`;
+    }
+
+    const stData = tlCat[r.callsign];
+    const years = ((state.timelineData && state.timelineData.years) || []).slice().sort((a, b) => a - b);
+    const maxYear = state.viewMode === "latest" ? Infinity : Number(state.viewMode);
+
+    const pts = [];
+    if (stData) {
+      years.forEach((y) => {
+        if (y > maxYear) return;
+        const yd = stData[String(y)];
+        if (yd) {
+          pts.push({
+            ym: `${y}-12`,
+            cur: yd.cur != null ? yd.cur : null,
+            tot: yd.tot != null ? yd.tot : null,
+          });
+        }
+      });
+    }
+
+    if (state.viewMode === "latest" && !r.departed) {
+      pts.push({
+        ym: latestMonth,
+        cur: r.current_count != null ? r.current_count : null,
+        tot: r.total_count != null ? r.total_count : null,
+      });
+    }
+
+    if (pts.length === 0) return "-";
+
+    let lastYm = pts[0].ym;
+    for (let i = 1; i < pts.length; i++) {
+      const prev = pts[i - 1];
+      const curr = pts[i];
+      const curChanged = (cat.has_current || curr.cur != null || prev.cur != null) && curr.cur !== prev.cur;
+      const totChanged = (cat.has_total || curr.tot != null || prev.tot != null) && curr.tot !== prev.tot;
+      if (curChanged || totChanged) {
+        lastYm = curr.ym;
+      }
+    }
+    return lastYm;
+  }
+
   function renderCurrentView() {
     if (!state.latestData) return;
     const cat = state.latestData.categories.find((c) => c.key === state.categoryKey);
@@ -630,7 +678,7 @@
           ? '<span class="origin-badge">현행 이탈</span>'
           : "";
 
-      const rowUpdatedMonth = r.departed ? "-" : recentUpdatedMonth;
+      const rowUpdatedMonth = computeLastChangedMonth(r, cat, recentUpdatedMonth);
       const callHref = `/callsign.html?q=${encodeURIComponent(r.callsign)}`;
       const tr = document.createElement("tr");
       tr.innerHTML = `
