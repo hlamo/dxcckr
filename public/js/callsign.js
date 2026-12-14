@@ -36,6 +36,7 @@
     copyLinkBtn: document.getElementById("copy-link-btn"),
     exportCsvBtn: document.getElementById("export-profile-csv-btn"),
     awardSections: document.getElementById("award-sections"),
+    visitorsFooter: document.getElementById("recent-visitors-footer"),
     toast: document.getElementById("toast-notification"),
   };
 
@@ -117,6 +118,10 @@
 
     state.enabledAwards = (state.registry.awards || []).filter((a) => a.enabled);
     renderTopTablist(state.enabledAwards);
+    if (window.VisitorTracker) {
+      window.VisitorTracker.initFooter(els.visitorsFooter);
+    }
+    sessionStorage.setItem("dxcckr_gate_passed", "1");
     if (state.enabledAwards.length === 0) {
       showStatus("empty", "활성화된 어워드가 없습니다.");
       return;
@@ -167,6 +172,10 @@
       const q = normalizeQuery(els.input.value);
       els.input.value = q;
       syncUrl(q);
+      if (q && window.VisitorTracker) {
+        const updated = await window.VisitorTracker.record(q);
+        window.VisitorTracker.render(els.visitorsFooter, updated);
+      }
       await runLookup(q);
     });
 

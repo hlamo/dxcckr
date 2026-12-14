@@ -38,6 +38,11 @@
     detailHistoryTbody: document.getElementById("detail-history-tbody"),
     trendChart: document.getElementById("trend-chart"),
     detailCloseBtn: document.getElementById("detail-close-btn"),
+    gateBackdrop: document.getElementById("callsign-gate-backdrop"),
+    gateForm: document.getElementById("gate-form"),
+    gateInput: document.getElementById("gate-callsign-input"),
+    gateSubmitBtn: document.getElementById("gate-submit-btn"),
+    visitorsFooter: document.getElementById("recent-visitors-footer"),
   };
 
   function formatKst(isoUtc) {
@@ -133,7 +138,114 @@
       ? paramAward
       : enabledAwards[0].award_id;
 
+    if (window.VisitorTracker) {
+      window.VisitorTracker.initFooter(els.visitorsFooter);
+    }
+
+    const shouldShowGate =
+      els.gateBackdrop &&
+      sessionStorage.getItem("dxcckr_gate_passed") !== "1" &&
+      !paramAward &&
+      !paramCat;
+
+    if (shouldShowGate) {
+      setupCallsignGate(enabledAwards);
+    }
+
     await selectAward(initialAward, paramCat);
+  }
+
+  function setupCallsignGate(enabledAwards) {
+    els.gateBackdrop.hidden = false;
+    els.gateInput.focus();
+
+    els.gateInput.addEventListener("input", () => {
+      const pos = els.gateInput.selectionStart;
+      const upper = els.gateInput.value.toUpperCase();
+      if (els.gateInput.value !== upper) {
+        els.gateInput.value = upper;
+        if (pos != null) els.gateInput.setSelectionRange(pos, pos);
+      }
+    });
+
+    els.gateForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const call = els.gateInput.value.trim().toUpperCase();
+      if (!call) return;
+
+      els.gateSubmitBtn.disabled = true;
+      els.gateSubmitBtn.textContent = "확인 중...";
+      sessionStorage.setItem("dxcckr_gate_passed", "1");
+
+      if (window.VisitorTracker) {
+        const updated = await window.VisitorTracker.record(call);
+        window.VisitorTracker.render(els.visitorsFooter, updated);
+      }
+
+      const exists = await checkCallsignExists(call, enabledAwards);
+      if (exists) {
+        window.location.href = `/callsign.html?q=${encodeURIComponent(call)}`;
+        return;
+      }
+
+      els.gateBackdrop.hidden = true;
+      els.gateSubmitBtn.disabled = false;
+      els.gateSubmitBtn.textContent = "확인";
+    });
+  }
+
+  async function checkCallsignExists(call, enabledAwards) {
+    const matchInLatest = (latest) => {
+      if (!latest) return false;
+      return (latest.categories || []).some((cat) =>
+        (cat.records || []).some(
+          (r) => r.callsign === call || (r.aliases || []).includes(call)
+        )
+      );
+    };
+
+    if (matchInLatest(state.latestData)) return true;
+
+    const latestHits = await Promise.all(
+      enabledAwards.map(async (a) => {
+        if (a.award_id === state.awardId && state.latestData) {
+          return matchInLatest(state.latestData);
+        }
+        const cHash = a.content_hash ? a.content_hash.split(":").pop().slice(0, 8) : "0";
+        try {
+          const data = await fetchJson(`/data/${a.award_id}/latest.json?v=${cHash}`);
+          return matchInLatest(data);
+        } catch (_) {
+          return false;
+        }
+      })
+    );
+    if (latestHits.some(Boolean)) return true;
+
+    const matchInTimeline = (tl) => {
+      if (!tl) return false;
+      return Object.values(tl.categories || {}).some((catMap) =>
+        Object.entries(catMap || {}).some(
+          ([c, st]) => c === call || (st.aliases || []).includes(call)
+        )
+      );
+    };
+
+    const tlHits = await Promise.all(
+      enabledAwards.map(async (a) => {
+        if (a.award_id === state.awardId && state.timelineData) {
+          return matchInTimeline(state.timelineData);
+        }
+        const tHash = a.timeline_hash ? a.timeline_hash.split(":").pop().slice(0, 8) : "0";
+        try {
+          const data = await fetchJson(`/data/${a.award_id}/timeline.json?v=${tHash}`);
+          return matchInTimeline(data);
+        } catch (_) {
+          return false;
+        }
+      })
+    );
+    return tlHits.some(Boolean);
   }
 
   function renderAwardTabs(awards) {
