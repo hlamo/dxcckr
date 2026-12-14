@@ -1,7 +1,7 @@
 # 대한민국 아마추어무선 통합 어워드 스탠딩 플랫폼 (`dxcc-kr`) 구현 결과 보고서 (V0.5)
 
 **문서 버전:** **V0.5**  
-**작성 일자:** 2026-12-09  
+**작성 일자:** 2026-12-09 (2026-12-14 기능 보완)  
 **서비스 URL:** `https://dx.dxcc.kr/`  
 **GitHub 저장소:** `https://github.com/hlamo/dxcckr`  
 **기준 설계서:** [docs/HL-AwardRankWeb_v2_4.md](file:///c:/REA/AwardRankWeb/docs/HL-AwardRankWeb_v2_4.md) → [docs/HL-AwardRankWeb_v2_5.md](file:///c:/REA/AwardRankWeb/docs/HL-AwardRankWeb_v2_5.md)
@@ -44,6 +44,7 @@
 | **2010~2025 16개년 백필** | `2afcb32`, `f3ad4a9`, `490fc88` | • [convert_old_records.py](file:///c:/REA/AwardRankWeb/scripts/convert_old_records.py): 2010~2023, 2025 Excel → 백필 CSV 16쌍 변환<br>• `2024_DXCC-HL.xlsx` (`2025-03-15` 기준) 추가 백필 → [2024.csv](file:///c:/REA/AwardRankWeb/manual_inputs/annual_backfill/dxcc/2024.csv) (18개 부문 1,194건) 생성 및 [2024.json](file:///c:/REA/AwardRankWeb/data_store/dxcc/annual/2024.json) 확정<br>• DXCC **2010~2025년 16개년 연속 기준선**, VUCC 2025년 기준선 확정 및 `timeline.json`/`latest.json` YoY 연동 |
 | **UI 개선 (출처/CSV 버튼)** | `d65b76b` | • DXCC `[공식 출처 보기]` 버튼 클릭 시 `http://www.arrl.org/dxcc-standings` 새 창 연결<br>• `[조회용 CSV 내려받기]` 버튼을 컨트롤 바 배경색과 동화시켜 시각적 노출 최소화(hover 시 확인 가능) |
 | **v2.5 호출부호별 조회 & 용어 통일** | `9948a32`, `b63ace3`, `e556ea9` | • [public/callsign.html](file:///c:/REA/AwardRankWeb/public/callsign.html), [public/js/callsign.js](file:///c:/REA/AwardRankWeb/public/js/callsign.js) 신설: 전 어워드 병렬 로드, Alias 해석, 현행 이탈국/추이 아코디언 `timeline.json` 지연 로드, 프로필 링크 복사, `_profile.csv` 다운로드 및 `B1` 업로드 차단 추가<br>• 상단 탭바 통일: `[호출부호별 조회]`를 `[ARRL DXCC]` 왼편에 배치하고, 두 페이지 모두에서 `ARRL DXCC`·`ARRL VUCC` 탭이 항상 노출되도록 구성<br>• 웹 UI 전반의 `"랭킹"` 표기를 `"스탠딩"`으로 일괄 통일 |
+| **최근갱신일 · 최초 방문 게이트 · 방문자 20국** | `e692b9d`, `90e2b85`, `336defb` | • `Tot 증감`과 `순위 기준` 사이에 **`최근갱신일`** 열 추가 (`computeLastChangedMonth()`): `timeline.json`과 `latest`를 비교해 `Current` 또는 `Total` 숫자가 실제로 변동된 가장 최근 연월(`YYYY-MM`, 예: `HL3IUA Challenge → 2022-12`) 표시<br>• 최초 접속 시 `"Enter your callsign"` 입력 모달(`#callsign-gate-backdrop`) 표시: 등재 호출부호면 `callsign.html?q=...`로 이동, 미등재 시 기본 페이지(`index.html`) 표시(`sessionStorage`로 동일 탭 내 재묻기 방지, `?award=` 파라미터 진입 시 생략)<br>• [public/js/visitors.js](file:///c:/REA/AwardRankWeb/public/js/visitors.js) & [functions/api/visitors.js](file:///c:/REA/AwardRankWeb/functions/api/visitors.js): 입력·조회된 호출부호를 최근 방문자(최대 20국, 중복 제거 최신순)로 기록해 `index.html`·`callsign.html` 최하단에 클릭 가능한 칩으로 표시(`VISITOR_KV` 바인딩 시 전역 공유, 미바인딩/로컬 시 `localStorage` 자동 폴백) |
 
 ---
 
@@ -79,6 +80,7 @@
   * **Build output directory:** `public`
 * **커스텀 도메인:** `dx.dxcc.kr` 연결 완료 (HTTPS 자동 적용).
 * **Clean URLs 동작 확인:** Cloudflare Pages 기본 Clean URLs 정책에 의해 `/callsign.html` 접근 시 `/callsign`으로도 정상(HTTP 200) 라우팅되며, `?q=...` 쿼리스트링도 정상 유지됨.
+* **Cloudflare Pages Functions & KV (선택적 전역 방문자 공유):** [functions/api/visitors.js](file:///c:/REA/AwardRankWeb/functions/api/visitors.js)가 `/api/visitors` 엔드포인트를 제공함. Cloudflare Dashboard(`Pages → Settings → Bindings → KV namespace`)에 변수명 `VISITOR_KV`를 연결하면 모든 접속자 간에 최근 방문자 20국을 공유하며, 미연결 시에도 HTTP 200 `{ mode: "local" }` 응답으로 브라우저 `localStorage` 폴백이 콘솔 에러 없이 동작함.
 
 ### 4.2 캐시 제어 전략 ([public/_headers](file:///c:/REA/AwardRankWeb/public/_headers))
 ```text
@@ -132,7 +134,8 @@
 ### 6.2 로컬 및 라이브 서비스(`https://dx.dxcc.kr/`) 검증
 * **메인 페이지 (`index.html`):**
   * 상단 탭바 `[호출부호별 조회]` · `[ARRL DXCC]`(23개 부문, 2줄 배치) · `[ARRL VUCC]`(`VUCC 50 MHz`) 정상 표시.
-  * 16개년 기준선(`[2010..2025]`) 전환 및 YoY 증감, `[추이]` 상세 패널, `[공식 출처 보기]`(`http://www.arrl.org/dxcc-standings` 새 창), 배경색 동화 `[조회용 CSV 내려받기]` 정상 동작.
+  * 16개년 기준선(`[2010..2025]`) 전환 및 YoY 증감, `최근갱신일` 실제 점수 변동 연월(`Challenge` 기준 `HL3IUA` `2022-12`, `DS1JFY` `2026-12`, `DS5USH` `2025-12`, `DS3HWS` `2024-12`, `DS5JMG` `2011-12` 등), `[추이]` 상세 패널, `[공식 출처 보기]`(`http://www.arrl.org/dxcc-standings` 새 창), 배경색 동화 `[조회용 CSV 내려받기]` 정상 동작.
+  * 최초 접속 `"Enter your callsign"` 모달(미등재 `HL0ZZZ` → 기본 페이지 표시, 등재 `HL3IUA` → `callsign.html?q=HL3IUA` 이동) 및 최하단 `최근 방문자 Callsign (N / 20)` 칩 표시 확인.
 * **호출부호 통합 조회 (`callsign.html` / `/callsign`):**
   * 자동완성 `<datalist>`(340개 호출부호), 예시 칩(`HL3IUA`, `HL5NBM`, `HL2IFR`), 다중 어워드(`DS4EOI` 기준 DXCC 2부문 + VUCC 1부문) 통합 렌더링, 아코디언 SVG 추이 그래프, 미등재(`HL0ZZZ`) 안내 정상 확인.
   * 데스크톱(`1280px`) 테이블 및 모바일(`360px`) 카드 전환 시 가로 넘침 **0건**, 콘솔 에러 **0건**, 외부 도메인 요청 **0건**.
@@ -163,6 +166,7 @@
   * [public/index.html](file:///c:/REA/AwardRankWeb/public/index.html) & [public/js/app.js](file:///c:/REA/AwardRankWeb/public/js/app.js): `registry.json`의 `enabled: true` 어워드를 동적으로 읽어 상단 탭·부문 탭·스탠딩 표를 생성.
   * [public/callsign.html](file:///c:/REA/AwardRankWeb/public/callsign.html) & [public/js/callsign.js](file:///c:/REA/AwardRankWeb/public/js/callsign.js): `enabled: true` 모든 어워드의 `latest.json`을 병렬 로드해 호출부호별 전 어워드·부문 통합 프로필 표시.
   * [public/js/trend.js](file:///c:/REA/AwardRankWeb/public/js/trend.js): `window.TrendChart.render(...)` 공용 inline SVG 렌더러.
+  * [public/js/visitors.js](file:///c:/REA/AwardRankWeb/public/js/visitors.js) & [functions/api/visitors.js](file:///c:/REA/AwardRankWeb/functions/api/visitors.js): 최근 방문자 20국 기록·하단 푸터 렌더링(`VISITOR_KV` / `localStorage` 폴백).
 
 ### 8.2 신규 자동 수집 어워드(예: WAZ) 추가 6단계 절차
 
