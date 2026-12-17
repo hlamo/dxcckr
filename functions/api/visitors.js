@@ -1,12 +1,10 @@
 /**
  * Cloudflare Pages Function: /api/visitors
- * Stores and retrieves the latest 20 visitor callsigns in Cloudflare KV (VISITOR_KV).
- * If VISITOR_KV is not bound yet, returns { mode: "local", visitors: [] } with HTTP 200
- * so the frontend gracefully falls back to browser localStorage without console errors.
+ * Persists ALL unique visitor callsigns indefinitely in Cloudflare KV (VISITOR_KV)
+ * without truncating older visitors.
  */
 
 const KV_KEY = "recent_visitors_v1";
-const MAX_VISITORS = 20;
 
 function normalizeCallsign(raw) {
   const cleaned = String(raw || "").trim().toUpperCase().replace(/[^A-Z0-9/]/g, "");
@@ -17,14 +15,14 @@ function normalizeCallsign(raw) {
 export async function onRequestGet(context) {
   const kv = context.env && context.env.VISITOR_KV;
   if (!kv) {
-    return Response.json({ mode: "local", visitors: [] });
+    return Response.json({ mode: "local", visitors: [], total: 0 });
   }
   try {
     const raw = await kv.get(KV_KEY, { type: "json" });
-    const visitors = Array.isArray(raw) ? raw.slice(0, MAX_VISITORS) : [];
-    return Response.json({ mode: "kv", visitors });
+    const visitors = Array.isArray(raw) ? raw : [];
+    return Response.json({ mode: "kv", visitors, total: visitors.length });
   } catch (_) {
-    return Response.json({ mode: "local", visitors: [] });
+    return Response.json({ mode: "local", visitors: [], total: 0 });
   }
 }
 
@@ -43,20 +41,25 @@ export async function onRequestPost(context) {
 
   const kv = context.env && context.env.VISITOR_KV;
   if (!kv) {
-    return Response.json({ mode: "local", visitors: [] });
+    return Response.json({ mode: "local", visitors: [], total: 0 });
   }
 
   try {
     const existing = await kv.get(KV_KEY, { type: "json" });
     const list = Array.isArray(existing) ? existing : [];
+    const prev = list.find((item) => item && item.callsign === callsign);
     const filtered = list.filter((item) => item && item.callsign !== callsign);
-    const updated = [{ callsign, visited_at: new Date().toISOString() }, ...filtered].slice(
-      0,
-      MAX_VISITORS
-    );
+    const nowIso = new Date().toISOString();
+    const entry = {
+      callsign,
+      visited_at: nowIso,
+      first_visited_at: (prev && prev.first_visited_at) || (prev && prev.visited_at) || nowIso,
+      visit_count: ((prev && prev.visit_count) || 1) + (prev ? 1 : 0),
+    };
+    const updated = [entry, ...filtered];
     await kv.put(KV_KEY, JSON.stringify(updated));
-    return Response.json({ mode: "kv", visitors: updated });
+    return Response.json({ mode: "kv", visitors: updated, total: updated.length });
   } catch (_) {
-    return Response.json({ mode: "local", visitors: [] });
+    return Response.json({ mode: "local", visitors: [], total: 0 });
   }
 }

@@ -729,11 +729,19 @@
   border-top: 1px solid var(--border-light);
 }
 
+.visitors-footer-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
 .visitors-footer-title {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--text-secondary);
-  margin-bottom: 8px;
 }
 
 .visitors-list {
