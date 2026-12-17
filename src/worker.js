@@ -1,19 +1,22 @@
 /**
- * Cloudflare Pages Function: /api/visitors
- * Persists ALL unique visitor callsigns indefinitely in Cloudflare KV (VISITOR_KV)
- * without truncating older visitors.
+ * Cloudflare Worker entrypoint for dxcc-kr (Workers with Static Assets)
+ * - Serves /api/visitors (GET/POST) backed by VISITOR_KV (indefinite visitor storage)
+ * - Delegates all other requests to static assets in ./public
  */
 
 const KV_KEY = "recent_visitors_v1";
 
 function normalizeCallsign(raw) {
-  const cleaned = String(raw || "").trim().toUpperCase().replace(/[^A-Z0-9/]/g, "");
+  const cleaned = String(raw || "")
+    .trim()
+    .toUpperCase()
+    .replace(/[^A-Z0-9/]/g, "");
   if (cleaned.length < 3 || cleaned.length > 16) return "";
   return cleaned;
 }
 
-export async function onRequestGet(context) {
-  const kv = context.env && context.env.VISITOR_KV;
+async function handleVisitorsGet(env) {
+  const kv = env && env.VISITOR_KV;
   if (!kv) {
     return Response.json({ mode: "local", visitors: [], total: 0 });
   }
@@ -26,10 +29,10 @@ export async function onRequestGet(context) {
   }
 }
 
-export async function onRequestPost(context) {
+async function handleVisitorsPost(request, env) {
   let body = {};
   try {
-    body = await context.request.json();
+    body = await request.json();
   } catch (_) {
     return Response.json({ error: "Invalid JSON" }, { status: 400 });
   }
@@ -39,7 +42,7 @@ export async function onRequestPost(context) {
     return Response.json({ error: "Invalid callsign" }, { status: 400 });
   }
 
-  const kv = context.env && context.env.VISITOR_KV;
+  const kv = env && env.VISITOR_KV;
   if (!kv) {
     return Response.json({ mode: "local", visitors: [], total: 0 });
   }
@@ -63,3 +66,19 @@ export async function onRequestPost(context) {
     return Response.json({ mode: "local", visitors: [], total: 0 });
   }
 }
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/visitors") {
+      if (request.method === "GET") {
+        return handleVisitorsGet(env);
+      }
+      if (request.method === "POST") {
+        return handleVisitorsPost(request, env);
+      }
+      return new Response("Method Not Allowed", { status: 405 });
+    }
+    return env.ASSETS.fetch(request);
+  },
+};
