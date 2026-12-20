@@ -753,6 +753,7 @@
 .visitor-chip {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
   padding: 3px 9px;
   border-radius: 999px;
   border: 1px solid var(--border-default);
@@ -762,6 +763,12 @@
   font-size: 0.78rem;
   font-weight: 600;
   text-decoration: none;
+}
+
+.visitor-chip-time {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--text-muted);
 }
 
 .visitor-chip:hover {

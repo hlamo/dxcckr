@@ -1,8 +1,8 @@
 /**
  * Visitor Callsign Tracker & Recent Visitors Footer Renderer
- * Stores ALL unique visitor callsigns indefinitely (no truncation) in /api/visitors (Cloudflare KV)
- * with seamless localStorage fallback, displaying the latest 20 by default and allowing expansion
- * to view older visitors.
+ * Persists ALL visitor entries with date & time indefinitely in /api/visitors (Cloudflare KV)
+ * with localStorage fallback, displaying the latest 20 by default and allowing expansion
+ * to view all older entries.
  */
 (function (global) {
   "use strict";
@@ -21,6 +21,29 @@
       .trim()
       .toUpperCase()
       .replace(/[^A-Z0-9/]/g, "");
+  }
+
+  function formatKstDateTime(isoUtc) {
+    if (!isoUtc) return "";
+    try {
+      const d = new Date(isoUtc);
+      const parts = new Intl.DateTimeFormat("sv-SE", {
+        timeZone: "Asia/Seoul",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(d);
+      const map = {};
+      parts.forEach((p) => {
+        map[p.type] = p.value;
+      });
+      return `${map.year}-${map.month}-${map.day} ${map.hour}:${map.minute}`;
+    } catch (_) {
+      return String(isoUtc).slice(0, 16).replace("T", " ");
+    }
   }
 
   function readLocalVisitors() {
@@ -42,20 +65,15 @@
     }
   }
 
-  function mergeLocalVisitor(callsign) {
+  function appendLocalVisitor(callsign) {
     const norm = normalizeCallsign(callsign);
     if (!norm) return readLocalVisitors();
     const list = readLocalVisitors();
-    const prev = list.find((item) => item && item.callsign === norm);
-    const filtered = list.filter((item) => item && item.callsign !== norm);
-    const nowIso = new Date().toISOString();
     const entry = {
       callsign: norm,
-      visited_at: nowIso,
-      first_visited_at: (prev && prev.first_visited_at) || (prev && prev.visited_at) || nowIso,
-      visit_count: ((prev && prev.visit_count) || 1) + (prev ? 1 : 0),
+      visited_at: new Date().toISOString(),
     };
-    const updated = [entry, ...filtered];
+    const updated = [entry, ...list];
     writeLocalVisitors(updated);
     return updated;
   }
@@ -81,7 +99,7 @@
   async function recordVisitor(callsign) {
     const norm = normalizeCallsign(callsign);
     if (!norm) return readLocalVisitors();
-    const localUpdated = mergeLocalVisitor(norm);
+    const localUpdated = appendLocalVisitor(norm);
 
     if (isLocalhost()) return localUpdated;
 
@@ -120,9 +138,9 @@
     title.textContent =
       totalCount > DEFAULT_DISPLAY_LIMIT
         ? showAllVisitors
-          ? `방문자 Callsign (전체 ${totalCount}국)`
-          : `최근 방문자 Callsign (전체 ${totalCount}국 중 최근 ${DEFAULT_DISPLAY_LIMIT}국)`
-        : `최근 방문자 Callsign (${totalCount}국)`;
+          ? `방문자 Callsign 기록 (전체 ${totalCount}건)`
+          : `최근 방문자 Callsign (전체 ${totalCount}건 중 최근 ${DEFAULT_DISPLAY_LIMIT}건)`
+        : `최근 방문자 Callsign (${totalCount}건)`;
     headerRow.appendChild(title);
 
     if (totalCount > DEFAULT_DISPLAY_LIMIT) {
@@ -130,8 +148,8 @@
       toggleBtn.type = "button";
       toggleBtn.className = "btn btn-xs visitors-toggle-btn";
       toggleBtn.textContent = showAllVisitors
-        ? `최근 ${DEFAULT_DISPLAY_LIMIT}국만 보기`
-        : `오래된 방문자 포함 전체 보기 (+${totalCount - DEFAULT_DISPLAY_LIMIT}국)`;
+        ? `최근 ${DEFAULT_DISPLAY_LIMIT}건만 보기`
+        : `이전 방문 기록 전체 보기 (+${totalCount - DEFAULT_DISPLAY_LIMIT}건)`;
       toggleBtn.addEventListener("click", () => {
         showAllVisitors = !showAllVisitors;
         renderFooterEl(container, allList);
@@ -154,9 +172,18 @@
         const a = document.createElement("a");
         a.className = "visitor-chip";
         a.href = `/callsign.html?q=${encodeURIComponent(item.callsign)}`;
-        a.textContent = item.callsign;
-        if (item.visited_at) {
-          a.title = `최근 방문: ${item.visited_at.slice(0, 10)}`;
+
+        const callSpan = document.createElement("span");
+        callSpan.className = "visitor-chip-call";
+        callSpan.textContent = item.callsign;
+        a.appendChild(callSpan);
+
+        const timeStr = formatKstDateTime(item.visited_at);
+        if (timeStr) {
+          const timeSpan = document.createElement("span");
+          timeSpan.className = "visitor-chip-time";
+          timeSpan.textContent = timeStr;
+          a.appendChild(timeSpan);
         }
         wrap.appendChild(a);
       });
