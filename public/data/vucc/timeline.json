@@ -12,7 +12,7 @@
         "aliases": [],
         "latest": {
           "cur": 164,
-          "g": 1790,
+          "g": 1792,
           "kr": 18,
           "tot": null
         }
@@ -21,7 +21,7 @@
         "aliases": [],
         "latest": {
           "cur": 700,
-          "g": 350,
+          "g": 353,
           "kr": 2,
           "tot": null
         }
@@ -36,7 +36,7 @@
         "aliases": [],
         "latest": {
           "cur": 218,
-          "g": 1472,
+          "g": 1477,
           "kr": 14,
           "tot": null
         }
@@ -51,7 +51,7 @@
         "aliases": [],
         "latest": {
           "cur": 512,
-          "g": 608,
+          "g": 612,
           "kr": 8,
           "tot": null
         }
@@ -66,7 +66,7 @@
         "aliases": [],
         "latest": {
           "cur": 200,
-          "g": 1608,
+          "g": 1610,
           "kr": 15,
           "tot": null
         }
@@ -81,7 +81,7 @@
         "aliases": [],
         "latest": {
           "cur": 915,
-          "g": 156,
+          "g": 158,
           "kr": 1,
           "tot": null
         }
@@ -96,7 +96,7 @@
         "aliases": [],
         "latest": {
           "cur": 166,
-          "g": 1779,
+          "g": 1781,
           "kr": 17,
           "tot": null
         }
@@ -111,7 +111,7 @@
         "aliases": [],
         "latest": {
           "cur": 357,
-          "g": 930,
+          "g": 933,
           "kr": 10,
           "tot": null
         }
@@ -126,8 +126,17 @@
         "aliases": [],
         "latest": {
           "cur": 250,
-          "g": 1329,
+          "g": 1331,
           "kr": 11,
+          "tot": null
+        }
+      },
+      "DS5MNO": {
+        "aliases": [],
+        "latest": {
+          "cur": 119,
+          "g": 2230,
+          "kr": 21,
           "tot": null
         }
       },
@@ -141,8 +150,8 @@
         "aliases": [],
         "latest": {
           "cur": 100,
-          "g": 2899,
-          "kr": 21,
+          "g": 2904,
+          "kr": 22,
           "tot": null
         }
       },
@@ -156,7 +165,7 @@
         "aliases": [],
         "latest": {
           "cur": 200,
-          "g": 1608,
+          "g": 1610,
           "kr": 15,
           "tot": null
         }
@@ -171,7 +180,7 @@
         "aliases": [],
         "latest": {
           "cur": 673,
-          "g": 381,
+          "g": 382,
           "kr": 3,
           "tot": null
         }
@@ -186,7 +195,7 @@
         "aliases": [],
         "latest": {
           "cur": 581,
-          "g": 502,
+          "g": 504,
           "kr": 6,
           "tot": null
         }
@@ -201,7 +210,7 @@
         "aliases": [],
         "latest": {
           "cur": 221,
-          "g": 1462,
+          "g": 1465,
           "kr": 13,
           "tot": null
         }
@@ -216,7 +225,7 @@
         "aliases": [],
         "latest": {
           "cur": 126,
-          "g": 2126,
+          "g": 2128,
           "kr": 20,
           "tot": null
         }
@@ -231,7 +240,7 @@
         "aliases": [],
         "latest": {
           "cur": 538,
-          "g": 567,
+          "g": 568,
           "kr": 7,
           "tot": null
         }
@@ -246,7 +255,7 @@
         "aliases": [],
         "latest": {
           "cur": 364,
-          "g": 914,
+          "g": 916,
           "kr": 9,
           "tot": null
         }
@@ -261,7 +270,7 @@
         "aliases": [],
         "latest": {
           "cur": 155,
-          "g": 1844,
+          "g": 1846,
           "kr": 19,
           "tot": null
         }
@@ -276,7 +285,7 @@
         "aliases": [],
         "latest": {
           "cur": 642,
-          "g": 416,
+          "g": 418,
           "kr": 5,
           "tot": null
         }
@@ -291,7 +300,7 @@
         "aliases": [],
         "latest": {
           "cur": 646,
-          "g": 411,
+          "g": 414,
           "kr": 4,
           "tot": null
         }
@@ -306,7 +315,7 @@
         "aliases": [],
         "latest": {
           "cur": 250,
-          "g": 1329,
+          "g": 1331,
           "kr": 11,
           "tot": null
         }
@@ -323,9 +332,9 @@
       }
     },
     "latest": {
-      "source_published_at": "2026-12-20",
+      "source_published_at": "2026-12-25",
       "world": {
-        "vucc_50m": 3187
+        "vucc_50m": 3192
       }
     }
   },

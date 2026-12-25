@@ -12,14 +12,14 @@
       "has_current": true,
       "has_total": false,
       "key": "vucc_50m",
-      "kr_station_count": 21,
+      "kr_station_count": 22,
       "label": "VUCC 50 MHz",
       "rank_metric": "current",
       "records": [
         {
           "aliases": [],
           "callsign": "DS4EOI",
-          "computed_global_rank": 156,
+          "computed_global_rank": 158,
           "current_count": 915,
           "data_origin": "auto",
           "kr_rank": 1,
@@ -43,7 +43,7 @@
         {
           "aliases": [],
           "callsign": "DS2JJV",
-          "computed_global_rank": 350,
+          "computed_global_rank": 353,
           "current_count": 700,
           "data_origin": "auto",
           "kr_rank": 2,
@@ -67,7 +67,7 @@
         {
           "aliases": [],
           "callsign": "HL2EIZ",
-          "computed_global_rank": 381,
+          "computed_global_rank": 382,
           "current_count": 673,
           "data_origin": "auto",
           "kr_rank": 3,
@@ -91,7 +91,7 @@
         {
           "aliases": [],
           "callsign": "HL4GAV",
-          "computed_global_rank": 411,
+          "computed_global_rank": 414,
           "current_count": 646,
           "data_origin": "auto",
           "kr_rank": 4,
@@ -115,7 +115,7 @@
         {
           "aliases": [],
           "callsign": "HL4CJG",
-          "computed_global_rank": 416,
+          "computed_global_rank": 418,
           "current_count": 642,
           "data_origin": "auto",
           "kr_rank": 5,
@@ -139,7 +139,7 @@
         {
           "aliases": [],
           "callsign": "HL2IFR",
-          "computed_global_rank": 502,
+          "computed_global_rank": 504,
           "current_count": 581,
           "data_origin": "auto",
           "kr_rank": 6,
@@ -163,7 +163,7 @@
         {
           "aliases": [],
           "callsign": "HL2WA",
-          "computed_global_rank": 567,
+          "computed_global_rank": 568,
           "current_count": 538,
           "data_origin": "auto",
           "kr_rank": 7,
@@ -187,7 +187,7 @@
         {
           "aliases": [],
           "callsign": "DS4AOW",
-          "computed_global_rank": 608,
+          "computed_global_rank": 612,
           "current_count": 512,
           "data_origin": "auto",
           "kr_rank": 8,
@@ -211,7 +211,7 @@
         {
           "aliases": [],
           "callsign": "HL2ZN",
-          "computed_global_rank": 914,
+          "computed_global_rank": 916,
           "current_count": 364,
           "data_origin": "auto",
           "kr_rank": 9,
@@ -235,7 +235,7 @@
         {
           "aliases": [],
           "callsign": "DS5ACV",
-          "computed_global_rank": 930,
+          "computed_global_rank": 933,
           "current_count": 357,
           "data_origin": "auto",
           "kr_rank": 10,
@@ -259,7 +259,7 @@
         {
           "aliases": [],
           "callsign": "DS5DNO",
-          "computed_global_rank": 1329,
+          "computed_global_rank": 1331,
           "current_count": 250,
           "data_origin": "auto",
           "kr_rank": 11,
@@ -283,7 +283,7 @@
         {
           "aliases": [],
           "callsign": "HL5JYS",
-          "computed_global_rank": 1329,
+          "computed_global_rank": 1331,
           "current_count": 250,
           "data_origin": "auto",
           "kr_rank": 11,
@@ -307,7 +307,7 @@
         {
           "aliases": [],
           "callsign": "HL2KV",
-          "computed_global_rank": 1462,
+          "computed_global_rank": 1465,
           "current_count": 221,
           "data_origin": "auto",
           "kr_rank": 13,
@@ -331,7 +331,7 @@
         {
           "aliases": [],
           "callsign": "DS3EXT",
-          "computed_global_rank": 1472,
+          "computed_global_rank": 1477,
           "current_count": 218,
           "data_origin": "auto",
           "kr_rank": 14,
@@ -355,7 +355,7 @@
         {
           "aliases": [],
           "callsign": "DS4EJA",
-          "computed_global_rank": 1608,
+          "computed_global_rank": 1610,
           "current_count": 200,
           "data_origin": "auto",
           "kr_rank": 15,
@@ -379,7 +379,7 @@
         {
           "aliases": [],
           "callsign": "DS5TOS",
-          "computed_global_rank": 1608,
+          "computed_global_rank": 1610,
           "current_count": 200,
           "data_origin": "auto",
           "kr_rank": 15,
@@ -403,7 +403,7 @@
         {
           "aliases": [],
           "callsign": "DS4OMS",
-          "computed_global_rank": 1779,
+          "computed_global_rank": 1781,
           "current_count": 166,
           "data_origin": "auto",
           "kr_rank": 17,
@@ -427,7 +427,7 @@
         {
           "aliases": [],
           "callsign": "6K5XZE",
-          "computed_global_rank": 1790,
+          "computed_global_rank": 1792,
           "current_count": 164,
           "data_origin": "auto",
           "kr_rank": 18,
@@ -451,7 +451,7 @@
         {
           "aliases": [],
           "callsign": "HL3AMO",
-          "computed_global_rank": 1844,
+          "computed_global_rank": 1846,
           "current_count": 155,
           "data_origin": "auto",
           "kr_rank": 19,
@@ -475,7 +475,7 @@
         {
           "aliases": [],
           "callsign": "HL2MHU",
-          "computed_global_rank": 2126,
+          "computed_global_rank": 2128,
           "current_count": 126,
           "data_origin": "auto",
           "kr_rank": 20,
@@ -498,11 +498,35 @@
         },
         {
           "aliases": [],
-          "callsign": "DS5SQS",
-          "computed_global_rank": 2899,
-          "current_count": 100,
+          "callsign": "DS5MNO",
+          "computed_global_rank": 2230,
+          "current_count": 119,
           "data_origin": "auto",
           "kr_rank": 21,
+          "notes": null,
+          "raw_token": "119. DS5MNO",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": null,
+            "global_rank_delta": null,
+            "kr_rank_delta": null,
+            "prev_computed_global_rank": null,
+            "prev_current_count": null,
+            "prev_kr_rank": null,
+            "prev_total_count": null,
+            "status": "new",
+            "total_delta": null
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "DS5SQS",
+          "computed_global_rank": 2904,
+          "current_count": 100,
+          "data_origin": "auto",
+          "kr_rank": 22,
           "notes": null,
           "raw_token": "100. DS5SQS",
           "source_global_rank": null,
@@ -511,7 +535,7 @@
             "baseline_year": 2025,
             "current_delta": -1,
             "global_rank_delta": null,
-            "kr_rank_delta": -2,
+            "kr_rank_delta": -3,
             "prev_computed_global_rank": null,
             "prev_current_count": 101,
             "prev_kr_rank": 19,
@@ -522,22 +546,22 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:9bdc7caae74370dea9921f5f1cb1f7e62196943c4846aeb44780f9dbf65b21af",
-        "source_published_at": "2026-12-20",
-        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261220-USLetter.pdf"
+        "source_hash": "sha256:c96c04d800e2872f200d90ac56e73902728b8748fb98e66890bb8704720d3168",
+        "source_published_at": "2026-12-25",
+        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261225-USLetter.pdf"
       },
       "source_kind": "standings",
-      "total_world_stations": 3187
+      "total_world_stations": 3192
     }
   ],
-  "content_hash": "sha256:af18ad49e78ee09d95416766615ae8f1e7c2226441abdb655e7decbe01c1776b",
-  "data_changed_at": "2026-12-21T03:07:45Z",
+  "content_hash": "sha256:3e2fadc56f808f1ebd7d1c71627aa3dfb14a4b3353d6de31377af6cfd1e767f4",
+  "data_changed_at": "2026-12-25T23:57:15Z",
   "rank_basis": "official_single",
   "schema_version": "2.4",
   "source": {
     "hub_url": "https://www.arrl.org/vucc-standings",
-    "source_bundle_hash": "sha256:6a24013f751da460ac7862b37fe642e39de9a80c2ef260386ff0adfe03976a88",
-    "source_published_at": "2026-12-20"
+    "source_bundle_hash": "sha256:8fb444b7ad83ffd67251ef8bdcb181da37c29f328ed46a206a1d2d972e698051",
+    "source_published_at": "2026-12-25"
   },
   "tie_rule": "standard_competition_1224"
 }
