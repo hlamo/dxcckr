@@ -598,12 +598,17 @@
         ? cat.total_world_stations
         : ((state.timelineData && state.timelineData.year_meta[state.viewMode] && state.timelineData.year_meta[state.viewMode].world[cat.key]) || "-");
 
+    const autoNotice =
+      awardMeta && awardMeta.type === "auto"
+        ? ' <span class="text-muted">(매주 금요일 자동으로 갱신 됩니다)</span>'
+        : "";
+
     els.metaBar.innerHTML = `
       <div class="meta-items">
         <span><strong>원본 기준일:</strong> ${escapeHtml(catSrc.source_published_at || "-")}</span>
         <span><strong>최근 수집:</strong> ${escapeHtml(formatKst(awardMeta && awardMeta.last_success_at))}</span>
         <span><strong>산정 기준:</strong> ${escapeHtml(basisMap[state.latestData.rank_basis] || state.latestData.rank_basis)}</span>
-        <span><strong>세계 등재:</strong> ${escapeHtml(worldCount)}국</span>
+        <span><strong>세계 등재:</strong> ${escapeHtml(worldCount)}국${autoNotice}</span>
       </div>
       <div>
         ${officialUrl && officialUrl.startsWith("http") ? `<a class="btn" href="${escapeHtml(officialUrl)}" target="_blank" rel="noopener noreferrer">공식 출처 보기</a>` : ""}

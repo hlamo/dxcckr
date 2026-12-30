@@ -775,3 +775,46 @@
   background: var(--accent-soft);
   border-color: var(--accent-primary);
 }
+
+/* HL3AMO Provider Link & Contact Notice */
+.hl3amo-link {
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.hl3amo-link:hover {
+  color: var(--accent-primary-hover);
+}
+
+.hl3amo-contact {
+  margin: 6px 0 0;
+  padding: 6px 10px;
+  display: inline-block;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.hl3amo-contact[hidden] {
+  display: none;
+}
+
+/* Footer Disclaimer */
+.footer-disclaimer {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-light);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}

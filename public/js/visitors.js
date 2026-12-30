@@ -198,6 +198,19 @@
     renderFooterEl(container, visitors);
   }
 
+  function initContactToggle() {
+    const btn = document.getElementById("hl3amo-btn");
+    const box = document.getElementById("hl3amo-contact");
+    if (!btn || !box) return;
+    btn.addEventListener("click", () => {
+      const nextHidden = !box.hidden;
+      box.hidden = nextHidden;
+      btn.setAttribute("aria-expanded", String(!nextHidden));
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", initContactToggle);
+
   global.VisitorTracker = {
     record: recordVisitor,
     fetch: fetchVisitors,
