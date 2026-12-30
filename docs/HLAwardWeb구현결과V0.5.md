@@ -65,7 +65,7 @@
    * `manual_inputs/**` 또는 `config/**` 변경 푸시/PR 시 자동 검증 및 `latest.json`·`timeline.json`·`registry.json` 재빌드.
    * 2010~2025년 백필 커밋(`2afcb32` → `f3ad4a9`, `490fc88` → `169c3e4`) 푸시 후 자동 실행되어 전체 시계열과 YoY를 정상 동기화함.
 3. **[freeze_annual.yml](file:///c:/REA/AwardRankWeb/.github/workflows/freeze_annual.yml):**
-   * 매년 1월 1일 00:30 KST (`cron: '30 15 31 12 *'`) 실행되어 직전 연도 연말 기준선(`annual/{YYYY}.json`)을 불변 확정하고 보고 Issue를 생성하도록 구성.
+   * 매년 **1월 1~3일을 제외한 첫 번째 토요일 09:00 KST** (1월 4~10일 중 토요일, `cron: '0 0 4-10 1 *'` + KST 토요일 게이트)에 실행되어 직전 연도 연말 기준선(`annual/{YYYY}.json`)을 불변 확정하고 보고 Issue를 생성하도록 구성.
 
 ---
 
@@ -143,7 +143,7 @@
 
 ## 7. 향후 운영 안내 (V0.5 이후)
 * **배포 반영:** 로컬 수정 후 커밋 시 `git pull --rebase origin main` 후 `git push origin main`을 실행하면 Cloudflare Pages에 2~5분 내 반영됨.
-* **연말 기준선 첫 자동 확정:** **2026-12-31 23:59:59 KST** 기준 스냅샷을 **2027-01-01 00:30 KST**에 `freeze_annual.yml`이 자동 확정하며, 생성된 보고 Issue를 1월 31일까지 검토하면 됨.
+* **연말 기준선 첫 자동 확정:** **2026-12-31 23:59:59 KST** 기준 스냅샷을 **2027-01-09(토) 09:00 KST**(1월 1~3일 제외 첫 번째 토요일)에 `freeze_annual.yml`이 자동 확정하며, 생성된 보고 Issue를 1월 31일까지 검토하면 됨.
 
 ---
 

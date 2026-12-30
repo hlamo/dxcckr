@@ -2,8 +2,9 @@ name: Freeze Annual Baseline
 
 on:
   schedule:
-    # Jan 1 00:30 KST == Dec 31 15:30 UTC
-    - cron: '30 15 31 12 *'
+    # First Saturday of January excluding Jan 1-3 => Jan 4-10 at 09:00 KST (00:00 UTC)
+    # Cron ORs day-of-month & day-of-week, so we trigger Jan 4-10 and gate on KST Saturday below.
+    - cron: '0 0 4-10 1 *'
   workflow_dispatch:
     inputs:
       year:
@@ -35,25 +36,44 @@ jobs:
   freeze:
     runs-on: ubuntu-latest
     steps:
+      - name: Gate on first Saturday in Jan 4-10 KST
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          DOW=$(TZ=Asia/Seoul date +%u)
+          if [ "$DOW" = "6" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "KST day-of-week is $DOW (not Saturday); skipping."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout repository
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Set up Python 3.12
+        if: steps.gate.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: 'pip'
 
       - name: Install dependencies
+        if: steps.gate.outputs.should_run == 'true'
         run: pip install -r requirements.txt
 
       - name: Determine target year and run freeze
+        if: steps.gate.outputs.should_run == 'true'
         id: freeze_step
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            TARGET_YEAR=$(TZ=Asia/Seoul date -d "yesterday" +%Y)
+            TARGET_YEAR=$(($(TZ=Asia/Seoul date +%Y) - 1))
             TARGET_AWARD="all"
             DRY_FLAG=""
           else
@@ -68,7 +88,7 @@ jobs:
           fi
 
       - name: Commit directly on scheduled run and open report Issue
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' && steps.gate.outputs.should_run == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
