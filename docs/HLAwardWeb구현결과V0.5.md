@@ -58,7 +58,7 @@
 
 ### 3.2 GitHub Actions 워크플로우 3종
 1. **[sync_awards.yml](file:///c:/REA/AwardRankWeb/.github/workflows/sync_awards.yml):**
-   * 매주 월요일 KST 11:15 (`cron: '15 2 * * 1'`) 자동 실행 + 수동 실행(`workflow_dispatch`).
+   * 매주 금요일 KST 08:30 (`cron: '30 23 * * 4'`, UTC 목요일 23:30) 자동 실행 + 수동 실행(`workflow_dispatch`).
    * `award: all`, `dry_run: false`, `force: true` 초기 가동 시 **2분 44초** 만에 DXCC 23개 부문 및 VUCC 50 MHz 실제 데이터를 수집·커밋 완료.
    * 이후 정기 크론(`8aecb57`, `c24631c`)도 무인으로 정상 동작 중.
 2. **[manual_ingest.yml](file:///c:/REA/AwardRankWeb/.github/workflows/manual_ingest.yml):**

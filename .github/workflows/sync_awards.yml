@@ -2,8 +2,8 @@ name: Sync Awards
 
 on:
   schedule:
-    # Every Monday 02:15 UTC (11:15 KST)
-    - cron: '15 2 * * 1'
+    # Every Friday 08:30 KST == Every Thursday 23:30 UTC
+    - cron: '30 23 * * 4'
   workflow_dispatch:
     inputs:
       award:
