@@ -21,7 +21,7 @@
         "aliases": [],
         "latest": {
           "cur": 700,
-          "g": 353,
+          "g": 354,
           "kr": 2,
           "tot": null
         }
@@ -81,7 +81,7 @@
         "aliases": [],
         "latest": {
           "cur": 915,
-          "g": 158,
+          "g": 159,
           "kr": 1,
           "tot": null
         }
@@ -126,8 +126,8 @@
         "aliases": [],
         "latest": {
           "cur": 250,
-          "g": 1331,
-          "kr": 11,
+          "g": 1332,
+          "kr": 12,
           "tot": null
         }
       },
@@ -135,7 +135,7 @@
         "aliases": [],
         "latest": {
           "cur": 119,
-          "g": 2230,
+          "g": 2231,
           "kr": 21,
           "tot": null
         }
@@ -150,7 +150,7 @@
         "aliases": [],
         "latest": {
           "cur": 100,
-          "g": 2904,
+          "g": 2906,
           "kr": 22,
           "tot": null
         }
@@ -180,7 +180,7 @@
         "aliases": [],
         "latest": {
           "cur": 673,
-          "g": 382,
+          "g": 383,
           "kr": 3,
           "tot": null
         }
@@ -209,9 +209,9 @@
         },
         "aliases": [],
         "latest": {
-          "cur": 221,
-          "g": 1465,
-          "kr": 13,
+          "cur": 255,
+          "g": 1296,
+          "kr": 11,
           "tot": null
         }
       },
@@ -225,7 +225,7 @@
         "aliases": [],
         "latest": {
           "cur": 126,
-          "g": 2128,
+          "g": 2129,
           "kr": 20,
           "tot": null
         }
@@ -315,8 +315,8 @@
         "aliases": [],
         "latest": {
           "cur": 250,
-          "g": 1331,
-          "kr": 11,
+          "g": 1332,
+          "kr": 12,
           "tot": null
         }
       }
@@ -332,9 +332,9 @@
       }
     },
     "latest": {
-      "source_published_at": "2026-12-27",
+      "source_published_at": "2026-12-31",
       "world": {
-        "vucc_50m": 3192
+        "vucc_50m": 3194
       }
     }
   },

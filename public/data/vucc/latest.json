@@ -19,7 +19,7 @@
         {
           "aliases": [],
           "callsign": "DS4EOI",
-          "computed_global_rank": 158,
+          "computed_global_rank": 159,
           "current_count": 915,
           "data_origin": "auto",
           "kr_rank": 1,
@@ -43,7 +43,7 @@
         {
           "aliases": [],
           "callsign": "DS2JJV",
-          "computed_global_rank": 353,
+          "computed_global_rank": 354,
           "current_count": 700,
           "data_origin": "auto",
           "kr_rank": 2,
@@ -67,7 +67,7 @@
         {
           "aliases": [],
           "callsign": "HL2EIZ",
-          "computed_global_rank": 382,
+          "computed_global_rank": 383,
           "current_count": 673,
           "data_origin": "auto",
           "kr_rank": 3,
@@ -258,11 +258,35 @@
         },
         {
           "aliases": [],
-          "callsign": "DS5DNO",
-          "computed_global_rank": 1331,
-          "current_count": 250,
+          "callsign": "HL2KV",
+          "computed_global_rank": 1296,
+          "current_count": 255,
           "data_origin": "auto",
           "kr_rank": 11,
+          "notes": null,
+          "raw_token": "255. HL2KV",
+          "source_global_rank": null,
+          "total_count": null,
+          "yoy": {
+            "baseline_year": 2025,
+            "current_delta": 34,
+            "global_rank_delta": null,
+            "kr_rank_delta": -1,
+            "prev_computed_global_rank": null,
+            "prev_current_count": 221,
+            "prev_kr_rank": 10,
+            "prev_total_count": null,
+            "status": "up",
+            "total_delta": null
+          }
+        },
+        {
+          "aliases": [],
+          "callsign": "DS5DNO",
+          "computed_global_rank": 1332,
+          "current_count": 250,
+          "data_origin": "auto",
+          "kr_rank": 12,
           "notes": null,
           "raw_token": "250. DS5DNO",
           "source_global_rank": null,
@@ -271,7 +295,7 @@
             "baseline_year": 2025,
             "current_delta": 0,
             "global_rank_delta": null,
-            "kr_rank_delta": -2,
+            "kr_rank_delta": -3,
             "prev_computed_global_rank": null,
             "prev_current_count": 250,
             "prev_kr_rank": 9,
@@ -283,10 +307,10 @@
         {
           "aliases": [],
           "callsign": "HL5JYS",
-          "computed_global_rank": 1331,
+          "computed_global_rank": 1332,
           "current_count": 250,
           "data_origin": "auto",
-          "kr_rank": 11,
+          "kr_rank": 12,
           "notes": null,
           "raw_token": "250. HL5JYS",
           "source_global_rank": null,
@@ -295,36 +319,12 @@
             "baseline_year": 2025,
             "current_delta": 95,
             "global_rank_delta": null,
-            "kr_rank_delta": 5,
+            "kr_rank_delta": 4,
             "prev_computed_global_rank": null,
             "prev_current_count": 155,
             "prev_kr_rank": 16,
             "prev_total_count": null,
             "status": "up",
-            "total_delta": null
-          }
-        },
-        {
-          "aliases": [],
-          "callsign": "HL2KV",
-          "computed_global_rank": 1465,
-          "current_count": 221,
-          "data_origin": "auto",
-          "kr_rank": 13,
-          "notes": null,
-          "raw_token": "221. HL2KV",
-          "source_global_rank": null,
-          "total_count": null,
-          "yoy": {
-            "baseline_year": 2025,
-            "current_delta": 0,
-            "global_rank_delta": null,
-            "kr_rank_delta": -3,
-            "prev_computed_global_rank": null,
-            "prev_current_count": 221,
-            "prev_kr_rank": 10,
-            "prev_total_count": null,
-            "status": "same",
             "total_delta": null
           }
         },
@@ -475,7 +475,7 @@
         {
           "aliases": [],
           "callsign": "HL2MHU",
-          "computed_global_rank": 2128,
+          "computed_global_rank": 2129,
           "current_count": 126,
           "data_origin": "auto",
           "kr_rank": 20,
@@ -499,7 +499,7 @@
         {
           "aliases": [],
           "callsign": "DS5MNO",
-          "computed_global_rank": 2230,
+          "computed_global_rank": 2231,
           "current_count": 119,
           "data_origin": "auto",
           "kr_rank": 21,
@@ -523,7 +523,7 @@
         {
           "aliases": [],
           "callsign": "DS5SQS",
-          "computed_global_rank": 2904,
+          "computed_global_rank": 2906,
           "current_count": 100,
           "data_origin": "auto",
           "kr_rank": 22,
@@ -546,22 +546,22 @@
         }
       ],
       "source": {
-        "source_hash": "sha256:f9ec4cc9ea3c96e994da7b84d6c0cbde850e9c74c0a3d6ef92b98a1633fecb58",
-        "source_published_at": "2026-12-27",
-        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261227-USLetter.pdf"
+        "source_hash": "sha256:8a3b135261ddd3ad449872f83e2727b5b9187e7609975d15988861f1496c523e",
+        "source_published_at": "2026-12-31",
+        "url": "https://www.arrl.org/system/vucc/view/VUCC-6M-20261231-USLetter.pdf"
       },
       "source_kind": "standings",
-      "total_world_stations": 3192
+      "total_world_stations": 3194
     }
   ],
-  "content_hash": "sha256:3e2fadc56f808f1ebd7d1c71627aa3dfb14a4b3353d6de31377af6cfd1e767f4",
-  "data_changed_at": "2026-12-25T23:57:15Z",
+  "content_hash": "sha256:f3c2a261259ce2d1ab2ed24091da58a45a5113152f1779f703c7301bc9175a6c",
+  "data_changed_at": "2027-01-01T03:58:15Z",
   "rank_basis": "official_single",
   "schema_version": "2.4",
   "source": {
     "hub_url": "https://www.arrl.org/vucc-standings",
-    "source_bundle_hash": "sha256:7fdfff0925d0d6b84f47cabd40700c149603d0625df12fecfdb1ed4cee2ffe24",
-    "source_published_at": "2026-12-27"
+    "source_bundle_hash": "sha256:c3ce1b44444db064d183ee57bf24f786341f2109cec5f75249b45c94e526b815",
+    "source_published_at": "2026-12-31"
   },
   "tie_rule": "standard_competition_1224"
 }
